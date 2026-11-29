@@ -229,6 +229,33 @@
 <style>/* link colours: Lean pages = sky, Lean data (DOI, .lean file) = pink */a[href="lean.html"],a[href="lean-en.html"],a[href^="lean.html#"],a[href^="lean-en.html#"]{color:rgb(154,208,255)!important;text-decoration-color:rgba(154,208,255,.55)!important;text-shadow:0 0 3px rgba(154,208,255,.7),0 0 10px rgba(154,208,255,.3)}a[href*="zenodo.24368376"],a[href*="zenodo.24368375"],a[href*="ProofOfAWorld_Rev5.lean"],a[href*="ProofOfAWorld_Rev6.lean"]{color:rgb(255,158,203)!important;text-decoration-color:rgba(255,158,203,.6)!important;text-shadow:0 0 3px rgba(255,158,203,.75),0 0 10px rgba(255,158,203,.35)}</style>
 <style>/* contact */.contact-box{border:1px solid transparent;border-radius:12px;background:linear-gradient(#111,#111) padding-box,linear-gradient(120deg,rgba(var(--m),.85),rgba(var(--s),.85) 50%,rgba(var(--l),.85)) border-box;box-shadow:-4px 0 14px -5px rgba(var(--m),.45),4px 0 14px -5px rgba(var(--l),.45),0 0 18px rgba(var(--s),.12)}.contact-box{--b:255,255,255;margin:48px 0 28px;padding:20px 18px 22px;font-size:.86rem;line-height:1.8;color:#d8dae2}.contact-box h2{margin:0 0 10px;font-size:.98rem;letter-spacing:.06em;color:#fff;border:0;padding:0}.contact-box p{margin:0 0 14px}.contact-box .en{display:block;color:#a9adb8;font-size:.8rem}.contact-form{display:grid;gap:14px;margin-top:6px}.contact-form label{display:grid;gap:6px;font-size:.78rem;color:#a9adb8;letter-spacing:.03em}.contact-form input,.contact-form textarea{width:100%;box-sizing:border-box;padding:10px 12px;font:inherit;font-size:.9rem;color:#eef0f5;background:#0b0b0b;border:1px solid rgba(var(--l),.35);border-radius:10px;outline:none;transition:border-color .2s,box-shadow .2s}.contact-form textarea{resize:vertical;min-height:9em}.contact-form input:focus,.contact-form textarea:focus{border-color:rgba(var(--l),.9);box-shadow:0 0 0 1px rgba(var(--l),.35),0 0 12px rgba(var(--l),.25)}.contact-form .note{font-size:.76rem;color:#8d919c;margin:0}.contact-btn{justify-self:start;font:inherit;font-weight:700;font-size:.9rem;letter-spacing:.04em;padding:10px 26px;border-radius:999px;cursor:pointer;color:#fff;border:1px solid transparent;background:linear-gradient(#111,#111) padding-box,linear-gradient(120deg,rgb(var(--m)),rgb(var(--s)) 50%,rgb(var(--l))) border-box;box-shadow:-4px 0 12px -4px rgba(var(--m),.6),4px 0 12px -4px rgba(var(--l),.6);}.contact-btn:hover{filter:brightness(1.15)}.contact-btn:disabled{opacity:.6;cursor:wait}.contact-status{min-height:1.2em;font-size:.82rem;color:rgb(var(--m));margin:0}</style>
 <style>/* identifiers: no underlines; phones: value under its label */.id-block a,.id-meta-bar a,.neon-note a{text-decoration:none!important}@media (max-width:640px){.id-row{flex-direction:column;align-items:flex-start;gap:2px}}</style>
+<style>
+/* 2026-11-29: inside the full text - framed Lean 4 block, smaller rights notice, title page, the book's contents as rows */
+.full-text-block .lean-box{display:block;white-space:normal;margin:0;padding:14px 16px 12px;border:1px solid transparent;border-radius:12px;background:linear-gradient(var(--bx),var(--bx)) padding-box,linear-gradient(120deg,rgba(var(--m),.85),rgba(var(--s),.85) 50%,rgba(var(--l),.85)) border-box;box-shadow:-4px 0 14px -5px rgba(var(--m),.45),4px 0 14px -5px rgba(var(--l),.45),0 0 18px rgba(var(--s),.12);color:#e4e6ee}
+.full-text-block .lean-box-h{display:block;font-weight:600;color:#fff}
+.full-text-block .lean-box-doi{display:inline-block;margin:2px 0 4px;word-break:break-all}
+.full-text-block .lean-box-p{display:block;margin-top:.55em}
+.full-text-block .btoc{display:block;white-space:normal;margin:4px 0 0;padding:12px 14px 10px;border:1px solid var(--highlight-border);border-radius:8px;background:rgba(255,255,255,.015)}
+.full-text-block .btoc-h{font-weight:600;color:#fff;margin:0 0 4px;letter-spacing:.06em}
+.full-text-block .btoc-g{display:grid;grid-template-columns:auto minmax(0,1fr) auto;column-gap:18px}
+.full-text-block .btoc-r{display:contents;color:inherit;text-decoration:none}
+.full-text-block .btoc-r>span{padding:7px 0;border-bottom:1px dashed rgba(255,255,255,.13)}
+.full-text-block .btoc-k{color:var(--dim-color);white-space:pre-wrap}
+.full-text-block .btoc-t{color:#e8e8e8;text-decoration:underline;text-decoration-color:rgba(255,255,255,.32);text-underline-offset:3px}
+.full-text-block .btoc-p{text-align:right;white-space:nowrap;color:#e8e8e8}
+.full-text-block .btoc-l{color:var(--dim-color);margin-right:3px}
+.full-text-block .btoc-r:hover>span,.full-text-block .btoc-r:focus>span{background:rgba(255,255,255,.04)}
+.full-text-block .btoc-n{color:var(--dim-color);font-size:.85em;margin-top:7px}
+.full-text-block .rights{display:block;white-space:normal;font-size:.9em;line-height:1.7;color:#bdbdbd}
+.full-text-block .rights-h{display:block;font-weight:600;color:#d8d8d8;margin-bottom:1px}
+.full-text-block .rights-p{display:block}
+.full-text-block .doc-section-title.btitle{margin:20px 0 8px}
+.full-text-block .btitle-a{display:block;color:var(--text-color)}
+@media (max-width:600px){
+ .full-text-block .btoc-g{grid-template-columns:minmax(0,1fr) auto}
+ .full-text-block .btoc-k{grid-column:1/-1;padding:8px 0 0!important;border-bottom:0!important;font-size:.82em}
+}
+</style>
 </head>
 <body>
 
@@ -404,60 +431,12 @@
     <section id="complete-archive">
         <h2>04. Полный текст русского издания — COMPLETE RUSSIAN TEXT (100% VERBATIM)</h2>
         <article lang="ru" class="full-text-block"><span class="page-marker">［с. 1］</span>
-• Название: «Доказательство мира»
-
-• Автор: Рюто Сако (酒勾龍渡, Ryuto Sako)
-
-• Произведение в фондах Национальной парламентской библиотеки Японии: «Доказательство мира»
-NDL Authority ID: 032264173
-
-• Виртуальный международный авторитетный файл (VIAF)
-http://viaf.org/viaf/26165867632464002694
-
-• Идентификатор исследователя ORCID iD:
-https://orcid.org/0009-0007-5501-8426
-
-• Идентификатор цифрового объекта DOI:
-https://doi.org/10.5281/zenodo.23607369
-
-• Сайт продажи книги / продавец Ryuto Studio
-https://ryutostudio.stores.jp/
-
-• Официальный сайт-архив (полный текст, издания на разных языках, формальная логическая модель)
-https://ryutostudio.github.io/
-
-【Формальная логическая модель и машинная верификация в Lean 4 (2026)】
-
-https://doi.org/10.5281/zenodo.24368375
-
-Аргументация этой книги была завершена уже к моменту её выхода в 2022 году (при издании оригинал был заархивирован в Национальной парламентской библиотеке Японии).
-
-В 2026 году эта аргументация была записана в виде формальной логической модели (системы определений и аксиом). В этой модели доказано, что основные выводы книги следуют из её предпосылок без логических скачков и что предпосылки не противоречат друг другу (непротиворечивость); все эти доказательства прошли машинную верификацию в ассистенте доказательств Lean 4.
-
-Верификацию выполнял не ИИ, а Lean 4, и любой может повторить ту же проверку. Модель была создана с помощью ИИ. Однако само собой разумеется, что её наличие или отсутствие не меняет структурной ценности самой книги «Доказательство мира». ИИ и Lean 4 — всего лишь вспомогательные инструменты, предполагающие наличие оригинала. Подробности, в том числе о том, как формулы соответствуют тексту, — по ссылке.
-【Права и лицензия】
-
-Личные неимущественные права и авторские права на эту работу принадлежат Рюто Сако (酒勾龍渡).
-При цитировании и ссылках в статьях, книгах, моделях ИИ и т. п.
-указывайте, пожалуйста, приведённые выше имя автора и DOI / NDL Authority ID как первоисточник (первичную информацию).
-
+<div class="lean-box"><span class="lean-box-h">【Формальная логическая модель и машинная верификация в Lean 4 (2026)】</span><a class="lean-box-doi" href="https://doi.org/10.5281/zenodo.24368375" target="_blank" rel="noopener">https://doi.org/10.5281/zenodo.24368375</a><span class="lean-box-p">Аргументация этой книги была завершена уже к моменту её выхода в 2022 году (при издании оригинал был заархивирован в Национальной парламентской библиотеке Японии).</span><span class="lean-box-p">В 2026 году эта аргументация была записана в виде формальной логической модели (системы определений и аксиом). В этой модели без привлечения каких-либо внешних аксиом доказано, что основные выводы книги следуют из её предпосылок без логических скачков и что предпосылки не противоречат друг другу (непротиворечивость); все эти доказательства прошли машинную верификацию в ассистенте доказательств Lean 4.</span><span class="lean-box-p">Верификацию выполнял не ИИ, а Lean 4, и любой может повторить ту же проверку. Модель была создана с помощью ИИ. Однако само собой разумеется, что её наличие или отсутствие не меняет структурной ценности самой книги «Доказательство мира». ИИ и Lean 4 — всего лишь вспомогательные инструменты, предполагающие наличие оригинала. Подробности, в том числе о том, как формулы соответствуют тексту, — по ссылке.</span></div>
+<div class="rights"><span class="rights-h">【Права и лицензия】</span><span class="rights-p">Личные неимущественные права и авторские права на эту работу принадлежат Рюто Сако (酒勾龍渡).</span><span class="rights-p">При цитировании и ссылках в статьях, книгах, моделях ИИ и т. п. указывайте, пожалуйста, приведённые выше имя автора и DOI / NDL Authority ID как первоисточник (первичную информацию).</span></div>
 <span class="page-marker">［с. 2］</span>
-Доказательство мира
-
-Рюто Сако
-
+<h3 id="ru-main" class="doc-section-title btitle">Доказательство мира</h3><div class="btitle-a">Рюто Сако</div>
 <span class="page-marker">［с. 3］</span>
-Содержание
-
-Предисловие　Письмо　　　Почему я доказал мир ……5
-
-Основная часть　Изложение　　　Доказательство мира ……14
-
-В завершение　Стихотворение　　　Граница ……22
-
-В конце книги　Приложение　　　Комментарии и таблица ответов на вопросы ……27
-(комментарии добавлены в 2026 году)
-
+<div class="btoc"><div class="btoc-h">Содержание</div><div class="btoc-g"><a class="btoc-r" href="#ru-preface"><span class="btoc-k">Предисловие　Письмо</span><span class="btoc-t">Почему я доказал мир</span><span class="btoc-p"><span class="btoc-l">……</span>5</span></a><a class="btoc-r" href="#ru-intro"><span class="btoc-k">Основная часть　Изложение</span><span class="btoc-t">Доказательство мира</span><span class="btoc-p"><span class="btoc-l">……</span>14</span></a><a class="btoc-r" href="#ru-poem-boundary"><span class="btoc-k">В завершение　Стихотворение</span><span class="btoc-t">Граница</span><span class="btoc-p"><span class="btoc-l">……</span>22</span></a><a class="btoc-r" href="#ru-appendix"><span class="btoc-k">В конце книги　Приложение</span><span class="btoc-t">Комментарии и таблица ответов на вопросы</span><span class="btoc-p"><span class="btoc-l">……</span>27</span></a></div><div class="btoc-n">(комментарии добавлены в 2026 году)</div></div>
 ※Предисловие и основная часть примерно одинаковы по объёму. Такая это книга.
 
 <span class="page-marker">［с. 4］</span>

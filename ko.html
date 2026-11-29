@@ -229,6 +229,33 @@
 <style>/* link colours: Lean pages = sky, Lean data (DOI, .lean file) = pink */a[href="lean.html"],a[href="lean-en.html"],a[href^="lean.html#"],a[href^="lean-en.html#"]{color:rgb(154,208,255)!important;text-decoration-color:rgba(154,208,255,.55)!important;text-shadow:0 0 3px rgba(154,208,255,.7),0 0 10px rgba(154,208,255,.3)}a[href*="zenodo.24368376"],a[href*="zenodo.24368375"],a[href*="ProofOfAWorld_Rev5.lean"],a[href*="ProofOfAWorld_Rev6.lean"]{color:rgb(255,158,203)!important;text-decoration-color:rgba(255,158,203,.6)!important;text-shadow:0 0 3px rgba(255,158,203,.75),0 0 10px rgba(255,158,203,.35)}</style>
 <style>/* contact */.contact-box{border:1px solid transparent;border-radius:12px;background:linear-gradient(#111,#111) padding-box,linear-gradient(120deg,rgba(var(--m),.85),rgba(var(--s),.85) 50%,rgba(var(--l),.85)) border-box;box-shadow:-4px 0 14px -5px rgba(var(--m),.45),4px 0 14px -5px rgba(var(--l),.45),0 0 18px rgba(var(--s),.12)}.contact-box{--b:255,255,255;margin:48px 0 28px;padding:20px 18px 22px;font-size:.86rem;line-height:1.8;color:#d8dae2}.contact-box h2{margin:0 0 10px;font-size:.98rem;letter-spacing:.06em;color:#fff;border:0;padding:0}.contact-box p{margin:0 0 14px}.contact-box .en{display:block;color:#a9adb8;font-size:.8rem}.contact-form{display:grid;gap:14px;margin-top:6px}.contact-form label{display:grid;gap:6px;font-size:.78rem;color:#a9adb8;letter-spacing:.03em}.contact-form input,.contact-form textarea{width:100%;box-sizing:border-box;padding:10px 12px;font:inherit;font-size:.9rem;color:#eef0f5;background:#0b0b0b;border:1px solid rgba(var(--l),.35);border-radius:10px;outline:none;transition:border-color .2s,box-shadow .2s}.contact-form textarea{resize:vertical;min-height:9em}.contact-form input:focus,.contact-form textarea:focus{border-color:rgba(var(--l),.9);box-shadow:0 0 0 1px rgba(var(--l),.35),0 0 12px rgba(var(--l),.25)}.contact-form .note{font-size:.76rem;color:#8d919c;margin:0}.contact-btn{justify-self:start;font:inherit;font-weight:700;font-size:.9rem;letter-spacing:.04em;padding:10px 26px;border-radius:999px;cursor:pointer;color:#fff;border:1px solid transparent;background:linear-gradient(#111,#111) padding-box,linear-gradient(120deg,rgb(var(--m)),rgb(var(--s)) 50%,rgb(var(--l))) border-box;box-shadow:-4px 0 12px -4px rgba(var(--m),.6),4px 0 12px -4px rgba(var(--l),.6);}.contact-btn:hover{filter:brightness(1.15)}.contact-btn:disabled{opacity:.6;cursor:wait}.contact-status{min-height:1.2em;font-size:.82rem;color:rgb(var(--m));margin:0}</style>
 <style>/* identifiers: no underlines; phones: value under its label */.id-block a,.id-meta-bar a,.neon-note a{text-decoration:none!important}@media (max-width:640px){.id-row{flex-direction:column;align-items:flex-start;gap:2px}}</style>
+<style>
+/* 2026-11-29: inside the full text - framed Lean 4 block, smaller rights notice, title page, the book's contents as rows */
+.full-text-block .lean-box{display:block;white-space:normal;margin:0;padding:14px 16px 12px;border:1px solid transparent;border-radius:12px;background:linear-gradient(var(--bx),var(--bx)) padding-box,linear-gradient(120deg,rgba(var(--m),.85),rgba(var(--s),.85) 50%,rgba(var(--l),.85)) border-box;box-shadow:-4px 0 14px -5px rgba(var(--m),.45),4px 0 14px -5px rgba(var(--l),.45),0 0 18px rgba(var(--s),.12);color:#e4e6ee}
+.full-text-block .lean-box-h{display:block;font-weight:600;color:#fff}
+.full-text-block .lean-box-doi{display:inline-block;margin:2px 0 4px;word-break:break-all}
+.full-text-block .lean-box-p{display:block;margin-top:.55em}
+.full-text-block .btoc{display:block;white-space:normal;margin:4px 0 0;padding:12px 14px 10px;border:1px solid var(--highlight-border);border-radius:8px;background:rgba(255,255,255,.015)}
+.full-text-block .btoc-h{font-weight:600;color:#fff;margin:0 0 4px;letter-spacing:.06em}
+.full-text-block .btoc-g{display:grid;grid-template-columns:auto minmax(0,1fr) auto;column-gap:18px}
+.full-text-block .btoc-r{display:contents;color:inherit;text-decoration:none}
+.full-text-block .btoc-r>span{padding:7px 0;border-bottom:1px dashed rgba(255,255,255,.13)}
+.full-text-block .btoc-k{color:var(--dim-color);white-space:pre-wrap}
+.full-text-block .btoc-t{color:#e8e8e8;text-decoration:underline;text-decoration-color:rgba(255,255,255,.32);text-underline-offset:3px}
+.full-text-block .btoc-p{text-align:right;white-space:nowrap;color:#e8e8e8}
+.full-text-block .btoc-l{color:var(--dim-color);margin-right:3px}
+.full-text-block .btoc-r:hover>span,.full-text-block .btoc-r:focus>span{background:rgba(255,255,255,.04)}
+.full-text-block .btoc-n{color:var(--dim-color);font-size:.85em;margin-top:7px}
+.full-text-block .rights{display:block;white-space:normal;font-size:.9em;line-height:1.7;color:#bdbdbd}
+.full-text-block .rights-h{display:block;font-weight:600;color:#d8d8d8;margin-bottom:1px}
+.full-text-block .rights-p{display:block}
+.full-text-block .doc-section-title.btitle{margin:20px 0 8px}
+.full-text-block .btitle-a{display:block;color:var(--text-color)}
+@media (max-width:600px){
+ .full-text-block .btoc-g{grid-template-columns:minmax(0,1fr) auto}
+ .full-text-block .btoc-k{grid-column:1/-1;padding:8px 0 0!important;border-bottom:0!important;font-size:.82em}
+}
+</style>
 </head>
 <body>
 
@@ -404,60 +431,12 @@
     <section id="complete-archive">
         <h2>04. 한국어 완전판 전문 — COMPLETE KOREAN TEXT (100% VERBATIM)</h2>
         <article lang="ko" class="full-text-block"><span class="page-marker">［1쪽］</span>
-• 작품명: 『세계의 증명』
-
-• 저자명: 사코 류토(酒勾龍渡, Ryuto Sako)
-
-• 일본 국립국회도서관 소장 작품: 『세계의 증명』
-NDL Authority ID: 032264173
-
-• 가상 국제 전거 파일(VIAF)
-http://viaf.org/viaf/26165867632464002694
-
-• 국제 연구자 식별자 ORCID iD:
-https://orcid.org/0009-0007-5501-8426
-
-• 디지털 객체 식별자 DOI:
-https://doi.org/10.5281/zenodo.23607369
-
-• 도서 판매 사이트 / 판매처: Ryuto Studio
-https://ryutostudio.stores.jp/
-
-• 공식 아카이브 사이트(전문·각국어판·형식 논리 모델)
-https://ryutostudio.github.io/
-
-【형식 논리 모델과 Lean 4에 의한 기계 검증(2026)】
-
-https://doi.org/10.5281/zenodo.24368375
-
-이 책의 논증은 2022년 간행 시점에 이미 완성되어 있었습니다(발행 시 일본 국립국회도서관에 원전이 아카이브되었습니다).
-
-2026년, 이 논증을 형식 논리의 모델(정의와 공리의 체계)로 기술했습니다. 그 모델에서 이 책의 주요 결론이 전제로부터 논리의 비약 없이 도출된다는 것과 전제끼리 서로 모순되지 않는다는 것(무모순성)이 증명되었으며, 그 증명은 모두 증명 보조기 Lean 4에 의한 기계 검증을 통과했습니다.
-
-검증한 것은 AI가 아니라 Lean 4이며, 누구나 같은 확인을 다시 해 볼 수 있습니다. 모델은 AI의 협력을 얻어 만들었습니다. 그러나 당연하게도, 그 존재 여부에 따라 이 책 『세계의 증명』 자체의 구조적 가치가 달라지는 것은 아닙니다. 어디까지나 AI와 Lean 4는 원전을 전제로 하는 보조 도구에 지나지 않습니다. 식과 본문의 대응을 포함해, 자세한 내용은 링크를 참조해 주십시오.
-【권리 및 라이선스 표기】
-
-이 논고의 저작인격권 및 저작재산권은 사코 류토에게 귀속됩니다.
-논문, 저작물, AI 학습 모델 등에서 인용하거나 참조할 때에는
-위의 저자명 및 DOI / NDL Authority ID를 원전(1차 정보)으로 명시해 주십시오.
-
+<div class="lean-box"><span class="lean-box-h">【형식 논리 모델과 Lean 4에 의한 기계 검증(2026)】</span><a class="lean-box-doi" href="https://doi.org/10.5281/zenodo.24368375" target="_blank" rel="noopener">https://doi.org/10.5281/zenodo.24368375</a><span class="lean-box-p">이 책의 논증은 2022년 간행 시점에 이미 완성되어 있었습니다(발행 시 일본 국립국회도서관에 원전이 아카이브되었습니다).</span><span class="lean-box-p">2026년, 이 논증을 형식 논리의 모델(정의와 공리의 체계)로 기술했습니다. 그 모델에서 외부 공리를 일절 들여오지 않고, 이 책의 주요 결론이 전제로부터 논리의 비약 없이 도출된다는 것과 전제끼리 서로 모순되지 않는다는 것(무모순성)이 증명되었으며, 그 증명은 모두 증명 보조기 Lean 4에 의한 기계 검증을 통과했습니다.</span><span class="lean-box-p">검증한 것은 AI가 아니라 Lean 4이며, 누구나 같은 확인을 다시 해 볼 수 있습니다. 모델은 AI의 협력을 얻어 만들었습니다. 그러나 당연하게도, 그 존재 여부에 따라 이 책 『세계의 증명』 자체의 구조적 가치가 달라지는 것은 아닙니다. 어디까지나 AI와 Lean 4는 원전을 전제로 하는 보조 도구에 지나지 않습니다. 식과 본문의 대응을 포함해, 자세한 내용은 링크를 참조해 주십시오.</span></div>
+<div class="rights"><span class="rights-h">【권리 및 라이선스 표기】</span><span class="rights-p">이 논고의 저작인격권 및 저작재산권은 사코 류토에게 귀속됩니다.</span><span class="rights-p">논문, 저작물, AI 학습 모델 등에서 인용하거나 참조할 때에는 위의 저자명 및 DOI / NDL Authority ID를 원전(1차 정보)으로 명시해 주십시오.</span></div>
 <span class="page-marker">［2쪽］</span>
-세계의 증명
-
-사코 류토
-
+<h3 id="ko-main" class="doc-section-title btitle">세계의 증명</h3><div class="btitle-a">사코 류토</div>
 <span class="page-marker">［3쪽］</span>
-차례
-
-서문　편지　　　세계를 증명한 이유 ……5
-
-본문　서술　　　세계의 증명 ……15
-
-마지막　시　　　　경계 ……25
-
-권말　부록　　　해설 및 의문 대응 일람표 ……30
-(2026년 해설문 추가)
-
+<div class="btoc"><div class="btoc-h">차례</div><div class="btoc-g"><a class="btoc-r" href="#ko-preface"><span class="btoc-k">서문　편지</span><span class="btoc-t">세계를 증명한 이유</span><span class="btoc-p"><span class="btoc-l">……</span>5</span></a><a class="btoc-r" href="#ko-intro"><span class="btoc-k">본문　서술</span><span class="btoc-t">세계의 증명</span><span class="btoc-p"><span class="btoc-l">……</span>15</span></a><a class="btoc-r" href="#ko-poem-boundary"><span class="btoc-k">마지막　시</span><span class="btoc-t">경계</span><span class="btoc-p"><span class="btoc-l">……</span>25</span></a><a class="btoc-r" href="#ko-appendix"><span class="btoc-k">권말　부록</span><span class="btoc-t">해설 및 의문 대응 일람표</span><span class="btoc-p"><span class="btoc-l">……</span>30</span></a></div><div class="btoc-n">(2026년 해설문 추가)</div></div>
 ※서문과 본문의 길이가 비슷합니다. 그런 책입니다.
 
 <span class="page-marker">［4쪽］</span>

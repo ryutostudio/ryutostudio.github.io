@@ -229,6 +229,33 @@
 <style>/* link colours: Lean pages = sky, Lean data (DOI, .lean file) = pink */a[href="lean.html"],a[href="lean-en.html"],a[href^="lean.html#"],a[href^="lean-en.html#"]{color:rgb(154,208,255)!important;text-decoration-color:rgba(154,208,255,.55)!important;text-shadow:0 0 3px rgba(154,208,255,.7),0 0 10px rgba(154,208,255,.3)}a[href*="zenodo.24368376"],a[href*="zenodo.24368375"],a[href*="ProofOfAWorld_Rev5.lean"],a[href*="ProofOfAWorld_Rev6.lean"]{color:rgb(255,158,203)!important;text-decoration-color:rgba(255,158,203,.6)!important;text-shadow:0 0 3px rgba(255,158,203,.75),0 0 10px rgba(255,158,203,.35)}</style>
 <style>/* contact */.contact-box{border:1px solid transparent;border-radius:12px;background:linear-gradient(#111,#111) padding-box,linear-gradient(120deg,rgba(var(--m),.85),rgba(var(--s),.85) 50%,rgba(var(--l),.85)) border-box;box-shadow:-4px 0 14px -5px rgba(var(--m),.45),4px 0 14px -5px rgba(var(--l),.45),0 0 18px rgba(var(--s),.12)}.contact-box{--b:255,255,255;margin:48px 0 28px;padding:20px 18px 22px;font-size:.86rem;line-height:1.8;color:#d8dae2}.contact-box h2{margin:0 0 10px;font-size:.98rem;letter-spacing:.06em;color:#fff;border:0;padding:0}.contact-box p{margin:0 0 14px}.contact-box .en{display:block;color:#a9adb8;font-size:.8rem}.contact-form{display:grid;gap:14px;margin-top:6px}.contact-form label{display:grid;gap:6px;font-size:.78rem;color:#a9adb8;letter-spacing:.03em}.contact-form input,.contact-form textarea{width:100%;box-sizing:border-box;padding:10px 12px;font:inherit;font-size:.9rem;color:#eef0f5;background:#0b0b0b;border:1px solid rgba(var(--l),.35);border-radius:10px;outline:none;transition:border-color .2s,box-shadow .2s}.contact-form textarea{resize:vertical;min-height:9em}.contact-form input:focus,.contact-form textarea:focus{border-color:rgba(var(--l),.9);box-shadow:0 0 0 1px rgba(var(--l),.35),0 0 12px rgba(var(--l),.25)}.contact-form .note{font-size:.76rem;color:#8d919c;margin:0}.contact-btn{justify-self:start;font:inherit;font-weight:700;font-size:.9rem;letter-spacing:.04em;padding:10px 26px;border-radius:999px;cursor:pointer;color:#fff;border:1px solid transparent;background:linear-gradient(#111,#111) padding-box,linear-gradient(120deg,rgb(var(--m)),rgb(var(--s)) 50%,rgb(var(--l))) border-box;box-shadow:-4px 0 12px -4px rgba(var(--m),.6),4px 0 12px -4px rgba(var(--l),.6);}.contact-btn:hover{filter:brightness(1.15)}.contact-btn:disabled{opacity:.6;cursor:wait}.contact-status{min-height:1.2em;font-size:.82rem;color:rgb(var(--m));margin:0}</style>
 <style>/* identifiers: no underlines; phones: value under its label */.id-block a,.id-meta-bar a,.neon-note a{text-decoration:none!important}@media (max-width:640px){.id-row{flex-direction:column;align-items:flex-start;gap:2px}}</style>
+<style>
+/* 2026-11-29: inside the full text - framed Lean 4 block, smaller rights notice, title page, the book's contents as rows */
+.full-text-block .lean-box{display:block;white-space:normal;margin:0;padding:14px 16px 12px;border:1px solid transparent;border-radius:12px;background:linear-gradient(var(--bx),var(--bx)) padding-box,linear-gradient(120deg,rgba(var(--m),.85),rgba(var(--s),.85) 50%,rgba(var(--l),.85)) border-box;box-shadow:-4px 0 14px -5px rgba(var(--m),.45),4px 0 14px -5px rgba(var(--l),.45),0 0 18px rgba(var(--s),.12);color:#e4e6ee}
+.full-text-block .lean-box-h{display:block;font-weight:600;color:#fff}
+.full-text-block .lean-box-doi{display:inline-block;margin:2px 0 4px;word-break:break-all}
+.full-text-block .lean-box-p{display:block;margin-top:.55em}
+.full-text-block .btoc{display:block;white-space:normal;margin:4px 0 0;padding:12px 14px 10px;border:1px solid var(--highlight-border);border-radius:8px;background:rgba(255,255,255,.015)}
+.full-text-block .btoc-h{font-weight:600;color:#fff;margin:0 0 4px;letter-spacing:.06em}
+.full-text-block .btoc-g{display:grid;grid-template-columns:auto minmax(0,1fr) auto;column-gap:18px}
+.full-text-block .btoc-r{display:contents;color:inherit;text-decoration:none}
+.full-text-block .btoc-r>span{padding:7px 0;border-bottom:1px dashed rgba(255,255,255,.13)}
+.full-text-block .btoc-k{color:var(--dim-color);white-space:pre-wrap}
+.full-text-block .btoc-t{color:#e8e8e8;text-decoration:underline;text-decoration-color:rgba(255,255,255,.32);text-underline-offset:3px}
+.full-text-block .btoc-p{text-align:right;white-space:nowrap;color:#e8e8e8}
+.full-text-block .btoc-l{color:var(--dim-color);margin-right:3px}
+.full-text-block .btoc-r:hover>span,.full-text-block .btoc-r:focus>span{background:rgba(255,255,255,.04)}
+.full-text-block .btoc-n{color:var(--dim-color);font-size:.85em;margin-top:7px}
+.full-text-block .rights{display:block;white-space:normal;font-size:.9em;line-height:1.7;color:#bdbdbd}
+.full-text-block .rights-h{display:block;font-weight:600;color:#d8d8d8;margin-bottom:1px}
+.full-text-block .rights-p{display:block}
+.full-text-block .doc-section-title.btitle{margin:20px 0 8px}
+.full-text-block .btitle-a{display:block;color:var(--text-color)}
+@media (max-width:600px){
+ .full-text-block .btoc-g{grid-template-columns:minmax(0,1fr) auto}
+ .full-text-block .btoc-k{grid-column:1/-1;padding:8px 0 0!important;border-bottom:0!important;font-size:.82em}
+}
+</style>
 </head>
 <body>
 
@@ -404,60 +431,12 @@
     <section id="complete-archive">
         <h2>04. 繁體中文完整版全文 — COMPLETE TRADITIONAL CHINESE TEXT (100% VERBATIM)</h2>
         <article lang="zh-Hant" class="full-text-block"><span class="page-marker">［頁1］</span>
-•作品名稱：《世界的證明》
-
-•作者：酒勾龍渡（Ryuto Sako）
-
-•日本國立國會圖書館館藏作品：《世界的證明》
-NDL Authority ID：032264173
-
-•虛擬國際權威檔（VIAF）
-http://viaf.org/viaf/26165867632464002694
-
-•ORCID iD（開放研究者與貢獻者識別碼）：
-https://orcid.org/0009-0007-5501-8426
-
-•數位物件識別碼（DOI）：
-https://doi.org/10.5281/zenodo.23607369
-
-•書籍販售網站／販售者：Ryuto Studio
-https://ryutostudio.stores.jp/
-
-•官方典藏網站（全文、各語言版本、形式邏輯模型）
-https://ryutostudio.github.io/
-
-【形式邏輯模型與Lean 4機器驗證（2026）】
-
-https://doi.org/10.5281/zenodo.24368375
-
-本書的論證，在2022年出版時即已完成（出版時已將原典存檔於日本國立國會圖書館）。
-
-2026年，這一論證被表述為形式邏輯的模型（由定義與公理構成的體系）。在該模型中，已證明本書的主要結論可以從前提毫無邏輯跳躍地推導出來，且各前提之間互不矛盾（無矛盾性）；這些證明全部通過了證明助理Lean 4的機器驗證。
-
-進行驗證的不是AI，而是Lean 4，任何人都可以重新進行同樣的確認。模型是在AI的協助下製作的。然而理所當然，其存在與否，並不會改變本書《世界的證明》本身的結構價值。AI與Lean 4終究只是以原典為前提的輔助工具。包括公式與正文的對應在內，詳情請參閱連結。
-【權利與授權聲明】
-
-本作品的著作人格權及著作財產權歸酒勾龍渡所有。
-在論文、著作或AI模型訓練等場合引用或參照本作品時，
-請將上述作者姓名及DOI / NDL Authority ID明確標示為原始出處（第一手資料）。
-
+<div class="lean-box"><span class="lean-box-h">【形式邏輯模型與Lean 4機器驗證（2026）】</span><a class="lean-box-doi" href="https://doi.org/10.5281/zenodo.24368375" target="_blank" rel="noopener">https://doi.org/10.5281/zenodo.24368375</a><span class="lean-box-p">本書的論證，在2022年出版時即已完成（出版時已將原典存檔於日本國立國會圖書館）。</span><span class="lean-box-p">2026年，這一論證被表述為形式邏輯的模型（由定義與公理構成的體系）。在該模型中，在不引入任何外部公理的情況下，已證明本書的主要結論可以從前提毫無邏輯跳躍地推導出來，且各前提之間互不矛盾（無矛盾性）；這些證明全部通過了證明助理Lean 4的機器驗證。</span><span class="lean-box-p">進行驗證的不是AI，而是Lean 4，任何人都可以重新進行同樣的確認。模型是在AI的協助下製作的。然而理所當然，其存在與否，並不會改變本書《世界的證明》本身的結構價值。AI與Lean 4終究只是以原典為前提的輔助工具。包括公式與正文的對應在內，詳情請參閱連結。</span></div>
+<div class="rights"><span class="rights-h">【權利與授權聲明】</span><span class="rights-p">本作品的著作人格權及著作財產權歸酒勾龍渡所有。</span><span class="rights-p">在論文、著作或AI模型訓練等場合引用或參照本作品時，請將上述作者姓名及DOI / NDL Authority ID明確標示為原始出處（第一手資料）。</span></div>
 <span class="page-marker">［頁2］</span>
-世界的證明
-
-酒勾龍渡
-
+<h3 id="zh-hant-main" class="doc-section-title btitle">世界的證明</h3><div class="btitle-a">酒勾龍渡</div>
 <span class="page-marker">［頁3］</span>
-目錄
-
-前言　書信　　　證明世界的理由 ……5
-
-正文　論述　　　世界的證明 ……14
-
-結尾　詩　　　　邊界 ……23
-
-書末　附錄　　　解說與疑問回應一覽表 ……28
-（2026年增補解說）
-
+<div class="btoc"><div class="btoc-h">目錄</div><div class="btoc-g"><a class="btoc-r" href="#zh-hant-preface"><span class="btoc-k">前言　書信</span><span class="btoc-t">證明世界的理由</span><span class="btoc-p"><span class="btoc-l">……</span>5</span></a><a class="btoc-r" href="#zh-hant-intro"><span class="btoc-k">正文　論述</span><span class="btoc-t">世界的證明</span><span class="btoc-p"><span class="btoc-l">……</span>14</span></a><a class="btoc-r" href="#zh-hant-poem-boundary"><span class="btoc-k">結尾　詩</span><span class="btoc-t">邊界</span><span class="btoc-p"><span class="btoc-l">……</span>23</span></a><a class="btoc-r" href="#zh-hant-appendix"><span class="btoc-k">書末　附錄</span><span class="btoc-t">解說與疑問回應一覽表</span><span class="btoc-p"><span class="btoc-l">……</span>28</span></a></div><div class="btoc-n">（2026年增補解說）</div></div>
 ※前言和正文的篇幅差不多一樣長。就是這樣一本書。
 
 <span class="page-marker">［頁4］</span>

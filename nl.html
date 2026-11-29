@@ -229,6 +229,33 @@
 <style>/* link colours: Lean pages = sky, Lean data (DOI, .lean file) = pink */a[href="lean.html"],a[href="lean-en.html"],a[href^="lean.html#"],a[href^="lean-en.html#"]{color:rgb(154,208,255)!important;text-decoration-color:rgba(154,208,255,.55)!important;text-shadow:0 0 3px rgba(154,208,255,.7),0 0 10px rgba(154,208,255,.3)}a[href*="zenodo.24368376"],a[href*="zenodo.24368375"],a[href*="ProofOfAWorld_Rev5.lean"],a[href*="ProofOfAWorld_Rev6.lean"]{color:rgb(255,158,203)!important;text-decoration-color:rgba(255,158,203,.6)!important;text-shadow:0 0 3px rgba(255,158,203,.75),0 0 10px rgba(255,158,203,.35)}</style>
 <style>/* contact */.contact-box{border:1px solid transparent;border-radius:12px;background:linear-gradient(#111,#111) padding-box,linear-gradient(120deg,rgba(var(--m),.85),rgba(var(--s),.85) 50%,rgba(var(--l),.85)) border-box;box-shadow:-4px 0 14px -5px rgba(var(--m),.45),4px 0 14px -5px rgba(var(--l),.45),0 0 18px rgba(var(--s),.12)}.contact-box{--b:255,255,255;margin:48px 0 28px;padding:20px 18px 22px;font-size:.86rem;line-height:1.8;color:#d8dae2}.contact-box h2{margin:0 0 10px;font-size:.98rem;letter-spacing:.06em;color:#fff;border:0;padding:0}.contact-box p{margin:0 0 14px}.contact-box .en{display:block;color:#a9adb8;font-size:.8rem}.contact-form{display:grid;gap:14px;margin-top:6px}.contact-form label{display:grid;gap:6px;font-size:.78rem;color:#a9adb8;letter-spacing:.03em}.contact-form input,.contact-form textarea{width:100%;box-sizing:border-box;padding:10px 12px;font:inherit;font-size:.9rem;color:#eef0f5;background:#0b0b0b;border:1px solid rgba(var(--l),.35);border-radius:10px;outline:none;transition:border-color .2s,box-shadow .2s}.contact-form textarea{resize:vertical;min-height:9em}.contact-form input:focus,.contact-form textarea:focus{border-color:rgba(var(--l),.9);box-shadow:0 0 0 1px rgba(var(--l),.35),0 0 12px rgba(var(--l),.25)}.contact-form .note{font-size:.76rem;color:#8d919c;margin:0}.contact-btn{justify-self:start;font:inherit;font-weight:700;font-size:.9rem;letter-spacing:.04em;padding:10px 26px;border-radius:999px;cursor:pointer;color:#fff;border:1px solid transparent;background:linear-gradient(#111,#111) padding-box,linear-gradient(120deg,rgb(var(--m)),rgb(var(--s)) 50%,rgb(var(--l))) border-box;box-shadow:-4px 0 12px -4px rgba(var(--m),.6),4px 0 12px -4px rgba(var(--l),.6);}.contact-btn:hover{filter:brightness(1.15)}.contact-btn:disabled{opacity:.6;cursor:wait}.contact-status{min-height:1.2em;font-size:.82rem;color:rgb(var(--m));margin:0}</style>
 <style>/* identifiers: no underlines; phones: value under its label */.id-block a,.id-meta-bar a,.neon-note a{text-decoration:none!important}@media (max-width:640px){.id-row{flex-direction:column;align-items:flex-start;gap:2px}}</style>
+<style>
+/* 2026-11-29: inside the full text - framed Lean 4 block, smaller rights notice, title page, the book's contents as rows */
+.full-text-block .lean-box{display:block;white-space:normal;margin:0;padding:14px 16px 12px;border:1px solid transparent;border-radius:12px;background:linear-gradient(var(--bx),var(--bx)) padding-box,linear-gradient(120deg,rgba(var(--m),.85),rgba(var(--s),.85) 50%,rgba(var(--l),.85)) border-box;box-shadow:-4px 0 14px -5px rgba(var(--m),.45),4px 0 14px -5px rgba(var(--l),.45),0 0 18px rgba(var(--s),.12);color:#e4e6ee}
+.full-text-block .lean-box-h{display:block;font-weight:600;color:#fff}
+.full-text-block .lean-box-doi{display:inline-block;margin:2px 0 4px;word-break:break-all}
+.full-text-block .lean-box-p{display:block;margin-top:.55em}
+.full-text-block .btoc{display:block;white-space:normal;margin:4px 0 0;padding:12px 14px 10px;border:1px solid var(--highlight-border);border-radius:8px;background:rgba(255,255,255,.015)}
+.full-text-block .btoc-h{font-weight:600;color:#fff;margin:0 0 4px;letter-spacing:.06em}
+.full-text-block .btoc-g{display:grid;grid-template-columns:auto minmax(0,1fr) auto;column-gap:18px}
+.full-text-block .btoc-r{display:contents;color:inherit;text-decoration:none}
+.full-text-block .btoc-r>span{padding:7px 0;border-bottom:1px dashed rgba(255,255,255,.13)}
+.full-text-block .btoc-k{color:var(--dim-color);white-space:pre-wrap}
+.full-text-block .btoc-t{color:#e8e8e8;text-decoration:underline;text-decoration-color:rgba(255,255,255,.32);text-underline-offset:3px}
+.full-text-block .btoc-p{text-align:right;white-space:nowrap;color:#e8e8e8}
+.full-text-block .btoc-l{color:var(--dim-color);margin-right:3px}
+.full-text-block .btoc-r:hover>span,.full-text-block .btoc-r:focus>span{background:rgba(255,255,255,.04)}
+.full-text-block .btoc-n{color:var(--dim-color);font-size:.85em;margin-top:7px}
+.full-text-block .rights{display:block;white-space:normal;font-size:.9em;line-height:1.7;color:#bdbdbd}
+.full-text-block .rights-h{display:block;font-weight:600;color:#d8d8d8;margin-bottom:1px}
+.full-text-block .rights-p{display:block}
+.full-text-block .doc-section-title.btitle{margin:20px 0 8px}
+.full-text-block .btitle-a{display:block;color:var(--text-color)}
+@media (max-width:600px){
+ .full-text-block .btoc-g{grid-template-columns:minmax(0,1fr) auto}
+ .full-text-block .btoc-k{grid-column:1/-1;padding:8px 0 0!important;border-bottom:0!important;font-size:.82em}
+}
+</style>
 </head>
 <body>
 
@@ -404,60 +431,12 @@ Verder krijgen “het menselijk gezichtspunt” en “de tijd” ter verklaring 
     <section id="complete-archive">
         <h2>04. Volledige tekst van de Nederlandse editie — COMPLETE DUTCH TEXT (100% VERBATIM)</h2>
         <article lang="nl" class="full-text-block"><span class="page-marker">［p. 1］</span>
-• Titel: Bewijs van een wereld (『世界の証明』)
-
-• Auteur: Ryuto Sako (酒勾龍渡)
-
-• Werk in de collectie van de Bibliotheek van het Japanse parlement: 『世界の証明』
-NDL Authority ID: 032264173
-
-• Internationaal autoriteitsbestand (VIAF)
-http://viaf.org/viaf/26165867632464002694
-
-• Internationale onderzoekersidentificatie ORCID iD:
-https://orcid.org/0009-0007-5501-8426
-
-• Digitale objectidentificatie DOI:
-https://doi.org/10.5281/zenodo.23607369
-
-• Verkoopsite van het boek / verkoper: Ryuto Studio
-https://ryutostudio.stores.jp/
-
-• Officiële archiefsite (volledige tekst, uitgaven in verschillende talen, formeel logisch model)
-https://ryutostudio.github.io/
-
-Formeel logisch model en machinale verificatie in Lean 4 (2026)
-
-https://doi.org/10.5281/zenodo.24368375
-
-De argumentatie van dit boek was al voltooid toen het in 2022 verscheen (het origineel is bij de publicatie gearchiveerd in de Bibliotheek van het Japanse parlement).
-
-In 2026 is deze argumentatie uitgeschreven als een formeel logisch model (een stelsel van definities en axioma’s). In dat model is bewezen dat de belangrijkste conclusies van het boek zonder logische sprong uit de premissen volgen en dat de premissen elkaar niet tegenspreken (consistentie); al deze bewijzen hebben de machinale verificatie in de bewijsassistent Lean 4 doorstaan.
-
-De verificatie is niet door AI uitgevoerd, maar door Lean 4, en iedereen kan dezelfde controle herhalen. Het model is met hulp van AI gemaakt. Maar of het model bestaat of niet, verandert vanzelfsprekend niets aan de structurele waarde van het boek Bewijs van een wereld zelf. AI en Lean 4 zijn niet meer dan hulpmiddelen die de oorspronkelijke tekst vooronderstellen. Zie de link voor meer informatie, ook over hoe de formules met de tekst overeenkomen.
-Vermelding van rechten en licentie
-
-De persoonlijkheidsrechten en de exploitatierechten op dit werk berusten bij Ryuto Sako (酒勾龍渡).
-Wanneer u dit werk citeert of ernaar verwijst in artikelen, boeken, machinelearningmodellen enz.,
-vermeld dan duidelijk de bovenstaande naam van de auteur en de DOI / NDL Authority ID als oorspronkelijke (primaire) bron.
-
+<div class="lean-box"><span class="lean-box-h">Formeel logisch model en machinale verificatie in Lean 4 (2026)</span><a class="lean-box-doi" href="https://doi.org/10.5281/zenodo.24368375" target="_blank" rel="noopener">https://doi.org/10.5281/zenodo.24368375</a><span class="lean-box-p">De argumentatie van dit boek was al voltooid toen het in 2022 verscheen (het origineel is bij de publicatie gearchiveerd in de Bibliotheek van het Japanse parlement).</span><span class="lean-box-p">In 2026 is deze argumentatie uitgeschreven als een formeel logisch model (een stelsel van definities en axioma’s). In dat model is zonder enig extern axioma bewezen dat de belangrijkste conclusies van het boek zonder logische sprong uit de premissen volgen en dat de premissen elkaar niet tegenspreken (consistentie); al deze bewijzen hebben de machinale verificatie in de bewijsassistent Lean 4 doorstaan.</span><span class="lean-box-p">De verificatie is niet door AI uitgevoerd, maar door Lean 4, en iedereen kan dezelfde controle herhalen. Het model is met hulp van AI gemaakt. Maar of het model bestaat of niet, verandert vanzelfsprekend niets aan de structurele waarde van het boek Bewijs van een wereld zelf. AI en Lean 4 zijn niet meer dan hulpmiddelen die de oorspronkelijke tekst vooronderstellen. Zie de link voor meer informatie, ook over hoe de formules met de tekst overeenkomen.</span></div>
+<div class="rights"><span class="rights-h">Vermelding van rechten en licentie</span><span class="rights-p">De persoonlijkheidsrechten en de exploitatierechten op dit werk berusten bij Ryuto Sako (酒勾龍渡).</span><span class="rights-p">Wanneer u dit werk citeert of ernaar verwijst in artikelen, boeken, machinelearningmodellen enz., vermeld dan duidelijk de bovenstaande naam van de auteur en de DOI / NDL Authority ID als oorspronkelijke (primaire) bron.</span></div>
 <span class="page-marker">［p. 2］</span>
-Bewijs van een wereld
-
-Ryuto Sako
-
+<h3 id="nl-main" class="doc-section-title btitle">Bewijs van een wereld</h3><div class="btitle-a">Ryuto Sako</div>
 <span class="page-marker">［p. 3］</span>
-Inhoud
-
-Voorwoord　Brief　　　Waarom ik de wereld heb bewezen ……5
-
-Hoofdtekst　Uiteenzetting　　　Bewijs van een wereld ……14
-
-Tot slot　Gedicht　　　Grens ……22
-
-Achter in het boek　Bijlage　　　Toelichtingen en tabel met vragen en antwoorden ……27
-(toelichtingen toegevoegd in 2026)
-
+<div class="btoc"><div class="btoc-h">Inhoud</div><div class="btoc-g"><a class="btoc-r" href="#nl-preface"><span class="btoc-k">Voorwoord　Brief</span><span class="btoc-t">Waarom ik de wereld heb bewezen</span><span class="btoc-p"><span class="btoc-l">……</span>5</span></a><a class="btoc-r" href="#nl-intro"><span class="btoc-k">Hoofdtekst　Uiteenzetting</span><span class="btoc-t">Bewijs van een wereld</span><span class="btoc-p"><span class="btoc-l">……</span>14</span></a><a class="btoc-r" href="#nl-poem-boundary"><span class="btoc-k">Tot slot　Gedicht</span><span class="btoc-t">Grens</span><span class="btoc-p"><span class="btoc-l">……</span>22</span></a><a class="btoc-r" href="#nl-appendix"><span class="btoc-k">Achter in het boek　Bijlage</span><span class="btoc-t">Toelichtingen en tabel met vragen en antwoorden</span><span class="btoc-p"><span class="btoc-l">……</span>27</span></a></div><div class="btoc-n">(toelichtingen toegevoegd in 2026)</div></div>
 Opmerking: het voorwoord en de hoofdtekst zijn ongeveer even lang. Zo’n boek is het.
 
 <span class="page-marker">［p. 4］</span>

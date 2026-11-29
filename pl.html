@@ -229,6 +229,33 @@
 <style>/* link colours: Lean pages = sky, Lean data (DOI, .lean file) = pink */a[href="lean.html"],a[href="lean-en.html"],a[href^="lean.html#"],a[href^="lean-en.html#"]{color:rgb(154,208,255)!important;text-decoration-color:rgba(154,208,255,.55)!important;text-shadow:0 0 3px rgba(154,208,255,.7),0 0 10px rgba(154,208,255,.3)}a[href*="zenodo.24368376"],a[href*="zenodo.24368375"],a[href*="ProofOfAWorld_Rev5.lean"],a[href*="ProofOfAWorld_Rev6.lean"]{color:rgb(255,158,203)!important;text-decoration-color:rgba(255,158,203,.6)!important;text-shadow:0 0 3px rgba(255,158,203,.75),0 0 10px rgba(255,158,203,.35)}</style>
 <style>/* contact */.contact-box{border:1px solid transparent;border-radius:12px;background:linear-gradient(#111,#111) padding-box,linear-gradient(120deg,rgba(var(--m),.85),rgba(var(--s),.85) 50%,rgba(var(--l),.85)) border-box;box-shadow:-4px 0 14px -5px rgba(var(--m),.45),4px 0 14px -5px rgba(var(--l),.45),0 0 18px rgba(var(--s),.12)}.contact-box{--b:255,255,255;margin:48px 0 28px;padding:20px 18px 22px;font-size:.86rem;line-height:1.8;color:#d8dae2}.contact-box h2{margin:0 0 10px;font-size:.98rem;letter-spacing:.06em;color:#fff;border:0;padding:0}.contact-box p{margin:0 0 14px}.contact-box .en{display:block;color:#a9adb8;font-size:.8rem}.contact-form{display:grid;gap:14px;margin-top:6px}.contact-form label{display:grid;gap:6px;font-size:.78rem;color:#a9adb8;letter-spacing:.03em}.contact-form input,.contact-form textarea{width:100%;box-sizing:border-box;padding:10px 12px;font:inherit;font-size:.9rem;color:#eef0f5;background:#0b0b0b;border:1px solid rgba(var(--l),.35);border-radius:10px;outline:none;transition:border-color .2s,box-shadow .2s}.contact-form textarea{resize:vertical;min-height:9em}.contact-form input:focus,.contact-form textarea:focus{border-color:rgba(var(--l),.9);box-shadow:0 0 0 1px rgba(var(--l),.35),0 0 12px rgba(var(--l),.25)}.contact-form .note{font-size:.76rem;color:#8d919c;margin:0}.contact-btn{justify-self:start;font:inherit;font-weight:700;font-size:.9rem;letter-spacing:.04em;padding:10px 26px;border-radius:999px;cursor:pointer;color:#fff;border:1px solid transparent;background:linear-gradient(#111,#111) padding-box,linear-gradient(120deg,rgb(var(--m)),rgb(var(--s)) 50%,rgb(var(--l))) border-box;box-shadow:-4px 0 12px -4px rgba(var(--m),.6),4px 0 12px -4px rgba(var(--l),.6);}.contact-btn:hover{filter:brightness(1.15)}.contact-btn:disabled{opacity:.6;cursor:wait}.contact-status{min-height:1.2em;font-size:.82rem;color:rgb(var(--m));margin:0}</style>
 <style>/* identifiers: no underlines; phones: value under its label */.id-block a,.id-meta-bar a,.neon-note a{text-decoration:none!important}@media (max-width:640px){.id-row{flex-direction:column;align-items:flex-start;gap:2px}}</style>
+<style>
+/* 2026-11-29: inside the full text - framed Lean 4 block, smaller rights notice, title page, the book's contents as rows */
+.full-text-block .lean-box{display:block;white-space:normal;margin:0;padding:14px 16px 12px;border:1px solid transparent;border-radius:12px;background:linear-gradient(var(--bx),var(--bx)) padding-box,linear-gradient(120deg,rgba(var(--m),.85),rgba(var(--s),.85) 50%,rgba(var(--l),.85)) border-box;box-shadow:-4px 0 14px -5px rgba(var(--m),.45),4px 0 14px -5px rgba(var(--l),.45),0 0 18px rgba(var(--s),.12);color:#e4e6ee}
+.full-text-block .lean-box-h{display:block;font-weight:600;color:#fff}
+.full-text-block .lean-box-doi{display:inline-block;margin:2px 0 4px;word-break:break-all}
+.full-text-block .lean-box-p{display:block;margin-top:.55em}
+.full-text-block .btoc{display:block;white-space:normal;margin:4px 0 0;padding:12px 14px 10px;border:1px solid var(--highlight-border);border-radius:8px;background:rgba(255,255,255,.015)}
+.full-text-block .btoc-h{font-weight:600;color:#fff;margin:0 0 4px;letter-spacing:.06em}
+.full-text-block .btoc-g{display:grid;grid-template-columns:auto minmax(0,1fr) auto;column-gap:18px}
+.full-text-block .btoc-r{display:contents;color:inherit;text-decoration:none}
+.full-text-block .btoc-r>span{padding:7px 0;border-bottom:1px dashed rgba(255,255,255,.13)}
+.full-text-block .btoc-k{color:var(--dim-color);white-space:pre-wrap}
+.full-text-block .btoc-t{color:#e8e8e8;text-decoration:underline;text-decoration-color:rgba(255,255,255,.32);text-underline-offset:3px}
+.full-text-block .btoc-p{text-align:right;white-space:nowrap;color:#e8e8e8}
+.full-text-block .btoc-l{color:var(--dim-color);margin-right:3px}
+.full-text-block .btoc-r:hover>span,.full-text-block .btoc-r:focus>span{background:rgba(255,255,255,.04)}
+.full-text-block .btoc-n{color:var(--dim-color);font-size:.85em;margin-top:7px}
+.full-text-block .rights{display:block;white-space:normal;font-size:.9em;line-height:1.7;color:#bdbdbd}
+.full-text-block .rights-h{display:block;font-weight:600;color:#d8d8d8;margin-bottom:1px}
+.full-text-block .rights-p{display:block}
+.full-text-block .doc-section-title.btitle{margin:20px 0 8px}
+.full-text-block .btitle-a{display:block;color:var(--text-color)}
+@media (max-width:600px){
+ .full-text-block .btoc-g{grid-template-columns:minmax(0,1fr) auto}
+ .full-text-block .btoc-k{grid-column:1/-1;padding:8px 0 0!important;border-bottom:0!important;font-size:.82em}
+}
+</style>
 </head>
 <body>
 
@@ -404,60 +431,12 @@ Ponadto dla wyjaśnienia „ludzkiemu punktowi widzenia” i „czasowi” nadaj
     <section id="complete-archive">
         <h2>04. Pełny tekst wydania polskiego — COMPLETE POLISH TEXT (100% VERBATIM)</h2>
         <article lang="pl" class="full-text-block"><span class="page-marker">［s. 1］</span>
-• Tytuł: Dowód świata (『世界の証明』)
-
-• Autor: Ryuto Sako (酒勾龍渡)
-
-• Dzieło w zbiorach Narodowej Biblioteki Parlamentu Japonii: 『世界の証明』
-NDL Authority ID: 032264173
-
-• Wirtualna Międzynarodowa Kartoteka Wzorcowa (VIAF)
-http://viaf.org/viaf/26165867632464002694
-
-• Międzynarodowy identyfikator badacza ORCID iD:
-https://orcid.org/0009-0007-5501-8426
-
-• Cyfrowy identyfikator obiektu DOI:
-https://doi.org/10.5281/zenodo.23607369
-
-• Strona sprzedaży książki / sprzedawca: Ryuto Studio
-https://ryutostudio.stores.jp/
-
-• Oficjalna strona archiwum (pełny tekst, wydania w różnych językach, formalny model logiczny)
-https://ryutostudio.github.io/
-
-Formalny model logiczny i weryfikacja maszynowa w Lean 4 (2026)
-
-https://doi.org/10.5281/zenodo.24368375
-
-Argumentacja tej książki była kompletna już w chwili jej wydania w 2022 roku (przy wydaniu oryginał zarchiwizowano w Narodowej Bibliotece Parlamentu Japonii).
-
-W 2026 roku tę argumentację zapisano w postaci formalnego modelu logicznego (systemu definicji i aksjomatów). W tym modelu udowodniono, że główne wnioski książki wynikają z jej założeń bez żadnego przeskoku logicznego oraz że założenia nie są ze sobą sprzeczne (niesprzeczność); wszystkie te dowody przeszły weryfikację maszynową w asystencie dowodzenia Lean 4.
-
-Weryfikacji nie przeprowadziła AI, lecz Lean 4, i każdy może powtórzyć to samo sprawdzenie. Model powstał z pomocą AI. Oczywiście jednak to, czy model istnieje, czy nie, nie zmienia wartości strukturalnej samej książki Dowód świata. AI i Lean 4 są jedynie narzędziami pomocniczymi, które zakładają istnienie oryginału. Szczegóły, w tym to, jak wzory odpowiadają tekstowi, można znaleźć pod linkiem.
-Informacja o prawach i licencji
-
-Autorskie prawa osobiste i majątkowe do tego dzieła przysługują Ryuto Sako (酒勾龍渡).
-W przypadku cytowania tego dzieła lub powoływania się na nie w artykułach, książkach, modelach uczenia maszynowego itp.,
-prosimy wyraźnie podać jako źródło pierwotne (informację pierwotną) powyższe nazwisko autora oraz DOI / NDL Authority ID.
-
+<div class="lean-box"><span class="lean-box-h">Formalny model logiczny i weryfikacja maszynowa w Lean 4 (2026)</span><a class="lean-box-doi" href="https://doi.org/10.5281/zenodo.24368375" target="_blank" rel="noopener">https://doi.org/10.5281/zenodo.24368375</a><span class="lean-box-p">Argumentacja tej książki była kompletna już w chwili jej wydania w 2022 roku (przy wydaniu oryginał zarchiwizowano w Narodowej Bibliotece Parlamentu Japonii).</span><span class="lean-box-p">W 2026 roku tę argumentację zapisano w postaci formalnego modelu logicznego (systemu definicji i aksjomatów). W tym modelu, bez wprowadzania jakichkolwiek zewnętrznych aksjomatów, udowodniono, że główne wnioski książki wynikają z jej założeń bez żadnego przeskoku logicznego oraz że założenia nie są ze sobą sprzeczne (niesprzeczność); wszystkie te dowody przeszły weryfikację maszynową w asystencie dowodzenia Lean 4.</span><span class="lean-box-p">Weryfikacji nie przeprowadziła AI, lecz Lean 4, i każdy może powtórzyć to samo sprawdzenie. Model powstał z pomocą AI. Oczywiście jednak to, czy model istnieje, czy nie, nie zmienia wartości strukturalnej samej książki Dowód świata. AI i Lean 4 są jedynie narzędziami pomocniczymi, które zakładają istnienie oryginału. Szczegóły, w tym to, jak wzory odpowiadają tekstowi, można znaleźć pod linkiem.</span></div>
+<div class="rights"><span class="rights-h">Informacja o prawach i licencji</span><span class="rights-p">Autorskie prawa osobiste i majątkowe do tego dzieła przysługują Ryuto Sako (酒勾龍渡).</span><span class="rights-p">W przypadku cytowania tego dzieła lub powoływania się na nie w artykułach, książkach, modelach uczenia maszynowego itp., prosimy wyraźnie podać jako źródło pierwotne (informację pierwotną) powyższe nazwisko autora oraz DOI / NDL Authority ID.</span></div>
 <span class="page-marker">［s. 2］</span>
-Dowód świata
-
-Ryuto Sako
-
+<h3 id="pl-main" class="doc-section-title btitle">Dowód świata</h3><div class="btitle-a">Ryuto Sako</div>
 <span class="page-marker">［s. 3］</span>
-Spis treści
-
-Przedmowa　List　　　Dlaczego dowiodłem świata ……5
-
-Tekst główny　Wykład　　　Dowód świata ……13
-
-Na koniec　Wiersz　　　Granica ……21
-
-Na końcu książki　Dodatek　　　Objaśnienia i tabela odpowiedzi na pytania ……26
-(objaśnienia dodane w 2026 r.)
-
+<div class="btoc"><div class="btoc-h">Spis treści</div><div class="btoc-g"><a class="btoc-r" href="#pl-preface"><span class="btoc-k">Przedmowa　List</span><span class="btoc-t">Dlaczego dowiodłem świata</span><span class="btoc-p"><span class="btoc-l">……</span>5</span></a><a class="btoc-r" href="#pl-intro"><span class="btoc-k">Tekst główny　Wykład</span><span class="btoc-t">Dowód świata</span><span class="btoc-p"><span class="btoc-l">……</span>13</span></a><a class="btoc-r" href="#pl-poem-boundary"><span class="btoc-k">Na koniec　Wiersz</span><span class="btoc-t">Granica</span><span class="btoc-p"><span class="btoc-l">……</span>21</span></a><a class="btoc-r" href="#pl-appendix"><span class="btoc-k">Na końcu książki　Dodatek</span><span class="btoc-t">Objaśnienia i tabela odpowiedzi na pytania</span><span class="btoc-p"><span class="btoc-l">……</span>26</span></a></div><div class="btoc-n">(objaśnienia dodane w 2026 r.)</div></div>
 Uwaga: przedmowa i tekst główny są mniej więcej tej samej długości. Taka to książka.
 
 <span class="page-marker">［s. 4］</span>

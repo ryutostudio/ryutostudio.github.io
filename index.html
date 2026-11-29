@@ -386,6 +386,33 @@
 <style>/* link colours: Lean pages = sky, Lean data (DOI, .lean file) = pink */a[href="lean.html"],a[href="lean-en.html"],a[href^="lean.html#"],a[href^="lean-en.html#"]{color:rgb(154,208,255)!important;text-decoration-color:rgba(154,208,255,.55)!important;text-shadow:0 0 3px rgba(154,208,255,.7),0 0 10px rgba(154,208,255,.3)}a[href*="zenodo.24368376"],a[href*="zenodo.24368375"],a[href*="ProofOfAWorld_Rev5.lean"],a[href*="ProofOfAWorld_Rev6.lean"]{color:rgb(255,158,203)!important;text-decoration-color:rgba(255,158,203,.6)!important;text-shadow:0 0 3px rgba(255,158,203,.75),0 0 10px rgba(255,158,203,.35)}/* contact */.contact-box{border:1px solid transparent;border-radius:12px;background:linear-gradient(#111,#111) padding-box,linear-gradient(120deg,rgba(var(--m),.85),rgba(var(--s),.85) 50%,rgba(var(--l),.85)) border-box;box-shadow:-4px 0 14px -5px rgba(var(--m),.45),4px 0 14px -5px rgba(var(--l),.45),0 0 18px rgba(var(--s),.12)}.contact-box{--b:255,255,255;margin:48px 0 28px;padding:20px 18px 22px;font-size:.86rem;line-height:1.8;color:#d8dae2}.contact-box h2{margin:0 0 10px;font-size:.98rem;letter-spacing:.06em;color:#fff;border:0;padding:0}.contact-box p{margin:0 0 14px}.contact-box .en{display:block;color:#a9adb8;font-size:.8rem}.contact-form{display:grid;gap:14px;margin-top:6px}.contact-form label{display:grid;gap:6px;font-size:.78rem;color:#a9adb8;letter-spacing:.03em}.contact-form input,.contact-form textarea{width:100%;box-sizing:border-box;padding:10px 12px;font:inherit;font-size:.9rem;color:#eef0f5;background:#0b0b0b;border:1px solid rgba(var(--l),.35);border-radius:10px;outline:none;transition:border-color .2s,box-shadow .2s}.contact-form textarea{resize:vertical;min-height:9em}.contact-form input:focus,.contact-form textarea:focus{border-color:rgba(var(--l),.9);box-shadow:0 0 0 1px rgba(var(--l),.35),0 0 12px rgba(var(--l),.25)}.contact-form .note{font-size:.76rem;color:#8d919c;margin:0}.contact-btn{justify-self:start;font:inherit;font-weight:700;font-size:.9rem;letter-spacing:.04em;padding:10px 26px;border-radius:999px;cursor:pointer;color:#fff;border:1px solid transparent;background:linear-gradient(#111,#111) padding-box,linear-gradient(120deg,rgb(var(--m)),rgb(var(--s)) 50%,rgb(var(--l))) border-box;box-shadow:-4px 0 12px -4px rgba(var(--m),.6),4px 0 12px -4px rgba(var(--l),.6);}.contact-btn:hover{filter:brightness(1.15)}.contact-btn:disabled{opacity:.6;cursor:wait}.contact-status{min-height:1.2em;font-size:.82rem;color:rgb(var(--m));margin:0}</style>
 <style>/* identifiers: no underlines; phones: value under its label */.id-block a,.id-meta-bar a,.neon-note a{text-decoration:none!important}@media (max-width:640px){.id-row{flex-direction:column;align-items:flex-start;gap:2px}}</style>
 <script>(function(){var h=location.hash;if(/^#(ja-|japanese-complete-archive$)/.test(h)){location.replace("ja.html"+h);}})();</script>
+<style>
+/* 2026-11-29: inside the full text - framed Lean 4 block, smaller rights notice, title page, the book's contents as rows */
+.full-text-block .lean-box{display:block;white-space:normal;margin:0;padding:14px 16px 12px;border:1px solid transparent;border-radius:12px;background:linear-gradient(var(--bx),var(--bx)) padding-box,linear-gradient(120deg,rgba(var(--m),.85),rgba(var(--s),.85) 50%,rgba(var(--l),.85)) border-box;box-shadow:-4px 0 14px -5px rgba(var(--m),.45),4px 0 14px -5px rgba(var(--l),.45),0 0 18px rgba(var(--s),.12);color:#e4e6ee}
+.full-text-block .lean-box-h{display:block;font-weight:600;color:#fff}
+.full-text-block .lean-box-doi{display:inline-block;margin:2px 0 4px;word-break:break-all}
+.full-text-block .lean-box-p{display:block;margin-top:.55em}
+.full-text-block .btoc{display:block;white-space:normal;margin:4px 0 0;padding:12px 14px 10px;border:1px solid var(--highlight-border);border-radius:8px;background:rgba(255,255,255,.015)}
+.full-text-block .btoc-h{font-weight:600;color:#fff;margin:0 0 4px;letter-spacing:.06em}
+.full-text-block .btoc-g{display:grid;grid-template-columns:auto minmax(0,1fr) auto;column-gap:18px}
+.full-text-block .btoc-r{display:contents;color:inherit;text-decoration:none}
+.full-text-block .btoc-r>span{padding:7px 0;border-bottom:1px dashed rgba(255,255,255,.13)}
+.full-text-block .btoc-k{color:var(--dim-color);white-space:pre-wrap}
+.full-text-block .btoc-t{color:#e8e8e8;text-decoration:underline;text-decoration-color:rgba(255,255,255,.32);text-underline-offset:3px}
+.full-text-block .btoc-p{text-align:right;white-space:nowrap;color:#e8e8e8}
+.full-text-block .btoc-l{color:var(--dim-color);margin-right:3px}
+.full-text-block .btoc-r:hover>span,.full-text-block .btoc-r:focus>span{background:rgba(255,255,255,.04)}
+.full-text-block .btoc-n{color:var(--dim-color);font-size:.85em;margin-top:7px}
+.full-text-block .rights{display:block;white-space:normal;font-size:.9em;line-height:1.7;color:#bdbdbd}
+.full-text-block .rights-h{display:block;font-weight:600;color:#d8d8d8;margin-bottom:1px}
+.full-text-block .rights-p{display:block}
+.full-text-block .doc-section-title.btitle{margin:20px 0 8px}
+.full-text-block .btitle-a{display:block;color:var(--text-color)}
+@media (max-width:600px){
+ .full-text-block .btoc-g{grid-template-columns:minmax(0,1fr) auto}
+ .full-text-block .btoc-k{grid-column:1/-1;padding:8px 0 0!important;border-bottom:0!important;font-size:.82em}
+}
+</style>
 </head>
 <body>
 
@@ -568,55 +595,12 @@ Although "the human standpoint" and "time" are given the form of "conveniences" 
     <section id="english-complete-archive">
         <h2>04. COMPLETE PRIMARY TEXT — ENGLISH EDITION (100% VERBATIM)</h2>
         <article lang="en" class="full-text-block"><span class="page-marker">［p.1］</span>
-• Title: Proof of a World (『世界の証明』)
-
-• Author: Ryuto Sako (酒勾龍渡)
-
-• Held in the collection of the National Diet Library of Japan: 『世界の証明』
-NDL Authority ID: 032264173
-
-• Virtual International Authority File (VIAF)
-http://viaf.org/viaf/26165867632464002694
-
-• ORCID iD (Open Researcher and Contributor ID):
-https://orcid.org/0009-0007-5501-8426
-
-• Digital Object Identifier (DOI):
-https://doi.org/10.5281/zenodo.23607369
-
-• Book sales site/ Seller: Ryuto Studio
-https://ryutostudio.stores.jp/
-
-• Official archive site (full text, language editions, formal logic model):
-https://ryutostudio.github.io/
-
-Formal logic model and machine verification in Lean 4 (2026)
-https://doi.org/10.5281/zenodo.24368375
-The argument of this book was complete when it was published in 2022 (the original was archived at the National Diet Library of Japan on publication).
-In 2026 the argument was written out as a formal logic model (a system of definitions and axioms). In that model it is proved that the book’s main conclusions follow from its premises without any logical gap, and that the premises do not contradict one another (consistency); every one of these proofs has passed machine verification in the proof assistant Lean 4.
-The verification was carried out not by AI but by Lean 4, and anyone can repeat it. The model was made with the help of AI. Naturally, however, whether the model exists or not does not change the structural value of the book Proof of a World itself: AI and Lean 4 are no more than auxiliary tools that presuppose the original text. For details, including how each formula corresponds to the text, see the link.
-
-Rights and licence notice
-The moral rights and copyright in this work belong to Ryuto Sako.
-When quoting or referring to this work in papers, other writings, AI training models and the like, please clearly cite the author’s name above and the DOI / NDL Authority ID as the original source (primary information).
-
+<div class="lean-box"><span class="lean-box-h">Formal logic model and machine verification in Lean 4 (2026)</span><a class="lean-box-doi" href="https://doi.org/10.5281/zenodo.24368375" target="_blank" rel="noopener">https://doi.org/10.5281/zenodo.24368375</a><span class="lean-box-p">The argument of this book was complete when it was published in 2022 (the original was archived at the National Diet Library of Japan on publication).</span><span class="lean-box-p">In 2026 the argument was written out as a formal logic model (a system of definitions and axioms). In that model it is proved, without bringing in any external axioms, that the book’s main conclusions follow from its premises without any logical gap, and that the premises do not contradict one another (consistency); every one of these proofs has passed machine verification in the proof assistant Lean 4.</span><span class="lean-box-p">The verification was carried out not by AI but by Lean 4, and anyone can repeat it. The model was made with the help of AI. Naturally, however, whether the model exists or not does not change the structural value of the book Proof of a World itself: AI and Lean 4 are no more than auxiliary tools that presuppose the original text. For details, including how each formula corresponds to the text, see the link.</span></div>
+<div class="rights"><span class="rights-h">Rights and licence notice</span><span class="rights-p">The moral rights and copyright in this work belong to Ryuto Sako.</span><span class="rights-p">When quoting or referring to this work in papers, other writings, AI training models and the like, please clearly cite the author’s name above and the DOI / NDL Authority ID as the original source (primary information).</span></div>
 <span class="page-marker">［p.2］</span>
-<h3 id="en-main" class="doc-section-title">Proof of a World</h3>
-
-Ryuto Sako
-
+<h3 id="en-main" class="doc-section-title btitle">Proof of a World</h3><div class="btitle-a">Ryuto Sako</div>
 <span class="page-marker">［p.3］</span>
-Contents
-
-Preface  Letter  Why I Proved the World  ··· 5
-
-Main Text  Discourse  Proof of a World  ··· 16
-
-Last  Poem  Boundary  ··· 24
-
-Back Matter  Appendix  Commentary and Table of Responses to Questions  ··· 28
-(Commentary added in 2026)
-
+<div class="btoc"><div class="btoc-h">Contents</div><div class="btoc-g"><a class="btoc-r" href="#en-preface"><span class="btoc-k">Preface  Letter</span><span class="btoc-t">Why I Proved the World</span><span class="btoc-p"><span class="btoc-l">···</span>5</span></a><a class="btoc-r" href="#en-intro"><span class="btoc-k">Main Text  Discourse</span><span class="btoc-t">Proof of a World</span><span class="btoc-p"><span class="btoc-l">···</span>16</span></a><a class="btoc-r" href="#en-poem-boundary"><span class="btoc-k">Last  Poem</span><span class="btoc-t">Boundary</span><span class="btoc-p"><span class="btoc-l">···</span>24</span></a><a class="btoc-r" href="#en-appendix"><span class="btoc-k">Back Matter  Appendix</span><span class="btoc-t">Commentary and Table of Responses to Questions</span><span class="btoc-p"><span class="btoc-l">···</span>28</span></a></div><div class="btoc-n">(Commentary added in 2026)</div></div>
 *The preface and the main text are about the same length. It’s that kind of book.
 
 <span class="page-marker">［p.4］</span>

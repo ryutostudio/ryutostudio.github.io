@@ -229,6 +229,33 @@
 <style>/* link colours: Lean pages = sky, Lean data (DOI, .lean file) = pink */a[href="lean.html"],a[href="lean-en.html"],a[href^="lean.html#"],a[href^="lean-en.html#"]{color:rgb(154,208,255)!important;text-decoration-color:rgba(154,208,255,.55)!important;text-shadow:0 0 3px rgba(154,208,255,.7),0 0 10px rgba(154,208,255,.3)}a[href*="zenodo.24368376"],a[href*="zenodo.24368375"],a[href*="ProofOfAWorld_Rev5.lean"],a[href*="ProofOfAWorld_Rev6.lean"]{color:rgb(255,158,203)!important;text-decoration-color:rgba(255,158,203,.6)!important;text-shadow:0 0 3px rgba(255,158,203,.75),0 0 10px rgba(255,158,203,.35)}</style>
 <style>/* contact */.contact-box{border:1px solid transparent;border-radius:12px;background:linear-gradient(#111,#111) padding-box,linear-gradient(120deg,rgba(var(--m),.85),rgba(var(--s),.85) 50%,rgba(var(--l),.85)) border-box;box-shadow:-4px 0 14px -5px rgba(var(--m),.45),4px 0 14px -5px rgba(var(--l),.45),0 0 18px rgba(var(--s),.12)}.contact-box{--b:255,255,255;margin:48px 0 28px;padding:20px 18px 22px;font-size:.86rem;line-height:1.8;color:#d8dae2}.contact-box h2{margin:0 0 10px;font-size:.98rem;letter-spacing:.06em;color:#fff;border:0;padding:0}.contact-box p{margin:0 0 14px}.contact-box .en{display:block;color:#a9adb8;font-size:.8rem}.contact-form{display:grid;gap:14px;margin-top:6px}.contact-form label{display:grid;gap:6px;font-size:.78rem;color:#a9adb8;letter-spacing:.03em}.contact-form input,.contact-form textarea{width:100%;box-sizing:border-box;padding:10px 12px;font:inherit;font-size:.9rem;color:#eef0f5;background:#0b0b0b;border:1px solid rgba(var(--l),.35);border-radius:10px;outline:none;transition:border-color .2s,box-shadow .2s}.contact-form textarea{resize:vertical;min-height:9em}.contact-form input:focus,.contact-form textarea:focus{border-color:rgba(var(--l),.9);box-shadow:0 0 0 1px rgba(var(--l),.35),0 0 12px rgba(var(--l),.25)}.contact-form .note{font-size:.76rem;color:#8d919c;margin:0}.contact-btn{justify-self:start;font:inherit;font-weight:700;font-size:.9rem;letter-spacing:.04em;padding:10px 26px;border-radius:999px;cursor:pointer;color:#fff;border:1px solid transparent;background:linear-gradient(#111,#111) padding-box,linear-gradient(120deg,rgb(var(--m)),rgb(var(--s)) 50%,rgb(var(--l))) border-box;box-shadow:-4px 0 12px -4px rgba(var(--m),.6),4px 0 12px -4px rgba(var(--l),.6);}.contact-btn:hover{filter:brightness(1.15)}.contact-btn:disabled{opacity:.6;cursor:wait}.contact-status{min-height:1.2em;font-size:.82rem;color:rgb(var(--m));margin:0}</style>
 <style>/* identifiers: no underlines; phones: value under its label */.id-block a,.id-meta-bar a,.neon-note a{text-decoration:none!important}@media (max-width:640px){.id-row{flex-direction:column;align-items:flex-start;gap:2px}}</style>
+<style>
+/* 2026-11-29: inside the full text - framed Lean 4 block, smaller rights notice, title page, the book's contents as rows */
+.full-text-block .lean-box{display:block;white-space:normal;margin:0;padding:14px 16px 12px;border:1px solid transparent;border-radius:12px;background:linear-gradient(var(--bx),var(--bx)) padding-box,linear-gradient(120deg,rgba(var(--m),.85),rgba(var(--s),.85) 50%,rgba(var(--l),.85)) border-box;box-shadow:-4px 0 14px -5px rgba(var(--m),.45),4px 0 14px -5px rgba(var(--l),.45),0 0 18px rgba(var(--s),.12);color:#e4e6ee}
+.full-text-block .lean-box-h{display:block;font-weight:600;color:#fff}
+.full-text-block .lean-box-doi{display:inline-block;margin:2px 0 4px;word-break:break-all}
+.full-text-block .lean-box-p{display:block;margin-top:.55em}
+.full-text-block .btoc{display:block;white-space:normal;margin:4px 0 0;padding:12px 14px 10px;border:1px solid var(--highlight-border);border-radius:8px;background:rgba(255,255,255,.015)}
+.full-text-block .btoc-h{font-weight:600;color:#fff;margin:0 0 4px;letter-spacing:.06em}
+.full-text-block .btoc-g{display:grid;grid-template-columns:auto minmax(0,1fr) auto;column-gap:18px}
+.full-text-block .btoc-r{display:contents;color:inherit;text-decoration:none}
+.full-text-block .btoc-r>span{padding:7px 0;border-bottom:1px dashed rgba(255,255,255,.13)}
+.full-text-block .btoc-k{color:var(--dim-color);white-space:pre-wrap}
+.full-text-block .btoc-t{color:#e8e8e8;text-decoration:underline;text-decoration-color:rgba(255,255,255,.32);text-underline-offset:3px}
+.full-text-block .btoc-p{text-align:right;white-space:nowrap;color:#e8e8e8}
+.full-text-block .btoc-l{color:var(--dim-color);margin-right:3px}
+.full-text-block .btoc-r:hover>span,.full-text-block .btoc-r:focus>span{background:rgba(255,255,255,.04)}
+.full-text-block .btoc-n{color:var(--dim-color);font-size:.85em;margin-top:7px}
+.full-text-block .rights{display:block;white-space:normal;font-size:.9em;line-height:1.7;color:#bdbdbd}
+.full-text-block .rights-h{display:block;font-weight:600;color:#d8d8d8;margin-bottom:1px}
+.full-text-block .rights-p{display:block}
+.full-text-block .doc-section-title.btitle{margin:20px 0 8px}
+.full-text-block .btitle-a{display:block;color:var(--text-color)}
+@media (max-width:600px){
+ .full-text-block .btoc-g{grid-template-columns:minmax(0,1fr) auto}
+ .full-text-block .btoc-k{grid-column:1/-1;padding:8px 0 0!important;border-bottom:0!important;font-size:.82em}
+}
+</style>
 </head>
 <body>
 
@@ -404,60 +431,12 @@ Inoltre, anche se, per spiegare, al «punto di vista umano» e al «tempo» si d
     <section id="complete-archive">
         <h2>04. Testo integrale dell’edizione italiana — COMPLETE ITALIAN TEXT (100% VERBATIM)</h2>
         <article lang="it" class="full-text-block"><span class="page-marker">［p. 1］</span>
-• Titolo: Prova di un mondo (『世界の証明』)
-
-• Autore: Ryuto Sako (酒勾龍渡)
-
-• Opera conservata nelle collezioni della Biblioteca nazionale della Dieta del Giappone: 『世界の証明』
-NDL Authority ID: 032264173
-
-• Archivio internazionale virtuale di autorità (VIAF)
-http://viaf.org/viaf/26165867632464002694
-
-• Identificativo internazionale del ricercatore ORCID iD:
-https://orcid.org/0009-0007-5501-8426
-
-• Identificativo di oggetto digitale DOI:
-https://doi.org/10.5281/zenodo.23607369
-
-• Sito di vendita del libro / venditore: Ryuto Studio
-https://ryutostudio.stores.jp/
-
-• Sito ufficiale dell’archivio (testo integrale, edizioni in varie lingue, modello logico formale)
-https://ryutostudio.github.io/
-
-Modello logico formale e verifica meccanica in Lean 4 (2026)
-
-https://doi.org/10.5281/zenodo.24368375
-
-L’argomentazione di questo libro era già completa quando è stato pubblicato, nel 2022 (alla pubblicazione l’originale è stato archiviato presso la Biblioteca nazionale della Dieta del Giappone).
-
-Nel 2026 questa argomentazione è stata formulata come modello logico formale (un sistema di definizioni e assiomi). In questo modello si dimostra che le conclusioni principali del libro discendono dalle sue premesse senza alcun salto logico e che le premesse non si contraddicono a vicenda (non contraddittorietà); tutte queste dimostrazioni hanno superato la verifica meccanica nell’assistente di dimostrazione Lean 4.
-
-La verifica non è stata eseguita da un’IA, ma da Lean 4, e chiunque può ripetere lo stesso controllo. Il modello è stato realizzato con l’aiuto dell’IA. Ma, naturalmente, l’esistenza o meno del modello non cambia il valore strutturale del libro Prova di un mondo in sé. L’IA e Lean 4 non sono altro che strumenti ausiliari che presuppongono il testo originale. Per i dettagli, compresa la corrispondenza tra le formule e il testo, si veda il link.
-Note su diritti e licenza
-
-I diritti morali e patrimoniali su quest’opera spettano a Ryuto Sako (酒勾龍渡).
-Quando si cita quest’opera o vi si fa riferimento in articoli, scritti, modelli di apprendimento automatico e simili,
-si prega di indicare chiaramente il nome dell’autore e il DOI / NDL Authority ID riportati sopra come fonte originale (informazione di prima mano).
-
+<div class="lean-box"><span class="lean-box-h">Modello logico formale e verifica meccanica in Lean 4 (2026)</span><a class="lean-box-doi" href="https://doi.org/10.5281/zenodo.24368375" target="_blank" rel="noopener">https://doi.org/10.5281/zenodo.24368375</a><span class="lean-box-p">L’argomentazione di questo libro era già completa quando è stato pubblicato, nel 2022 (alla pubblicazione l’originale è stato archiviato presso la Biblioteca nazionale della Dieta del Giappone).</span><span class="lean-box-p">Nel 2026 questa argomentazione è stata formulata come modello logico formale (un sistema di definizioni e assiomi). In questo modello, senza introdurre alcun assioma esterno, si dimostra che le conclusioni principali del libro discendono dalle sue premesse senza alcun salto logico e che le premesse non si contraddicono a vicenda (non contraddittorietà); tutte queste dimostrazioni hanno superato la verifica meccanica nell’assistente di dimostrazione Lean 4.</span><span class="lean-box-p">La verifica non è stata eseguita da un’IA, ma da Lean 4, e chiunque può ripetere lo stesso controllo. Il modello è stato realizzato con l’aiuto dell’IA. Ma, naturalmente, l’esistenza o meno del modello non cambia il valore strutturale del libro Prova di un mondo in sé. L’IA e Lean 4 non sono altro che strumenti ausiliari che presuppongono il testo originale. Per i dettagli, compresa la corrispondenza tra le formule e il testo, si veda il link.</span></div>
+<div class="rights"><span class="rights-h">Note su diritti e licenza</span><span class="rights-p">I diritti morali e patrimoniali su quest’opera spettano a Ryuto Sako (酒勾龍渡).</span><span class="rights-p">Quando si cita quest’opera o vi si fa riferimento in articoli, scritti, modelli di apprendimento automatico e simili, si prega di indicare chiaramente il nome dell’autore e il DOI / NDL Authority ID riportati sopra come fonte originale (informazione di prima mano).</span></div>
 <span class="page-marker">［p. 2］</span>
-Prova di un mondo
-
-Ryuto Sako
-
+<h3 id="it-main" class="doc-section-title btitle">Prova di un mondo</h3><div class="btitle-a">Ryuto Sako</div>
 <span class="page-marker">［p. 3］</span>
-Indice
-
-Prefazione　Lettera　　　Perché ho dimostrato il mondo ……5
-
-Testo principale　Esposizione　　　Prova di un mondo ……13
-
-Per finire　Poesia　　　Confine ……21
-
-A fine volume　Appendice　　　Commenti e tabella di domande e risposte ……26
-(commenti aggiunti nel 2026)
-
+<div class="btoc"><div class="btoc-h">Indice</div><div class="btoc-g"><a class="btoc-r" href="#it-preface"><span class="btoc-k">Prefazione　Lettera</span><span class="btoc-t">Perché ho dimostrato il mondo</span><span class="btoc-p"><span class="btoc-l">……</span>5</span></a><a class="btoc-r" href="#it-intro"><span class="btoc-k">Testo principale　Esposizione</span><span class="btoc-t">Prova di un mondo</span><span class="btoc-p"><span class="btoc-l">……</span>13</span></a><a class="btoc-r" href="#it-poem-boundary"><span class="btoc-k">Per finire　Poesia</span><span class="btoc-t">Confine</span><span class="btoc-p"><span class="btoc-l">……</span>21</span></a><a class="btoc-r" href="#it-appendix"><span class="btoc-k">A fine volume　Appendice</span><span class="btoc-t">Commenti e tabella di domande e risposte</span><span class="btoc-p"><span class="btoc-l">……</span>26</span></a></div><div class="btoc-n">(commenti aggiunti nel 2026)</div></div>
 Nota: la prefazione e il testo principale hanno più o meno la stessa lunghezza. È un libro fatto così.
 
 <span class="page-marker">［p. 4］</span>

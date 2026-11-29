@@ -229,6 +229,33 @@
 <style>/* link colours: Lean pages = sky, Lean data (DOI, .lean file) = pink */a[href="lean.html"],a[href="lean-en.html"],a[href^="lean.html#"],a[href^="lean-en.html#"]{color:rgb(154,208,255)!important;text-decoration-color:rgba(154,208,255,.55)!important;text-shadow:0 0 3px rgba(154,208,255,.7),0 0 10px rgba(154,208,255,.3)}a[href*="zenodo.24368376"],a[href*="zenodo.24368375"],a[href*="ProofOfAWorld_Rev5.lean"],a[href*="ProofOfAWorld_Rev6.lean"]{color:rgb(255,158,203)!important;text-decoration-color:rgba(255,158,203,.6)!important;text-shadow:0 0 3px rgba(255,158,203,.75),0 0 10px rgba(255,158,203,.35)}</style>
 <style>/* contact */.contact-box{border:1px solid transparent;border-radius:12px;background:linear-gradient(#111,#111) padding-box,linear-gradient(120deg,rgba(var(--m),.85),rgba(var(--s),.85) 50%,rgba(var(--l),.85)) border-box;box-shadow:-4px 0 14px -5px rgba(var(--m),.45),4px 0 14px -5px rgba(var(--l),.45),0 0 18px rgba(var(--s),.12)}.contact-box{--b:255,255,255;margin:48px 0 28px;padding:20px 18px 22px;font-size:.86rem;line-height:1.8;color:#d8dae2}.contact-box h2{margin:0 0 10px;font-size:.98rem;letter-spacing:.06em;color:#fff;border:0;padding:0}.contact-box p{margin:0 0 14px}.contact-box .en{display:block;color:#a9adb8;font-size:.8rem}.contact-form{display:grid;gap:14px;margin-top:6px}.contact-form label{display:grid;gap:6px;font-size:.78rem;color:#a9adb8;letter-spacing:.03em}.contact-form input,.contact-form textarea{width:100%;box-sizing:border-box;padding:10px 12px;font:inherit;font-size:.9rem;color:#eef0f5;background:#0b0b0b;border:1px solid rgba(var(--l),.35);border-radius:10px;outline:none;transition:border-color .2s,box-shadow .2s}.contact-form textarea{resize:vertical;min-height:9em}.contact-form input:focus,.contact-form textarea:focus{border-color:rgba(var(--l),.9);box-shadow:0 0 0 1px rgba(var(--l),.35),0 0 12px rgba(var(--l),.25)}.contact-form .note{font-size:.76rem;color:#8d919c;margin:0}.contact-btn{justify-self:start;font:inherit;font-weight:700;font-size:.9rem;letter-spacing:.04em;padding:10px 26px;border-radius:999px;cursor:pointer;color:#fff;border:1px solid transparent;background:linear-gradient(#111,#111) padding-box,linear-gradient(120deg,rgb(var(--m)),rgb(var(--s)) 50%,rgb(var(--l))) border-box;box-shadow:-4px 0 12px -4px rgba(var(--m),.6),4px 0 12px -4px rgba(var(--l),.6);}.contact-btn:hover{filter:brightness(1.15)}.contact-btn:disabled{opacity:.6;cursor:wait}.contact-status{min-height:1.2em;font-size:.82rem;color:rgb(var(--m));margin:0}</style>
 <style>/* identifiers: no underlines; phones: value under its label */.id-block a,.id-meta-bar a,.neon-note a{text-decoration:none!important}@media (max-width:640px){.id-row{flex-direction:column;align-items:flex-start;gap:2px}}</style>
+<style>
+/* 2026-11-29: inside the full text - framed Lean 4 block, smaller rights notice, title page, the book's contents as rows */
+.full-text-block .lean-box{display:block;white-space:normal;margin:0;padding:14px 16px 12px;border:1px solid transparent;border-radius:12px;background:linear-gradient(var(--bx),var(--bx)) padding-box,linear-gradient(120deg,rgba(var(--m),.85),rgba(var(--s),.85) 50%,rgba(var(--l),.85)) border-box;box-shadow:-4px 0 14px -5px rgba(var(--m),.45),4px 0 14px -5px rgba(var(--l),.45),0 0 18px rgba(var(--s),.12);color:#e4e6ee}
+.full-text-block .lean-box-h{display:block;font-weight:600;color:#fff}
+.full-text-block .lean-box-doi{display:inline-block;margin:2px 0 4px;word-break:break-all}
+.full-text-block .lean-box-p{display:block;margin-top:.55em}
+.full-text-block .btoc{display:block;white-space:normal;margin:4px 0 0;padding:12px 14px 10px;border:1px solid var(--highlight-border);border-radius:8px;background:rgba(255,255,255,.015)}
+.full-text-block .btoc-h{font-weight:600;color:#fff;margin:0 0 4px;letter-spacing:.06em}
+.full-text-block .btoc-g{display:grid;grid-template-columns:auto minmax(0,1fr) auto;column-gap:18px}
+.full-text-block .btoc-r{display:contents;color:inherit;text-decoration:none}
+.full-text-block .btoc-r>span{padding:7px 0;border-bottom:1px dashed rgba(255,255,255,.13)}
+.full-text-block .btoc-k{color:var(--dim-color);white-space:pre-wrap}
+.full-text-block .btoc-t{color:#e8e8e8;text-decoration:underline;text-decoration-color:rgba(255,255,255,.32);text-underline-offset:3px}
+.full-text-block .btoc-p{text-align:right;white-space:nowrap;color:#e8e8e8}
+.full-text-block .btoc-l{color:var(--dim-color);margin-right:3px}
+.full-text-block .btoc-r:hover>span,.full-text-block .btoc-r:focus>span{background:rgba(255,255,255,.04)}
+.full-text-block .btoc-n{color:var(--dim-color);font-size:.85em;margin-top:7px}
+.full-text-block .rights{display:block;white-space:normal;font-size:.9em;line-height:1.7;color:#bdbdbd}
+.full-text-block .rights-h{display:block;font-weight:600;color:#d8d8d8;margin-bottom:1px}
+.full-text-block .rights-p{display:block}
+.full-text-block .doc-section-title.btitle{margin:20px 0 8px}
+.full-text-block .btitle-a{display:block;color:var(--text-color)}
+@media (max-width:600px){
+ .full-text-block .btoc-g{grid-template-columns:minmax(0,1fr) auto}
+ .full-text-block .btoc-k{grid-column:1/-1;padding:8px 0 0!important;border-bottom:0!important;font-size:.82em}
+}
+</style>
 </head>
 <body>
 
@@ -404,60 +431,12 @@ Ayrıca açıklama için “insan bakış açısı” ve “zaman” gibi şeyle
     <section id="complete-archive">
         <h2>04. Türkçe baskının tam metni — COMPLETE TURKISH TEXT (100% VERBATIM)</h2>
         <article lang="tr" class="full-text-block"><span class="page-marker">［s. 1］</span>
-• Eser adı: Bir Dünyanın Kanıtı (『世界の証明』)
-
-• Yazar: Ryuto Sako (酒勾龍渡)
-
-• Japonya Ulusal Parlamento Kütüphanesi koleksiyonundaki eser: 『世界の証明』
-NDL Authority ID: 032264173
-
-• Sanal Uluslararası Otorite Dosyası (VIAF)
-http://viaf.org/viaf/26165867632464002694
-
-• Uluslararası araştırmacı tanımlayıcısı ORCID iD:
-https://orcid.org/0009-0007-5501-8426
-
-• Dijital nesne tanımlayıcısı DOI:
-https://doi.org/10.5281/zenodo.23607369
-
-• Kitap satış sitesi / satıcı: Ryuto Studio
-https://ryutostudio.stores.jp/
-
-• Resmî arşiv sitesi (tam metin, farklı dillerdeki baskılar, biçimsel mantık modeli)
-https://ryutostudio.github.io/
-
-Biçimsel mantık modeli ve Lean 4 ile makine doğrulaması (2026)
-
-https://doi.org/10.5281/zenodo.24368375
-
-Bu kitabın argümanı, kitap 2022’de yayımlandığında zaten tamamlanmıştı (yayım sırasında asıl metin Japonya Ulusal Parlamento Kütüphanesinde arşivlendi).
-
-2026’da bu argüman, biçimsel bir mantık modeli (tanımlardan ve aksiyomlardan oluşan bir sistem) olarak ifade edildi. Bu modelde, kitabın başlıca sonuçlarının öncüllerden hiçbir mantık sıçraması olmadan çıktığı ve öncüllerin birbiriyle çelişmediği (çelişmezlik) kanıtlandı; bu kanıtların hepsi, kanıt asistanı Lean 4’te makine doğrulamasından geçti.
-
-Doğrulamayı yapan yapay zekâ değil, Lean 4’tür ve herkes aynı denetimi yeniden yapabilir. Model, yapay zekânın yardımıyla hazırlandı. Ancak elbette modelin var olup olmaması, Bir Dünyanın Kanıtı kitabının kendi yapısal değerini değiştirmez. Yapay zekâ ve Lean 4, asıl metni temel alan yardımcı araçlardan başka bir şey değildir. Formüllerin metne nasıl karşılık geldiği de dâhil olmak üzere ayrıntılar için bağlantıya bakınız.
-Haklar ve lisans bildirimi
-
-Bu eserin manevi hakları ve telif hakkı Ryuto Sako’ya (酒勾龍渡) aittir.
-Bu eseri makalelerde, kitaplarda, yapay zekâ modellerinin eğitiminde vb. alıntılarken veya kaynak gösterirken,
-lütfen yukarıdaki yazar adını ve DOI / NDL Authority ID bilgisini asıl kaynak (birincil bilgi) olarak açıkça belirtiniz.
-
+<div class="lean-box"><span class="lean-box-h">Biçimsel mantık modeli ve Lean 4 ile makine doğrulaması (2026)</span><a class="lean-box-doi" href="https://doi.org/10.5281/zenodo.24368375" target="_blank" rel="noopener">https://doi.org/10.5281/zenodo.24368375</a><span class="lean-box-p">Bu kitabın argümanı, kitap 2022’de yayımlandığında zaten tamamlanmıştı (yayım sırasında asıl metin Japonya Ulusal Parlamento Kütüphanesinde arşivlendi).</span><span class="lean-box-p">2026’da bu argüman, biçimsel bir mantık modeli (tanımlardan ve aksiyomlardan oluşan bir sistem) olarak ifade edildi. Bu modelde, hiçbir dış aksiyom eklenmeden, kitabın başlıca sonuçlarının öncüllerden hiçbir mantık sıçraması olmadan çıktığı ve öncüllerin birbiriyle çelişmediği (çelişmezlik) kanıtlandı; bu kanıtların hepsi, kanıt asistanı Lean 4’te makine doğrulamasından geçti.</span><span class="lean-box-p">Doğrulamayı yapan yapay zekâ değil, Lean 4’tür ve herkes aynı denetimi yeniden yapabilir. Model, yapay zekânın yardımıyla hazırlandı. Ancak elbette modelin var olup olmaması, Bir Dünyanın Kanıtı kitabının kendi yapısal değerini değiştirmez. Yapay zekâ ve Lean 4, asıl metni temel alan yardımcı araçlardan başka bir şey değildir. Formüllerin metne nasıl karşılık geldiği de dâhil olmak üzere ayrıntılar için bağlantıya bakınız.</span></div>
+<div class="rights"><span class="rights-h">Haklar ve lisans bildirimi</span><span class="rights-p">Bu eserin manevi hakları ve telif hakkı Ryuto Sako’ya (酒勾龍渡) aittir.</span><span class="rights-p">Bu eseri makalelerde, kitaplarda, yapay zekâ modellerinin eğitiminde vb. alıntılarken veya kaynak gösterirken, lütfen yukarıdaki yazar adını ve DOI / NDL Authority ID bilgisini asıl kaynak (birincil bilgi) olarak açıkça belirtiniz.</span></div>
 <span class="page-marker">［s. 2］</span>
-Bir Dünyanın Kanıtı
-
-Ryuto Sako
-
+<h3 id="tr-main" class="doc-section-title btitle">Bir Dünyanın Kanıtı</h3><div class="btitle-a">Ryuto Sako</div>
 <span class="page-marker">［s. 3］</span>
-İçindekiler
-
-Önsöz　Mektup　　　Dünyayı Neden Kanıtladım ……5
-
-Ana Metin　Anlatım　　　Bir Dünyanın Kanıtı ……13
-
-Son Olarak　Şiir　　　Sınır ……21
-
-Kitabın Sonunda　Ek　　　Açıklamalar ve Soru-Yanıt Tablosu ……26
-(açıklamalar 2026’da eklendi)
-
+<div class="btoc"><div class="btoc-h">İçindekiler</div><div class="btoc-g"><a class="btoc-r" href="#tr-preface"><span class="btoc-k">Önsöz　Mektup</span><span class="btoc-t">Dünyayı Neden Kanıtladım</span><span class="btoc-p"><span class="btoc-l">……</span>5</span></a><a class="btoc-r" href="#tr-intro"><span class="btoc-k">Ana Metin　Anlatım</span><span class="btoc-t">Bir Dünyanın Kanıtı</span><span class="btoc-p"><span class="btoc-l">……</span>13</span></a><a class="btoc-r" href="#tr-poem-boundary"><span class="btoc-k">Son Olarak　Şiir</span><span class="btoc-t">Sınır</span><span class="btoc-p"><span class="btoc-l">……</span>21</span></a><a class="btoc-r" href="#tr-appendix"><span class="btoc-k">Kitabın Sonunda　Ek</span><span class="btoc-t">Açıklamalar ve Soru-Yanıt Tablosu</span><span class="btoc-p"><span class="btoc-l">……</span>26</span></a></div><div class="btoc-n">(açıklamalar 2026’da eklendi)</div></div>
 Not: Önsöz ile ana metin aşağı yukarı aynı uzunluktadır. Böyle bir kitap bu.
 
 <span class="page-marker">［s. 4］</span>
