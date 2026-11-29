@@ -727,6 +727,17 @@
             pre.lean { font-size: 11.5px; }
         }
     </style>
+<style>/* links to the dependency map: platinum, the tone of the send button; hung under the Lean links */
+.lang-nav a.map-link{color:rgb(238,241,250);font-weight:700;text-shadow:-1px 0 5px rgba(142,230,196,.8),1px 0 5px rgba(201,182,255,.8),0 0 12px rgba(154,208,255,.35)}
+.lang-nav a.map-link:hover{border-color:transparent;background:none;color:#fff;text-shadow:-1px 0 6px rgba(142,230,196,1),1px 0 6px rgba(201,182,255,1),0 0 16px rgba(154,208,255,.6)}
+.lang-nav a.map-link::before{content:"";display:inline-block;width:1.7em;height:0;margin:0 .5em 0 0;vertical-align:middle;border-top:1px dashed rgba(226,222,250,.85)}
+</style>
+<style>/* the dependency map: a platinum button, the tone of the send button */
+.btn.plat{color:#fff;border:1px solid transparent;background:linear-gradient(#111,#111) padding-box,linear-gradient(120deg,rgb(142,230,196),rgb(154,208,255) 50%,rgb(201,182,255)) border-box;box-shadow:-4px 0 12px -4px rgba(142,230,196,.6),4px 0 12px -4px rgba(201,182,255,.6)}
+.btn.plat:hover{filter:brightness(1.15)}
+.map-line{margin:-4px 0 14px;font-size:.86rem;line-height:1.7;color:#a9adb8}
+.map-line a{color:rgb(238,241,250);font-weight:600;text-decoration:none;text-shadow:-1px 0 5px rgba(142,230,196,.7),1px 0 5px rgba(201,182,255,.7)}
+</style>
 </head>
 <body>
 
@@ -749,7 +760,9 @@
             <a href="logic.html">[ 形式論理検証データ (JA) ]</a>
             <a href="logic-en.html">[ Formal Logic (EN) ]</a>
             <span class="active-lang">[ Lean 4 機械検証 (JA) ]</span>
+            <a class="map-link" href="lean-map.html">[ 依存関係の地図 (JA) ]</a>
             <a href="lean-en.html">[ Lean 4 Verification (EN) ]</a>
+            <a class="map-link" href="lean-map-en.html">[ Dependency Map (EN) ]</a>
         </div>
     </header>
 
@@ -767,7 +780,9 @@
             <a class="btn lav" href="https://github.com/ryutostudio/ryutostudio.github.io/blob/main/ProofOfAWorld_Rev6.lean" target="_blank" rel="noopener"><span class="ico">⌘</span>GitHub で見る</a>
             <a class="btn pink" href="https://doi.org/10.5281/zenodo.24368375" target="_blank" rel="noopener"><span class="ico">◆</span>Zenodo の記録（DOI）</a>
             <a class="btn gold" href="logic.html"><span class="ico">§</span>形式論理モデルの本文</a>
+            <a class="btn plat" href="lean-map.html"><span class="ico">✧</span>依存関係の地図</a>
         </div>
+        <p class="map-line">依存関係の地図：19 の前提と 18 の結果のつながり、モデル ℳ の全体、ファイルの全文を、一枚で見られるページ（<a href="lean-map.html">lean-map.html</a>）。</p>
         <div class="chips"><span class="chip">エラー <b>0</b></span><span class="chip">警告 <b>0</b></span><span class="chip">未証明の箇所（sorry） <b>なし</b></span><span class="chip">#print axioms の結果 <b>18</b> 件</span></div>
     </section>
 

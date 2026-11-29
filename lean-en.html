@@ -727,6 +727,17 @@
             pre.lean { font-size: 11.5px; }
         }
     </style>
+<style>/* links to the dependency map: platinum, the tone of the send button; hung under the Lean links */
+.lang-nav a.map-link{color:rgb(238,241,250);font-weight:700;text-shadow:-1px 0 5px rgba(142,230,196,.8),1px 0 5px rgba(201,182,255,.8),0 0 12px rgba(154,208,255,.35)}
+.lang-nav a.map-link:hover{border-color:transparent;background:none;color:#fff;text-shadow:-1px 0 6px rgba(142,230,196,1),1px 0 6px rgba(201,182,255,1),0 0 16px rgba(154,208,255,.6)}
+.lang-nav a.map-link::before{content:"";display:inline-block;width:1.7em;height:0;margin:0 .5em 0 0;vertical-align:middle;border-top:1px dashed rgba(226,222,250,.85)}
+</style>
+<style>/* the dependency map: a platinum button, the tone of the send button */
+.btn.plat{color:#fff;border:1px solid transparent;background:linear-gradient(#111,#111) padding-box,linear-gradient(120deg,rgb(142,230,196),rgb(154,208,255) 50%,rgb(201,182,255)) border-box;box-shadow:-4px 0 12px -4px rgba(142,230,196,.6),4px 0 12px -4px rgba(201,182,255,.6)}
+.btn.plat:hover{filter:brightness(1.15)}
+.map-line{margin:-4px 0 14px;font-size:.86rem;line-height:1.7;color:#a9adb8}
+.map-line a{color:rgb(238,241,250);font-weight:600;text-decoration:none;text-shadow:-1px 0 5px rgba(142,230,196,.7),1px 0 5px rgba(201,182,255,.7)}
+</style>
 </head>
 <body>
 
@@ -749,7 +760,9 @@
             <a href="logic.html">[ 形式論理検証データ (JA) ]</a>
             <a href="logic-en.html">[ Formal Logic (EN) ]</a>
             <a href="lean.html">[ Lean 4 機械検証 (JA) ]</a>
+            <a class="map-link" href="lean-map.html">[ 依存関係の地図 (JA) ]</a>
             <span class="active-lang">[ Lean 4 Verification (EN) ]</span>
+            <a class="map-link" href="lean-map-en.html">[ Dependency Map (EN) ]</a>
         </div>
     </header>
 
@@ -767,7 +780,9 @@
             <a class="btn lav" href="https://github.com/ryutostudio/ryutostudio.github.io/blob/main/ProofOfAWorld_Rev6.lean" target="_blank" rel="noopener"><span class="ico">⌘</span>View on GitHub</a>
             <a class="btn pink" href="https://doi.org/10.5281/zenodo.24368375" target="_blank" rel="noopener"><span class="ico">◆</span>Zenodo record (DOI)</a>
             <a class="btn gold" href="logic-en.html"><span class="ico">§</span>Text of the formal model</a>
+            <a class="btn plat" href="lean-map-en.html"><span class="ico">✧</span>Dependency Map</a>
         </div>
+        <p class="map-line">Dependency map: how the 19 premises and the 18 results connect, the model ℳ in full, and the whole file, on one page (<a href="lean-map-en.html">lean-map-en.html</a>).</p>
         <div class="chips"><span class="chip">errors <b>0</b></span><span class="chip">warnings <b>0</b></span><span class="chip">unproved steps (sorry) <b>none</b></span><span class="chip">#print axioms results <b>18</b></span></div>
     </section>
 
