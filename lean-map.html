@@ -184,16 +184,21 @@ p{margin:8px 0}
 .d-words .wr{margin:3px 0 4px;color:var(--ink);font-size:15px;line-height:1.75}
 :lang(ja) .d-words .wt,:lang(ja) .d-words .wr{font-size:14px}
 .d-words .small{margin:2px 0 0}
-.d-book .gem{display:flex;align-items:flex-start;gap:.55em;margin:10px 0 8px;color:var(--ink2);font:400 15px/1.8 var(--display);letter-spacing:.02em}
-:lang(ja) .d-book .gem{font-size:14.5px;letter-spacing:.05em}
-.d-book .gem .bk{flex:none;width:1.2em;height:1.2em;margin-top:.3em;fill:currentColor;fill-opacity:.1;stroke:currentColor;stroke-width:1.5;stroke-linejoin:round;stroke-linecap:round;opacity:.8}
+.d-book .gem{display:flex;align-items:flex-start;gap:.55em;margin:14px 0 12px;color:#fcfdff;font:400 16px/1.8 var(--display);letter-spacing:.02em;
+  text-shadow:0 0 1px rgba(252,253,255,.45),0 0 4px rgba(228,236,252,.38),0 0 10px rgba(206,218,244,.32),0 0 22px rgba(236,220,190,.16)}
+:lang(ja) .d-book .gem{font-size:15.5px;letter-spacing:.06em}
+.d-book .gem .bk{flex:none;width:1.2em;height:1.2em;margin-top:.3em;fill:currentColor;fill-opacity:.16;stroke:currentColor;stroke-width:1.5;stroke-linejoin:round;stroke-linecap:round;filter:drop-shadow(0 0 3px rgba(228,236,252,.7))}
 .d-book .gem .gq{min-width:0}
-.d-book .gem .gp{margin-left:.7em;font-size:.8em;letter-spacing:.02em;white-space:nowrap;opacity:.72}
-.d-book .gem.msg{margin:14px 0 12px;color:#f8ecd3;font-size:16px;
-  text-shadow:0 0 1px rgba(255,248,232,.85),0 0 5px rgba(247,214,156,.5),0 0 12px rgba(240,200,130,.3),0 0 26px rgba(226,182,108,.18)}
-:lang(ja) .d-book .gem.msg{font-size:15.5px;letter-spacing:.06em}
-.d-book .gem.msg .bk{opacity:1;fill-opacity:.16;filter:drop-shadow(0 0 3px rgba(247,206,140,.7))}
-.d-book .gem.msg .gp{opacity:.85}
+.d-book .gem .gp{margin-left:.7em;font-size:.8em;letter-spacing:.02em;white-space:nowrap;opacity:.85}
+.d-book .gem.msg{position:relative;color:#f8ecd3;text-shadow:0 0 1px rgba(255,248,232,.4),0 0 5px rgba(247,214,156,.36),0 0 12px rgba(240,200,130,.26),0 0 26px rgba(226,182,108,.15)}
+.d-book .gem.msg .bk{filter:drop-shadow(0 0 3px rgba(247,206,140,.7))}
+.gem .spk{position:absolute;inset:0;pointer-events:none}
+.gem .spk i{position:absolute;width:.62em;height:.62em;opacity:0;animation:spark 4.2s ease-in-out infinite}
+.gem .spk svg{display:block;width:100%;height:100%;fill:#fffaf0;filter:drop-shadow(0 0 2px rgba(255,236,190,.95)) drop-shadow(0 0 6px rgba(247,206,140,.75))}
+.gem .spk .s1{top:-.5em;right:7%;animation-delay:.3s}
+.gem .spk .s2{top:-.2em;left:.85em;width:.46em;height:.46em;animation-delay:1.7s}
+.gem .spk .s3{bottom:-.15em;right:30%;width:.4em;height:.4em;animation-delay:3s}
+@keyframes spark{0%,100%{opacity:0;transform:scale(.2) rotate(0deg)}12%{opacity:1;transform:scale(1) rotate(25deg)}27%{opacity:0;transform:scale(.3) rotate(60deg)}}
 .d-words a{color:var(--ink2);text-decoration:none;border-bottom:1px solid var(--rule2)}
 .wtable{margin-top:18px;border:1px solid rgba(236,158,238,.42);border-radius:16px;background:linear-gradient(180deg,rgba(52,18,60,.5),rgba(12,7,16,.6) 64px,rgba(0,0,0,.45));box-shadow:inset 0 1px 0 rgba(255,244,254,.07),0 0 24px -6px rgba(206,96,214,.5);transition:box-shadow .25s,border-color .25s}
 .wtable:hover{border-color:rgba(236,158,238,.62);box-shadow:inset 0 1px 0 rgba(255,244,254,.09),0 0 28px -4px rgba(206,96,214,.62)}
@@ -219,9 +224,9 @@ p{margin:8px 0}
 .wrow .wls{flex:1 1 11em;min-width:0;display:flex;flex-direction:column}
 .wrow .wq,.wrow .wx{display:block;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .wrow .wq{color:var(--ink)}
+.wrow .wq.msg{color:#f8ecd3;text-shadow:0 0 1px rgba(255,248,232,.7),0 0 6px rgba(247,214,156,.45)}
 .wrow .wq .bk,.wnote .bk{display:inline-block;width:1.05em;height:1.05em;margin-right:.4em;vertical-align:-.16em;fill:currentColor;fill-opacity:.1;stroke:currentColor;stroke-width:1.5;stroke-linejoin:round;stroke-linecap:round;opacity:.8}
 .wnote .bk{margin:0 .15em}
-.wrow .wq.msg{color:#f8ecd3;text-shadow:0 0 1px rgba(255,248,232,.7),0 0 6px rgba(247,214,156,.45)}
 .wrow .wq.none{color:var(--ink3);font-size:.9em;padding-left:1.45em}
 .wrow .wx{color:#a59bb9;font-size:.9em;padding-left:1.45em}
 .wrow:hover .wx{color:var(--ink2)}
@@ -329,12 +334,16 @@ footer a{color:var(--ink)}
   .d-body{flex:1 1 auto;min-height:0;overflow:auto;overscroll-behavior:contain}
   .d-close{display:inline-grid;place-items:center}
   .d-bar{position:relative;cursor:pointer;padding-top:16px;transition:padding-top .25s ease}
+  .d-bar.tall{flex:none}
   #dbar{touch-action:manipulation}
   aside#detail.spread .d-bar{padding-top:8px}
-  .d-title{order:0} .d-lines{order:2;margin-left:0} .d-close{order:3}
-  .d-hint{display:block;order:1;flex:none;margin:0 auto;padding:0 4px;font:italic 400 16px/1 var(--serif);letter-spacing:.05em;color:#ffd4fa;pointer-events:none;
-    transform:rotate(-7deg);text-shadow:0 0 2px rgba(255,236,253,.9),0 0 7px rgba(236,158,238,.85),0 0 16px rgba(206,96,214,.55);animation:tapglow 2.6s ease-in-out infinite}
-  @keyframes tapglow{0%,100%{opacity:.72}50%{opacity:1}}
+  .d-title{order:0} .d-lines{order:2;margin-left:auto} .d-close{order:3}
+  .d-hint{display:block;order:1;flex:none;position:absolute;left:50%;top:50%;margin:0;padding:0 4px;font:italic 400 18px/1 var(--serif);letter-spacing:.06em;color:#ffeefc;pointer-events:none;
+    transform:translate(-50%,-50%) rotate(-7deg);text-shadow:0 0 1px #fff,0 0 3px rgba(255,236,253,.95),0 0 8px rgba(255,140,240,.9),0 0 16px rgba(236,96,214,.75),0 0 30px rgba(206,64,190,.5);
+    animation:tapneon 5.6s ease-in-out infinite}
+  .d-bar.flow .d-hint{position:static;transform:rotate(-7deg);margin:0 auto} .d-bar.flow .d-lines{margin-left:0}
+  .d-name{overflow-wrap:normal} .d-title.tight .d-name{font-size:13px}
+  @keyframes tapneon{0%,100%{opacity:.82}40%{opacity:1}80%{opacity:.86}88%{opacity:1}89%{opacity:.45}90%{opacity:1}92%{opacity:.62}93%{opacity:1}}
   .dock{flex:none;flex-wrap:wrap;gap:5px;padding:16px 14px 9px;border-bottom:1px solid var(--rule)}
   aside#detail.spread .dock{display:flex}
   .pan{display:block}
@@ -424,8 +433,8 @@ footer a{color:var(--ink)}
   aside#detail{border-radius:12px 12px 0 0;transform:translateY(calc(100% - 44px))}
   .d-bar{min-height:34px;padding:12px 12px 6px;gap:8px}
   aside#detail.spread .d-bar{padding-top:5px;padding-bottom:5px}
-  .d-title{display:flex;align-items:baseline;gap:8px;min-width:0}
-  .d-hint{font-size:15px}
+  .d-title{display:flex;flex-wrap:wrap;align-items:baseline;gap:0 8px;min-width:0}
+  .d-hint{font-size:17px}
   .d-kind{font-size:10px}
   .d-name{font-size:15px}
   .d-lines{font-size:10px}
@@ -436,15 +445,13 @@ footer a{color:var(--ink)}
   .d-sec p{margin:4px 0}
   .d-words .wt,.d-words .wr{font-size:11.25px}
   :lang(ja) .d-words .wt,:lang(ja) .d-words .wr{font-size:10.5px}
-  .d-book .gem{font-size:11.25px;margin:8px 0 6px}
-  :lang(ja) .d-book .gem{font-size:10.9px}
-  .d-book .gem.msg{font-size:12px;margin:10px 0 8px}
-  :lang(ja) .d-book .gem.msg{font-size:11.6px}
+  .d-book .gem{font-size:12px;margin:10px 0 8px}
+  :lang(ja) .d-book .gem{font-size:11.6px}
   .d-fig .mfig{max-width:225px}
   body.has-sel{padding-bottom:48px}
 }
 @media (prefers-reduced-motion:reduce){
-  #twinkles i,#map .baura,#mapdeco .mst.tw,.d-hint{animation:none}
+  #twinkles i,#map .baura,#mapdeco .mst.tw,.d-hint,.gem .spk i{animation:none}
   .d-fig .mfig{animation:none}
 }
 /* ---- the reader's text size. --tz: 1 = as designed; the A ─ A slider at the top and a pinch on the text change it (0.7 to 1.6),
@@ -465,10 +472,8 @@ h3{font-size:calc(20px * var(--tz))}
 :lang(ja) .key{font-size:calc(14px * var(--tz))}
 .d-words .wt,.d-words .wr{font-size:calc(15px * var(--tz))}
 :lang(ja) .d-words .wt,:lang(ja) .d-words .wr{font-size:calc(14px * var(--tz))}
-.d-book .gem{font-size:calc(15px * var(--tz))}
-:lang(ja) .d-book .gem{font-size:calc(14.5px * var(--tz))}
-.d-book .gem.msg{font-size:calc(16px * var(--tz))}
-:lang(ja) .d-book .gem.msg{font-size:calc(15.5px * var(--tz))}
+.d-book .gem{font-size:calc(16px * var(--tz))}
+:lang(ja) .d-book .gem{font-size:calc(15.5px * var(--tz))}
 .wg{font-size:calc(12.5px * var(--tz))}
 .wrow{font-size:calc(15px * var(--tz))}
 :lang(ja) .wrow{font-size:calc(14px * var(--tz))}
@@ -504,10 +509,8 @@ footer{font-size:calc(15px * var(--tz))}
   :lang(ja) .key{font-size:calc(10.5px * var(--ps) * var(--tz))}
   .d-words .wt,.d-words .wr{font-size:calc(11.25px * var(--ps) * var(--tz))}
   :lang(ja) .d-words .wt,:lang(ja) .d-words .wr{font-size:calc(10.5px * var(--ps) * var(--tz))}
-  .d-book .gem{font-size:calc(11.25px * var(--ps) * var(--tz))}
-  :lang(ja) .d-book .gem{font-size:calc(10.9px * var(--ps) * var(--tz))}
-  .d-book .gem.msg{font-size:calc(12px * var(--ps) * var(--tz))}
-  :lang(ja) .d-book .gem.msg{font-size:calc(11.6px * var(--ps) * var(--tz))}
+  .d-book .gem{font-size:calc(12px * var(--ps) * var(--tz))}
+  :lang(ja) .d-book .gem{font-size:calc(11.6px * var(--ps) * var(--tz))}
   .wg{font-size:calc(10px * var(--ps) * var(--tz))}
   .wrow{font-size:calc(11.25px * var(--ps) * var(--tz))}
   :lang(ja) .wrow{font-size:calc(10.5px * var(--ps) * var(--tz))}
@@ -920,11 +923,13 @@ function wtable() {                        // the table: one line per item, in t
 // ---------- details
 const GOLD = ['D5a'];                     // the author's message words: champagne gold
 const NOGEM = ["Being", "modelM", "modelM_distinct", "consistency", "modelM_distinct_but_same", "not_all_one"];
-const gems = v => [].concat((T.gems && T.gems[v]) || []);   // the book's sentences for the item (verbatim, each with its page)
+const gems = v => [].concat((T.gems && T.gems[v]) || []);
+const STAR = '<svg viewBox="0 0 24 24"><path d="M12 0C12.9 6.6 17.4 11.1 24 12C17.4 12.9 12.9 17.4 12 24C11.1 17.4 6.6 12.9 0 12C6.6 11.1 11.1 6.6 12 0Z"/></svg>';
+const SPARK = `<span class="spk" aria-hidden="true"><i class="s1">${STAR}</i><i class="s2">${STAR}</i><i class="s3">${STAR}</i></span>`;   // D5a: a quiet sparkle   // the book's sentences for the item (verbatim, each with its page)
 function itemHTML(v) {
   const it = IT[v], [a, b] = it.lines; let h = '';
   const w = D.words[v], gs = gems(v);
-  if (gs.length) h += `<div class="d-sec d-book">` + gs.map(x => `<p class="gem${GOLD.includes(v) ? ' msg' : ''}">${BOOK}<span class="gq">${x.q}<span class="gp">${x.p}</span></span></p>`).join('') + '</div>';
+  if (gs.length) h += `<div class="d-sec d-book">` + gs.map(x => `<p class="gem${GOLD.includes(v) ? ' msg' : ''}">${BOOK}<span class="gq">${x.q}<span class="gp">${x.p}</span></span>${GOLD.includes(v) ? SPARK : ''}</p>`).join('') + '</div>';
   else if (NOGEM.includes(v)) h += `<div class="d-sec d-book"><p class="small gnone">${T.gemNone}</p></div>`;
   if (w) h += `<div class="d-sec d-words"><h4>${T.sWords}</h4><p class="wt">${w.title}</p>${w.reading ? `<p class="wr">${w.reading}</p>` : ''}`   // then the formal model
     + `<p class="small"><a href="${w.href}">${T.wordsLink}</a></p></div>`;
@@ -1036,12 +1041,26 @@ function spread(id) {                     // on a phone or a tablet: the map at 
   if (n) { const b = n.getBoundingClientRect(), lim = vh - sh - 10; if (b.bottom - y > lim) y = b.bottom - lim; }   // a zoomed map: keep the chosen point in sight
   if (Math.abs(y) > 2) window.scrollBy({top: y, behavior: 'smooth'});
 }
+function fitBar() {   // a phone: 'tap' stays in the middle of the bar; a long name goes under its kind label, breaks where it may, then gets a little smaller
+  const bar = $('#dbar'), t = bar && bar.querySelector('.d-title'), h = bar && bar.querySelector('.d-hint');
+  if (!t || !h) return;
+  bar.classList.remove('flow', 'tall'); t.classList.remove('tight'); t.style.maxWidth = '';
+  if (getComputedStyle(h).display === 'none' || bar.getBoundingClientRect().width < 200) return;
+  const H = h.getBoundingClientRect(), room = H.left - 8 - t.getBoundingClientRect().left;
+  t.style.maxWidth = Math.max(40, room) + 'px';
+  const over = () => [...t.children].some(e => e.scrollWidth > e.clientWidth + 0.5 || e.getBoundingClientRect().right > H.left - 4);
+  if (over()) t.classList.add('tight');
+  if (over()) { t.classList.remove('tight'); t.style.maxWidth = ''; bar.classList.add('flow'); }   // a very narrow screen: as before
+  const k = t.querySelector('.d-kind').getBoundingClientRect(), n = t.querySelector('.d-name').getBoundingClientRect();
+  bar.classList.toggle('tall', n.top - k.top > 4 || n.height > 30);   // a name under its label, or on two lines: the bar grows to hold it
+}
+addEventListener('resize', () => { clearTimeout(fitBar.t); fitBar.t = setTimeout(fitBar, 150); });
 function head(kind, name, lines) {
-  $('#dkind').textContent = kind; $('#dname').textContent = name;
+  $('#dkind').textContent = kind; $('#dname').innerHTML = esc(name).replace(/_but_same$/, '<wbr>_but_same'); requestAnimationFrame(fitBar);
   const a = $('#dlines'); a.hidden = false; a.textContent = lr(lines[0], lines[1]); a.dataset.line = lines[0]; a.href = '#L' + lines[0];
 }
 function empty() {
-  $('#dkind').textContent = T.details; $('#dname').textContent = T.selectAny; $('#dlines').hidden = true;
+  $('#dkind').textContent = T.details; $('#dname').textContent = T.selectAny; $('#dlines').hidden = true; requestAnimationFrame(fitBar);
   $('#dbody').innerHTML = `<div class="d-empty d-sec"><p>${T.emptyText}</p><p class="small">${T.emptySmall}</p></div>`;
 }
 function goLine(n) { const l = $('#L' + n); if (!l) return; const box = $('#src');
