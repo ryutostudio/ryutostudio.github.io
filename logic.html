@@ -41,7 +41,7 @@
           "url": "https://ryutostudio.github.io/"
         },
         "datePublished": "2026-11-18",
-        "dateModified": "2026-12-01",
+        "dateModified": "2026-12-02",
         "description": "Formal reconstruction of the main claims of 'Proof of a World' as premises (axioms) and conclusions (theorems) in a many-sorted first-order language with entity and coordinate sorts and sentential operators: definitions D1–D5, axioms A1–A8, derivations of L1 and T1–T8, and a model proving consistency. The formalisation was produced by Gemini (Google) and Claude (Anthropic) at the author's direction; the author is not a specialist in formal logic."
       },
       {
@@ -600,12 +600,12 @@
 
         <div class="ai-creation-notice version-notice">
             <strong>■ 本版（Rev. 8）について</strong>
-            <p style="margin:0;">定義・公理・補題・定理のそれぞれに、本書の文（2022年の本文、一字一句そのまま）とそのページを【本書の文】として足し、出典の欄のページを、その文のページに合わせた。L1・T1〜T4 と T3 の系には、意味を言葉で書いた文を足し、T5 の意味の文では、p.52 の引用を系の部分に移した。Rev. 7 までは、本文を引いた付録（2026年追加）を誤って出典に含めていたため、版を改め、出典を2022年の本文のみに訂正した。あわせて、A3 の説明から付録の言葉（「閉じた」）を外し、付録と同じ文である方法論の節には、2026年に加えた付録と同文であることを書き添えた。二度載っていた「このデータの作成について（AI の使用）」の節は、一つにした。式と Lean のファイル（ProofOfAWorld_Rev7.lean）は変わらない。</p>
+            <p style="margin:0;">定義・公理・補題・定理のそれぞれに、本書の文（2022年の本文、一字一句そのまま）とそのページを【本書の文】として足し、出典の欄のページを、その文のページに合わせた。L1・T1〜T4 と T3 の系には、意味を言葉で書いた文を足し、T5 の意味の文では、p.52 の引用を系の部分に移した。Rev. 7 までは、本文を引いた付録（2026年追加）を誤って出典に含めていたため、版を改め、出典を2022年の本文のみに訂正した。あわせて、A3 の説明から付録の言葉（「閉じた」）を外し、付録と同じ文である方法論の節には、2026年に加えた付録と同文であることを書き添えた。二度載っていた「このデータの作成について（AI の使用）」の節は、一つにした。式と Lean のファイル（ProofOfAWorld_Rev7.lean）は変わらない。公開後に、D2・T1・T2・T3・T5 の名称を、式が述べる内容に合わせて改めた。</p>
         </div>
 
         <div class="ai-creation-notice version-notice">
             <strong>■ 前版（Rev. 7）について</strong>
-            <p style="margin:0;">本版は、定義 D5a（真理）を本書どおりに改めた版である。本書 p.53 は、「私たち個人の主観に基づくのであれば、『真理とは、追求されることによって現前する、ひとつの事象』」と述べる。Rev. 6 までの D5a は Truth(φ) ⇔ 𝐒(φ)（真理とは観念として現前する事象そのものである）であり、「追求されることによって」と、追求する主体とが抜けていて、本書の真理観と一致していなかった。本版では、記号 Pursue(x, φ)（x は φ を追求する）を加え、真理を、追求する存在 x とともに書く：∀x（Truth(x, φ) ⇔（Pursue(x, φ) ∧ 𝐒(φ)））。これにより D5a は、本書の言葉どおりに、真理を体系の内側に置き（真理はつねに観念として現前する）、真理がつねに、それを追求する誰かにとっての真理であることを、式の上に写す。D5a はどの定理の導出にも使われないため、定理と結果（18件）は変わらない。前提の無矛盾とすべての結果は、Lean であらためて確かめた（第0節「■ Lean 4 による機械検証」）。D5a のほかの定義と公理は Rev. 6 と同じで、モデル ℳ には Pursue と Truth の解釈だけを加えた。あわせて、D5 の説明文の「追究」を本書の表記「追求」に、A4 の引用を本書どおりに改め、まとめの表の T8 の系2 の根拠に「系1」を補った。</p>
+            <p style="margin:0;">Rev. 7 は、定義 D5a（真理）を本書どおりに改めた版である。本書 p.53 は、「私たち個人の主観に基づくのであれば、『真理とは、追求されることによって現前する、ひとつの事象』」と述べる。Rev. 6 までの D5a は Truth(φ) ⇔ 𝐒(φ)（真理とは観念として現前する事象そのものである）であり、「追求されることによって」と、追求する主体とが抜けていて、本書の真理観と一致していなかった。Rev. 7 では、記号 Pursue(x, φ)（x は φ を追求する）を加え、真理を、追求する存在 x とともに書く：∀x（Truth(x, φ) ⇔（Pursue(x, φ) ∧ 𝐒(φ)））。これにより D5a は、本書の言葉どおりに、真理を体系の内側に置き（真理はつねに観念として現前する）、真理がつねに、それを追求する誰かにとっての真理であることを、式の上に写す。D5a はどの定理の導出にも使われないため、定理と結果（18件）は変わらない。前提の無矛盾とすべての結果は、Lean であらためて確かめた（第0節「■ Lean 4 による機械検証」）。D5a のほかの定義と公理は Rev. 6 と同じで、モデル ℳ には Pursue と Truth の解釈だけを加えた。あわせて、D5 の説明文の「追究」を本書の表記「追求」に、A4 の引用を本書どおりに改め、まとめの表の T8 の系2 の根拠に「系1」を補った。</p>
         </div>
 
         <div class="ai-creation-notice">
@@ -873,7 +873,7 @@
 
         <div class="logic-card" id="def-d2">
             <div class="logic-card-header">
-                <span class="logic-id">D2（便宜的枠組みと外部・一方的生成・境界の定義）</span>
+                <span class="logic-id">D2（原理的外部・一方的生成・時間的境界・絶対的無の定義）</span>
                 <span class="logic-ref">本文 第1章 p.32・第5章 p.44・p.45・第6章 p.49</span>
             </div>
             <p class="logic-prose">「主観と客観」「精神と物質」「過去・現在・未来（時系列 $F_{\text{time}}$）」および「自他の境界」は、観念の内部で設定された構造上の分割規則（便宜 $F$）である（※この前置きは本文の背景の説明であり、D2a〜D2e の式には $F$ は現れない。$F_{\text{time}}$ は記号ではなく、「時系列という便宜」の呼び名である）。これに基づき、本体系において棄却対象となる「原理的外部（$Ext_{\text{原理的}}$）」「一方的生成（$Gen$）」「時間的境界（$Begin, End$）」「絶対的無（$\text{AbsoluteNothing}$）」を以下の論理式で定義する。（※ D2a は自己言及を含まない単項形 $\forall x \, (Ext_{\text{原理的}}(x) \iff \neg \mathbf{S}(B(x)))$ のただ一つだけを定義とする。）</p>
@@ -1101,7 +1101,7 @@ $$\text{D4c}: \quad \forall x \forall y \, \left(\text{Same}(x, y) \iff (PE(x) \
 
         <div class="logic-card" id="thm-t1">
             <div class="logic-card-header">
-                <span class="logic-id">T1（外部実在仮説の自己崩落）</span>
+                <span class="logic-id">T1（外部実在仮説の否定）</span>
                 <span class="logic-ref">成立根拠：公理図式 A1 と定義 D2a の組み合わせ（背理法）</span>
             </div>
             <div class="formula-display">
@@ -1126,7 +1126,7 @@ $$\text{D4c}: \quad \forall x \forall y \, \left(\text{Same}(x, y) \iff (PE(x) \
 
         <div class="logic-card" id="thm-t2">
             <div class="logic-card-header">
-                <span class="logic-id">T2（観念存在定理 — 第3章の中心命題）</span>
+                <span class="logic-id">T2（実在と観念の同値性）</span>
                 <span class="logic-ref">成立根拠：公理図式 A1、定義 D1、公理 A7</span>
             </div>
             <div class="formula-display">
@@ -1151,7 +1151,7 @@ $$\text{D4c}: \quad \forall x \forall y \, \left(\text{Same}(x, y) \iff (PE(x) \
 
         <div class="logic-card" id="thm-t3">
             <div class="logic-card-header">
-                <span class="logic-id">T3（全存在の原理的同格性と個体制約の導出）</span>
+                <span class="logic-id">T3（実在と原理的存在の同値性および個体制約の導出）</span>
                 <span class="logic-ref">成立根拠：公理 A4・定義 D3・定理 T2（系は補題 L1・定義 D4a・公理 A6）</span>
             </div>
             <div class="formula-display">
@@ -1197,7 +1197,7 @@ $$\text{D4c}: \quad \forall x \forall y \, \left(\text{Same}(x, y) \iff (PE(x) \
 
         <div class="logic-card" id="thm-t5">
             <div class="logic-card-header">
-                <span class="logic-id">T5（単一座標における無境界性＝無始無終）</span>
+                <span class="logic-id">T5（単一座標における無始無終）</span>
                 <span class="logic-ref">成立根拠：公理 A5・補題 L1 と定義 D2c, D2d</span>
             </div>
             <div class="formula-display">

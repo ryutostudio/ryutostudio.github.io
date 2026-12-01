@@ -42,7 +42,7 @@
         },
         "inLanguage": "en",
         "datePublished": "2026-11-18",
-        "dateModified": "2026-12-01",
+        "dateModified": "2026-12-02",
         "description": "Formal reconstruction of the main claims of 'Proof of a World' as premises (axioms) and conclusions (theorems) in a many-sorted first-order language with entity and coordinate sorts and sentential operators: definitions D1–D5, axioms A1–A8, derivations of L1 and T1–T8, and a model proving consistency. The formalisation was produced by Gemini (Google) and Claude (Anthropic) at the author's direction; the author is not a specialist in formal logic. The English text was translated from the Japanese by Gemini (Google) and Claude (Anthropic), except for the methodological section taken from the English edition of the book."
       },
       {
@@ -601,12 +601,12 @@
 
         <div class="ai-creation-notice version-notice">
             <strong>■ About this version (Rev. 8)</strong>
-            <p style="margin:0;">To each definition, axiom, lemma and theorem, this version adds sentences of the book (the main text of 2022, word for word) with their pages, under [From the Book], and the pages given as sources now match the pages of those sentences. L1, T1–T4 and the corollary of T3 gain a sentence that states their meaning in words; in the meaning of T5, the quotation from the Final Section (EN p. 22 / JA p. 52) has been moved to the part about the corollary. Up to Rev. 7, the sources wrongly included the Appendix (added in 2026), which quotes the main text; this version corrects the sources to the 2022 main text only. In addition, the explanation of A3 no longer uses “close”, a word taken from the Appendix, and the section on methodology, whose text is the same as in the Appendix, now states that it is identical to the Appendix added in 2026. The section “About the Creation of This Data (Use of AI)”, which appeared twice, now appears once. The formulas and the Lean file (ProofOfAWorld_Rev7.lean) are unchanged.</p>
+            <p style="margin:0;">To each definition, axiom, lemma and theorem, this version adds sentences of the book (the main text of 2022, word for word) with their pages, under [From the Book], and the pages given as sources now match the pages of those sentences. L1, T1–T4 and the corollary of T3 gain a sentence that states their meaning in words; in the meaning of T5, the quotation from the Final Section (EN p. 22 / JA p. 52) has been moved to the part about the corollary. Up to Rev. 7, the sources wrongly included the Appendix (added in 2026), which quotes the main text; this version corrects the sources to the 2022 main text only. In addition, the explanation of A3 no longer uses “close”, a word taken from the Appendix, and the section on methodology, whose text is the same as in the Appendix, now states that it is identical to the Appendix added in 2026. The section “About the Creation of This Data (Use of AI)”, which appeared twice, now appears once. The formulas and the Lean file (ProofOfAWorld_Rev7.lean) are unchanged. After publication, the names of D2, T1, T2, T3 and T5 have been revised to match what their formulas state.</p>
         </div>
 
         <div class="ai-creation-notice version-notice">
             <strong>■ About the previous version (Rev. 7)</strong>
-            <p style="margin:0;">This version revises Definition D5a (truth) so that it follows the book. The book says (EN p. 22 / JA p. 53): “If we go by our individual subjectivity, ‘truth is an event that appears by being pursued’”. Up to Rev. 6, D5a read Truth(φ) ⇔ 𝐒(φ) (“truth is the event itself that appears as sō-omou”); it left out “by being pursued” and the subject who pursues, and so did not match the book’s view of truth. This version adds the symbol Pursue(x, φ) (“x pursues φ”) and writes truth together with the being x who pursues it: ∀x (Truth(x, φ) ⇔ (Pursue(x, φ) ∧ 𝐒(φ))). D5a thus does what it is there to do, in the book’s own terms: it places truth inside the system (truth always appears as sō-omou), and it writes into the formulas that truth is always truth for someone who pursues it. D5a is used in no derivation of a theorem, so the theorems and the results (18 in all) are unchanged. The consistency of the premises and all the results were checked again in Lean (see “Machine Verification in Lean 4” in Section 0). The other definitions and the axioms are the same as in Rev. 6; the model ℳ only gains interpretations of Pursue and Truth. In addition, “Corollary 1” has been added to the basis of Corollary 2 of T8 in the summary table.</p>
+            <p style="margin:0;">Rev. 7 revises Definition D5a (truth) so that it follows the book. The book says (EN p. 22 / JA p. 53): “If we go by our individual subjectivity, ‘truth is an event that appears by being pursued’”. Up to Rev. 6, D5a read Truth(φ) ⇔ 𝐒(φ) (“truth is the event itself that appears as sō-omou”); it left out “by being pursued” and the subject who pursues, and so did not match the book’s view of truth. Rev. 7 adds the symbol Pursue(x, φ) (“x pursues φ”) and writes truth together with the being x who pursues it: ∀x (Truth(x, φ) ⇔ (Pursue(x, φ) ∧ 𝐒(φ))). D5a thus does what it is there to do, in the book’s own terms: it places truth inside the system (truth always appears as sō-omou), and it writes into the formulas that truth is always truth for someone who pursues it. D5a is used in no derivation of a theorem, so the theorems and the results (18 in all) are unchanged. The consistency of the premises and all the results were checked again in Lean (see “Machine Verification in Lean 4” in Section 0). The other definitions and the axioms are the same as in Rev. 6; the model ℳ only gains interpretations of Pursue and Truth. In addition, “Corollary 1” has been added to the basis of Corollary 2 of T8 in the summary table.</p>
         </div>
 
         <div class="ai-creation-notice">
@@ -876,7 +876,7 @@
 
         <div class="logic-card" id="def-d2">
             <div class="logic-card-header">
-                <span class="logic-id">D2 (Definitions of Frameworks of Convenience, Exterior, Unilateral Generation, and Boundaries)</span>
+                <span class="logic-id">D2 (Definitions of Fundamental Exterior, Unilateral Generation, Temporal Boundaries, and Absolute Nothingness)</span>
                 <span class="logic-ref">Main Text, Sec. 1, p. 16; Sec. 5, p. 20; Sec. 6, p. 21 [JA ed.: Ch. 1, p. 32; Ch. 5, pp. 44, 45; Ch. 6, p. 49]</span>
             </div>
             <p class="logic-prose">Distinctions such as “subject and object”, “mind and matter”, “past, present, and future (chronology $F_{\text{time}}$)”, and “the boundary between self and other” are structural rules of division (conveniences $F$) set up within sō-omou (* this preamble explains the background in the main text; $F$ does not appear in the formulas D2a–D2e, and $F_{\text{time}}$ is not a formal symbol but a descriptive label for “the convenience called chronology”). On this basis, “fundamental exterior ($Ext_{\text{原理的}}$)”, “unilateral generation ($Gen$)”, “temporal boundaries ($Begin, End$)”, and “absolute nothingness ($\text{AbsoluteNothing}$)”—which are targets of refutation in this system—are defined by the following formulas. (* For D2a, only the non-self-referential unary form $\forall x \, (Ext_{\text{原理的}}(x) \iff \neg \mathbf{S}(B(x)))$ is adopted as the definition.)</p>
@@ -1104,7 +1104,7 @@ $$\text{D4c}: \quad \forall x \forall y \, \left(\text{Same}(x, y) \iff (PE(x) \
 
         <div class="logic-card" id="thm-t1">
             <div class="logic-card-header">
-                <span class="logic-id">T1 (Self-Collapse of the External Reality Hypothesis)</span>
+                <span class="logic-id">T1 (Negation of the External Reality Hypothesis)</span>
                 <span class="logic-ref">Basis: Combination of Axiom Schema A1 and Definition D2a (Proof by Contradiction)</span>
             </div>
             <div class="formula-display">
@@ -1129,7 +1129,7 @@ $$\text{D4c}: \quad \forall x \forall y \, \left(\text{Same}(x, y) \iff (PE(x) \
 
         <div class="logic-card" id="thm-t2">
             <div class="logic-card-header">
-                <span class="logic-id">T2 (Sō-omou Existence Theorem — Central Proposition of Section 3)</span>
+                <span class="logic-id">T2 (Equivalence of Reality and Sō-omou)</span>
                 <span class="logic-ref">Basis: Axiom Schema A1, Definition D1, Axiom A7</span>
             </div>
             <div class="formula-display">
@@ -1154,7 +1154,7 @@ $$\text{D4c}: \quad \forall x \forall y \, \left(\text{Same}(x, y) \iff (PE(x) \
 
         <div class="logic-card" id="thm-t3">
             <div class="logic-card-header">
-                <span class="logic-id">T3 (Fundamental Equality of All Beings and Derivation of Individual Constraint)</span>
+                <span class="logic-id">T3 (Equivalence of Reality and Fundamental Being, and Derivation of Individual Constraint)</span>
                 <span class="logic-ref">Basis: Axiom A4, Definition D3, Theorem T2 (Corollary: Lemma L1, Definition D4a, Axiom A6)</span>
             </div>
             <div class="formula-display">
@@ -1200,7 +1200,7 @@ $$\text{D4c}: \quad \forall x \forall y \, \left(\text{Same}(x, y) \iff (PE(x) \
 
         <div class="logic-card" id="thm-t5">
             <div class="logic-card-header">
-                <span class="logic-id">T5 (Boundlessness at the Single Coordinate = Neither Beginning Nor End)</span>
+                <span class="logic-id">T5 (Neither Beginning Nor End at the Single Coordinate)</span>
                 <span class="logic-ref">Basis: Axiom A5, Lemma L1, and Definitions D2c, D2d</span>
             </div>
             <div class="formula-display">
