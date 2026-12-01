@@ -4,11 +4,11 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Proof of a World — Interactive Lean 4 Dependency Graph &amp; Formal Ontology Map | Ryuto Sako</title>
-<meta name="description" content="The formal model of Proof of a World (Ryuto Sako, 2022), made visible with its 358-line Lean 4 file: the 19 premises and the 18 results, the 74 dependencies between them, a model showing that the premises are consistent, and a correspondence table between the symbols and the book’s words. No external axioms are brought in.">
+<meta name="description" content="The formal model of Proof of a World (Ryuto Sako, 2022), made visible with its 358-line Lean 4 file: the 19 premises and the 18 results, the 74 dependencies between them, a model showing that the premises are consistent, and a correspondence table between the items and the book’s words. No external axioms are brought in.">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Ryuto Studio">
 <meta property="og:title" content="Proof of a World — Interactive Lean 4 Dependency Graph &amp; Formal Ontology Map | Ryuto Sako">
-<meta property="og:description" content="The formal model of Proof of a World (Ryuto Sako, 2022), made visible with its 358-line Lean 4 file: the 19 premises and the 18 results, the 74 dependencies between them, a model showing that the premises are consistent, and a correspondence table between the symbols and the book’s words. No external axioms are brought in.">
+<meta property="og:description" content="The formal model of Proof of a World (Ryuto Sako, 2022), made visible with its 358-line Lean 4 file: the 19 premises and the 18 results, the 74 dependencies between them, a model showing that the premises are consistent, and a correspondence table between the items and the book’s words. No external axioms are brought in.">
 <meta property="og:url" content="https://ryutostudio.github.io/lean-map-en.html">
 <meta property="og:image" content="https://ryutostudio.github.io/og-lean-map.png">
 <meta property="og:image:width" content="1200">
@@ -555,7 +555,7 @@ footer{font-size:calc(15px * var(--tz))}
   <div class="kicker">『世界の証明』 · Ryuto Sako · formal model, Rev. 8</div>
   <h1 class="neon">Proof of a World</h1>
   <p class="sub"><span class="nb">The whole formalized structure, made visible</span> <span class="nb">— from everyday language to Lean 4</span></p>
-  <p class="lede">This page shows the 19 premises and the 18 results of the formal model, each matched to its lines in <code>ProofOfAWorld_Rev7.lean</code>. It also includes the dependencies between them, and the model ℳ, which confirms that the premises are free of contradiction. Select any item to see the corresponding lines of code. It also includes a correspondence table between the symbols and the book’s words.</p>
+  <p class="lede">This page shows the 19 premises and the 18 results of the formal model, each matched to its lines in <code>ProofOfAWorld_Rev7.lean</code>. It also includes the dependencies between them, and the model ℳ, which confirms that the premises are free of contradiction. Select any item to see the corresponding lines of code. It also includes a correspondence table between the items and the book’s words.</p>
   <ul class="facts"><li><b>19</b><span>premises · 12 definitions, 7 axioms</span></li><li><b>18</b><span>results · checked by Lean 4</span></li><li><b>74</b><span>dependencies · 55 uses, 19 checks in ℳ</span></li><li><b>ℳ</b><span>3 beings · 1 coordinate</span></li><li><b>358</b><span>lines of Lean 4 · core only, no Mathlib</span></li></ul>
 </header>
 
@@ -755,7 +755,7 @@ footer{font-size:calc(15px * var(--tz))}
 </svg></div></div><p class="pan"><span class="ph">Tap a button below or the map. Pinch to zoom.</span><span class="pk" aria-hidden="true"><span><i class="anc"></i>everything below that leads into it</span><span><i class="desc"></i>everything above that it leads into</span></span></p></div>
   <div class="key selkey" id="selkey"><span><i class="anc"></i>everything below that leads into it</span><span><i class="desc"></i>everything above that it leads into</span></div>
   <nav class="index" id="index" aria-label="All premises and results"></nav>
-  <details class="wtable" id="wtable"><summary><svg class="wico" viewBox="0 0 22 22" aria-hidden="true"><path d="M8.5 6H18M8.5 11H18M8.5 16H15"/><circle cx="4.2" cy="6" r="1.5"/><circle cx="4.2" cy="11" r="1.5"/><circle cx="4.2" cy="16" r="1.5"/></svg><span class="wtt">Symbols and the book’s words</span><span class="wbtn"><svg class="wchev" viewBox="0 0 20 20" aria-hidden="true"><path d="M5 7.5L10 12.5L15 7.5"/></svg></span></summary><div class="wbody"><p class="small wnote">Lines with <b class="bkm"></b> give sentences of the book (the main text of 2022, word for word); the line under them is quoted as it stands on the formal model page (logic-en.html).</p><div id="wtbody"></div></div></details>
+  <details class="wtable" id="wtable"><summary><svg class="wico" viewBox="0 0 22 22" aria-hidden="true"><path d="M8.5 6H18M8.5 11H18M8.5 16H15"/><circle cx="4.2" cy="6" r="1.5"/><circle cx="4.2" cy="11" r="1.5"/><circle cx="4.2" cy="16" r="1.5"/></svg><span class="wtt">Items and the book’s words</span><span class="wbtn"><svg class="wchev" viewBox="0 0 20 20" aria-hidden="true"><path d="M5 7.5L10 12.5L15 7.5"/></svg></span></summary><div class="wbody"><p class="small wnote">Lines with <b class="bkm"></b> give sentences of the book (the main text of 2022, word for word); the line under them is quoted as it stands on the formal model page (logic-en.html).</p><div id="wtbody"></div></div></details>
 </section>
 
 <section id="model" aria-labelledby="h-model">
@@ -786,7 +786,7 @@ footer{font-size:calc(15px * var(--tz))}
 
 <section id="notes" aria-labelledby="h-notes" class="quote">
   <h2 id="h-notes"><span class="n">3</span>What this page is</h2>
-  <p class="how">This page shows the Lean file, and a correspondence table between the symbols and the book’s words. Every piece of Lean on this page is the file’s own text, quoted line by line with its line number; the whole file is in section 4. The proofs are checked by Lean, not by this page.</p>
+  <p class="how">This page shows the Lean file, and a correspondence table between the items and the book’s words. Every piece of Lean on this page is the file’s own text, quoted line by line with its line number; the whole file is in section 4. The proofs are checked by Lean, not by this page.</p>
   <p class="how">The dependencies were picked out of the file mechanically, by one rule: if B’s name appears in A’s code (comments excluded), A is counted as using B. To be sure, two separate programs ran the same check, and both found exactly the same 74. The only things this page adds are placement, color and decoration (the flames, the rings and the stars carry no meaning).</p>
   <p class="how">Not on this page: A3, which is a meta-theoretic restriction and not a formula of ℒ (lines 55–56), and the book’s argument for the premises.</p>
   <h3>How to read Lean’s report — the file, lines 17–24</h3>
