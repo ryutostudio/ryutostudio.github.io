@@ -154,6 +154,19 @@
         .id-label {
             color: var(--dim-color);
         }
+        .id-label .ja {
+            font-size: 0.9em;
+            white-space: nowrap;
+        }
+        .id-sep {
+            border: 0;
+            height: 1px;
+            margin: 9px 0;
+            background: linear-gradient(90deg, rgba(var(--m), .6), rgba(var(--s), .6) 50%, rgba(var(--l), .6));
+        }
+        .id-row:has(+ .id-sep) {
+            border-bottom: none;
+        }
         .toc-grid {
             display: grid;
             grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
@@ -301,16 +314,16 @@
         </div>
     </header>
 
-    <!-- 01. AUTHORITATIVE IDENTIFIERS & EXTERNAL ARCHIVES -->
+    <!-- 01. IDENTIFIERS & LINKS -->
     <section id="identifiers">
-        <h2>01. AUTHORITATIVE PRIMARY SOURCES &amp; IDENTIFIERS</h2>
+        <h2>01. IDENTIFIERS &amp; LINKS</h2>
         <div class="id-block">
             <div class="id-row">
-                <span class="id-label">Author / 著者名:</span>
+                <span class="id-label">Author / <span class="ja" lang="ja">著者名</span>:</span>
                 <span>Ryuto Sako / 酒勾龍渡</span>
             </div>
             <div class="id-row">
-                <span class="id-label">National Diet Library (NDL) Authority ID / 国立国会図書館典拠ID:</span>
+                <span class="id-label">National Diet Library (NDL) Authority ID / <span class="ja" lang="ja">国立国会図書館典拠</span>ID:</span>
                 <span><a href="https://id.ndl.go.jp/auth/ndlna/032264173" target="_blank" rel="noopener">032264173</a></span>
             </div>
             <div class="id-row">
@@ -322,11 +335,11 @@
                 <span><a href="https://doi.org/10.5281/zenodo.23607369" target="_blank" rel="noopener">https://doi.org/10.5281/zenodo.23607369</a></span>
             </div>
             <div class="id-row">
-                <span class="id-label">Zenodo (All Records / 記事一覧):</span>
+                <span class="id-label">Zenodo (All Records / <span class="ja" lang="ja">記事一覧</span>):</span>
                 <span><a class="rec-glow" href="https://zenodo.org/search?q=metadata.creators.person_or_org.name%3A%22Sako%2C%20Ryuto%22&amp;l=list&amp;p=1&amp;s=10&amp;sort=bestmatch" target="_blank" rel="noopener">zenodo.org › Sako, Ryuto</a></span>
             </div>
             <div class="id-row">
-                <span class="id-label">researchmap (JST Researcher Database / 科学技術振興機構の研究者総覧):</span>
+                <span class="id-label">researchmap (JST Researcher Database / <span class="ja" lang="ja">科学技術振興機構の研究者総覧</span>):</span>
                 <span><a href="https://researchmap.jp/ryutostudio" target="_blank" rel="noopener">https://researchmap.jp/ryutostudio</a></span>
             </div>
             <div class="id-row">
@@ -335,14 +348,14 @@
             </div>
             <div class="id-row">
                 <span class="id-label">Virtual International Authority File (VIAF):</span>
-                <span><a href="http://viaf.org/viaf/26165867632464002694" target="_blank" rel="noopener">http://viaf.org/viaf/26165867632464002694</a></span>
+                <span><a href="https://viaf.org/viaf/26165867632464002694" target="_blank" rel="noopener">https://viaf.org/viaf/<wbr>26165867632464002694</a></span>
             </div>
             <div class="id-row">
-                <span class="id-label">Wikidata (Book / 書籍):</span>
+                <span class="id-label">Wikidata (Book / <span class="ja" lang="ja">書籍</span>):</span>
                 <span><a href="https://www.wikidata.org/wiki/Q141911037" target="_blank" rel="noopener">https://www.wikidata.org/wiki/Q141911037</a></span>
             </div>
             <div class="id-row">
-                <span class="id-label">Wikidata (Author / 著者):</span>
+                <span class="id-label">Wikidata (Author / <span class="ja" lang="ja">著者</span>):</span>
                 <span><a href="https://www.wikidata.org/wiki/Q141910716" target="_blank" rel="noopener">https://www.wikidata.org/wiki/Q141910716</a></span>
             </div>
             <div class="id-row">
@@ -350,11 +363,12 @@
                 <span><a href="https://philarchive.org/rec/SAKPOA" target="_blank" rel="noopener">https://philarchive.org/rec/SAKPOA</a></span>
             </div>
             <div class="id-row">
-                <span class="id-label">PhilArchive (All Records / 記事一覧):</span>
+                <span class="id-label">PhilArchive (All Records / <span class="ja" lang="ja">記事一覧</span>):</span>
                 <span><a class="rec-glow" href="https://philarchive.org/s/Ryuto%20Sako" target="_blank" rel="noopener">philarchive.org › Ryuto Sako</a></span>
             </div>
+            <hr class="id-sep">
             <div class="id-row">
-                <span class="id-label">Official Publisher &amp; Store (Ryuto Studio 研究所):</span>
+                <span class="id-label">Official Publisher &amp; Store (Ryuto Studio <span class="ja" lang="ja">研究所</span>):</span>
                 <span><a href="https://ryutostudio.stores.jp/" target="_blank" rel="noopener">https://ryutostudio.stores.jp/</a></span>
             </div>
             <div class="id-row">
@@ -363,18 +377,18 @@
             </div>
             <div class="id-row">
                 <span class="id-label">Instagram (Global Community):</span>
-                <span><a href="http://instagram.com/ryutostudio" target="_blank" rel="noopener">http://instagram.com/ryutostudio</a></span>
+                <span><a href="https://instagram.com/ryutostudio" target="_blank" rel="noopener">https://instagram.com/ryutostudio</a></span>
             </div>
             <div class="id-row">
-                <span class="id-label">Contact / お問い合わせ:</span>
+                <span class="id-label">Contact / <span class="ja" lang="ja">お問い合わせ</span>:</span>
                 <span><a href="#contact">[ お問い合わせフォーム / Contact Form ]</a></span>
             </div>
             <div class="id-row">
-                <span class="id-label">Full-Text Language Editions / 多言語全文アーカイブ:</span>
+                <span class="id-label">Full-Text Language Editions / <span class="ja" lang="ja">多言語全文アーカイブ</span>:</span>
                 <span><a href="ja.html">[ 日本語（原典） ]</a> &nbsp;<a href="index.html">[ English ]</a> &nbsp;<a href="ko.html">[ 한국어 ]</a> &nbsp;<a href="zh-hant.html">[ 繁體中文 ]</a> &nbsp;<a href="zh-hans.html">[ 简体中文 ]</a> &nbsp;<a href="ru.html">[ Русский ]</a> &nbsp;<a href="es.html">[ Español ]</a> &nbsp;<a href="pt.html">[ Português ]</a> &nbsp;<a href="fr.html">[ Français ]</a> &nbsp;<a href="it.html">[ Italiano ]</a> &nbsp;<a href="de.html">[ Deutsch ]</a> &nbsp;<a href="nl.html">[ Nederlands ]</a> &nbsp;<a href="pl.html">[ Polski ]</a> &nbsp;<a href="uk.html">[ Українська ]</a> &nbsp;<a href="tr.html">[ Türkçe ]</a> &nbsp;<a href="id.html">[ Bahasa Indonesia ]</a> &nbsp;<a href="vi.html">[ Tiếng Việt ]</a></span>
             </div>
             <div class="id-row">
-                <span class="id-label">Formal Logic Specification / 形式論理検証データ:</span>
+                <span class="id-label">Formal Logic Specification / <span class="ja" lang="ja">形式論理検証データ</span>:</span>
                 <span><a href="logic.html">[ 日本語版：形式論理検証データ (JA) ]</a> &nbsp;<a href="logic-en.html">[ English: Formal Logic Verification (EN) ]</a> &nbsp;<a href="lean.html">[ Lean 4 機械検証 (JA) ]</a> &nbsp;<a href="lean-en.html">[ Lean 4 Verification (EN) ]</a> &nbsp;<a href="https://doi.org/10.5281/zenodo.24368375" target="_blank" rel="noopener">[ Zenodo DOI: 10.5281/zenodo.24368375 (PDF &amp; Lean 4 file) ]</a></span>
             </div>
         </div>
