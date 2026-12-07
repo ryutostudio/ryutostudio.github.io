@@ -42,13 +42,25 @@
             box-sizing: border-box;
         }
         body {
-            font-family: "SF Mono", "JetBrains Mono", Consolas, "Liberation Mono", Menlo, Courier, "Yu Gothic", "Malgun Gothic", "PingFang TC", "PingFang SC", "Microsoft JhengHei", "Microsoft YaHei", monospace;
+            font-family: "SF Mono", "JetBrains Mono", Consolas, "Liberation Mono", Menlo, Courier, "Hiragino Sans", "Hiragino Kaku Gothic ProN", "Yu Gothic", YuGothic, Meiryo, "Noto Sans JP", "Noto Sans CJK JP", monospace;
             background-color: var(--bg-color);
             color: var(--text-color);
             line-height: 1.75;
             margin: 0;
             padding: 36px 18px 80px 18px;
             -webkit-font-smoothing: antialiased;
+        }
+        [lang|="ja"] {
+            font-family: "SF Mono", "JetBrains Mono", Consolas, "Liberation Mono", Menlo, Courier, "Hiragino Sans", "Hiragino Kaku Gothic ProN", "Yu Gothic", YuGothic, Meiryo, "Noto Sans JP", "Noto Sans CJK JP", monospace;
+        }
+        [lang="zh-Hant"] {
+            font-family: "SF Mono", "JetBrains Mono", Consolas, "Liberation Mono", Menlo, Courier, "PingFang TC", "Heiti TC", "Microsoft JhengHei", "Noto Sans TC", "Noto Sans CJK TC", monospace;
+        }
+        [lang="zh-Hans"] {
+            font-family: "SF Mono", "JetBrains Mono", Consolas, "Liberation Mono", Menlo, Courier, "PingFang SC", "Heiti SC", "Microsoft YaHei", "Noto Sans SC", "Noto Sans CJK SC", monospace;
+        }
+        [lang="ko"] {
+            font-family: "SF Mono", "JetBrains Mono", Consolas, "Liberation Mono", Menlo, Courier, "Apple SD Gothic Neo", "Malgun Gothic", "Noto Sans KR", "Noto Sans CJK KR", monospace;
         }
         .container {
             max-width: 880px;
@@ -285,9 +297,9 @@
         <div class="lang-nav"><span class="lang-nav-label">Full-Text Editions &amp; Verification / 言語選択・論理検証:</span>
         <span class="active-lang">[ 日本語（原典） ]</span>
         <a href="index.html">[ English ]</a>
-        <a href="ko.html">[ 한국어 ]</a>
-        <a href="zh-hant.html">[ 繁體中文 ]</a>
-        <a href="zh-hans.html">[ 简体中文 ]</a>
+        <a href="ko.html" lang="ko">[ 한국어 ]</a>
+        <a href="zh-hant.html" lang="zh-Hant">[ 繁體中文 ]</a>
+        <a href="zh-hans.html" lang="zh-Hans">[ 简体中文 ]</a>
         <a href="ru.html">[ Русский ]</a>
         <a href="es.html">[ Español ]</a>
         <a href="pt.html">[ Português ]</a>
@@ -385,7 +397,7 @@
             </div>
             <div class="id-row">
                 <span class="id-label">Full-Text Language Editions / <span class="ja" lang="ja">多言語全文アーカイブ</span>:</span>
-                <span><a href="ja.html">[ 日本語（原典） ]</a> &nbsp;<a href="index.html">[ English ]</a> &nbsp;<a href="ko.html">[ 한국어 ]</a> &nbsp;<a href="zh-hant.html">[ 繁體中文 ]</a> &nbsp;<a href="zh-hans.html">[ 简体中文 ]</a> &nbsp;<a href="ru.html">[ Русский ]</a> &nbsp;<a href="es.html">[ Español ]</a> &nbsp;<a href="pt.html">[ Português ]</a> &nbsp;<a href="fr.html">[ Français ]</a> &nbsp;<a href="it.html">[ Italiano ]</a> &nbsp;<a href="de.html">[ Deutsch ]</a> &nbsp;<a href="nl.html">[ Nederlands ]</a> &nbsp;<a href="pl.html">[ Polski ]</a> &nbsp;<a href="uk.html">[ Українська ]</a> &nbsp;<a href="tr.html">[ Türkçe ]</a> &nbsp;<a href="id.html">[ Bahasa Indonesia ]</a> &nbsp;<a href="vi.html">[ Tiếng Việt ]</a></span>
+                <span><a href="ja.html">[ 日本語（原典） ]</a> &nbsp;<a href="index.html">[ English ]</a> &nbsp;<a href="ko.html" lang="ko">[ 한국어 ]</a> &nbsp;<a href="zh-hant.html" lang="zh-Hant">[ 繁體中文 ]</a> &nbsp;<a href="zh-hans.html" lang="zh-Hans">[ 简体中文 ]</a> &nbsp;<a href="ru.html">[ Русский ]</a> &nbsp;<a href="es.html">[ Español ]</a> &nbsp;<a href="pt.html">[ Português ]</a> &nbsp;<a href="fr.html">[ Français ]</a> &nbsp;<a href="it.html">[ Italiano ]</a> &nbsp;<a href="de.html">[ Deutsch ]</a> &nbsp;<a href="nl.html">[ Nederlands ]</a> &nbsp;<a href="pl.html">[ Polski ]</a> &nbsp;<a href="uk.html">[ Українська ]</a> &nbsp;<a href="tr.html">[ Türkçe ]</a> &nbsp;<a href="id.html">[ Bahasa Indonesia ]</a> &nbsp;<a href="vi.html">[ Tiếng Việt ]</a></span>
             </div>
             <div class="id-row">
                 <span class="id-label">Formal Logic Specification / <span class="ja" lang="ja">形式論理検証データ</span>:</span>

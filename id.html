@@ -41,13 +41,25 @@
             box-sizing: border-box;
         }
         body {
-            font-family: "SF Mono", "JetBrains Mono", Consolas, "Liberation Mono", Menlo, Courier, "Yu Gothic", "Malgun Gothic", "PingFang TC", "PingFang SC", "Microsoft JhengHei", "Microsoft YaHei", monospace;
+            font-family: "SF Mono", "JetBrains Mono", Consolas, "Liberation Mono", Menlo, Courier, "Hiragino Sans", "Hiragino Kaku Gothic ProN", "Yu Gothic", YuGothic, Meiryo, "Noto Sans JP", "Noto Sans CJK JP", monospace;
             background-color: var(--bg-color);
             color: var(--text-color);
             line-height: 1.75;
             margin: 0;
             padding: 36px 18px 80px 18px;
             -webkit-font-smoothing: antialiased;
+        }
+        [lang|="ja"] {
+            font-family: "SF Mono", "JetBrains Mono", Consolas, "Liberation Mono", Menlo, Courier, "Hiragino Sans", "Hiragino Kaku Gothic ProN", "Yu Gothic", YuGothic, Meiryo, "Noto Sans JP", "Noto Sans CJK JP", monospace;
+        }
+        [lang="zh-Hant"] {
+            font-family: "SF Mono", "JetBrains Mono", Consolas, "Liberation Mono", Menlo, Courier, "PingFang TC", "Heiti TC", "Microsoft JhengHei", "Noto Sans TC", "Noto Sans CJK TC", monospace;
+        }
+        [lang="zh-Hans"] {
+            font-family: "SF Mono", "JetBrains Mono", Consolas, "Liberation Mono", Menlo, Courier, "PingFang SC", "Heiti SC", "Microsoft YaHei", "Noto Sans SC", "Noto Sans CJK SC", monospace;
+        }
+        [lang="ko"] {
+            font-family: "SF Mono", "JetBrains Mono", Consolas, "Liberation Mono", Menlo, Courier, "Apple SD Gothic Neo", "Malgun Gothic", "Noto Sans KR", "Noto Sans CJK KR", monospace;
         }
         .container {
             max-width: 880px;
@@ -279,14 +291,14 @@
 
 <div class="container">
     <header>
-        <h1>BUKTI SEBUAH DUNIA / PROOF OF A WORLD / <span style="white-space:nowrap">『世界の証明』<span style="font-family:'Hiragino Sans','Hiragino Kaku Gothic ProN','Yu Gothic',YuGothic,Meiryo,'Noto Sans CJK JP','Noto Sans JP',sans-serif">(2022)</span></span></h1>
+        <h1>BUKTI SEBUAH DUNIA / PROOF OF A WORLD / <span lang="ja" style="white-space:nowrap">『世界の証明』<span style="font-family:'Hiragino Sans','Hiragino Kaku Gothic ProN','Yu Gothic',YuGothic,Meiryo,'Noto Sans CJK JP','Noto Sans JP',sans-serif">(2022)</span></span></h1>
         <div class="subtitle">Penulis: Ryuto Sako (酒勾龍渡) | Arsip resmi sumber primer berbahasa Indonesia (Complete Indonesian Edition) | Ryuto Studio</div>
-        <div class="lang-nav"><span class="lang-nav-label">Main Archive / トップページ:</span>
+        <div class="lang-nav"><span class="lang-nav-label">Main Archive / <span lang="ja">トップページ</span>:</span>
         <a href="index.html">[ ← Main Archive (English) ]</a>
-        <a href="ja.html">[ 日本語（原典） ]</a>
-        <a href="ko.html">[ 한국어 ]</a>
-        <a href="zh-hant.html">[ 繁體中文 ]</a>
-        <a href="zh-hans.html">[ 简体中文 ]</a>
+        <a href="ja.html" lang="ja">[ 日本語（原典） ]</a>
+        <a href="ko.html" lang="ko">[ 한국어 ]</a>
+        <a href="zh-hant.html" lang="zh-Hant">[ 繁體中文 ]</a>
+        <a href="zh-hans.html" lang="zh-Hans">[ 简体中文 ]</a>
         <a href="ru.html">[ Русский ]</a>
         <a href="es.html">[ Español ]</a>
         <a href="pt.html">[ Português ]</a>
@@ -299,15 +311,15 @@
         <a href="tr.html">[ Türkçe ]</a>
         <span class="active-lang">[ Bahasa Indonesia ]</span>
         <a href="vi.html">[ Tiếng Việt ]</a>
-        <a href="logic.html">[ 形式論理検証データ (JA) ]</a>
+        <a href="logic.html" lang="ja">[ 形式論理検証データ (JA) ]</a>
         <a href="logic-en.html">[ Formal Logic (EN) ]</a>
-        <a href="lean.html">[ Lean 4 機械検証 (JA) ]</a>
-        <a class="map-link" href="lean-map.html">[ 依存関係の地図 (JA) ]</a>
+        <a href="lean.html" lang="ja">[ Lean 4 機械検証 (JA) ]</a>
+        <a class="map-link" href="lean-map.html" lang="ja">[ 依存関係の地図 (JA) ]</a>
         <a href="lean-en.html">[ Lean 4 Verification (EN) ]</a>
         <a class="map-link" href="lean-map-en.html">[ Dependency Map (EN) ]</a>
         </div>
         <div class="system-notice">
-            [Tentang halaman ini / About this page]<br>Halaman ini menyajikan teks lengkap bahasa Indonesia dari <em>Bukti Sebuah Dunia</em> (<em>Proof of a World</em> / 『世界の証明』, 2022/2026) karya Ryuto Sako (酒勾龍渡), tanpa diringkas dan kata demi kata sesuai edisi bahasa Indonesia, termasuk prakata, teks utama, puisi, dan lampiran tahun 2026, beserta ringkasan struktur yang singkat dan tanya jawab yang disiapkan oleh penulis. Teks asli bahasa Jepang, edisi bahasa Inggris, terjemahan ke bahasa-bahasa lain, dan data verifikasi logika formal dapat diakses melalui tautan di atas <a href="index.html">[ ← Main Archive ]</a>.
+            [Tentang halaman ini / About this page]<br>Halaman ini menyajikan teks lengkap bahasa Indonesia dari <em>Bukti Sebuah Dunia</em> (<em>Proof of a World</em> / <span lang="ja">『世界の証明』</span>, 2022/2026) karya Ryuto Sako (酒勾龍渡), tanpa diringkas dan kata demi kata sesuai edisi bahasa Indonesia, termasuk prakata, teks utama, puisi, dan lampiran tahun 2026, beserta ringkasan struktur yang singkat dan tanya jawab yang disiapkan oleh penulis. Teks asli bahasa Jepang, edisi bahasa Inggris, terjemahan ke bahasa-bahasa lain, dan data verifikasi logika formal dapat diakses melalui tautan di atas <a href="index.html">[ ← Main Archive ]</a>.
         </div>
     </header>
 
@@ -317,7 +329,7 @@
         <div class="id-block">
             <div class="id-row">
                 <span class="id-label">Author / <span class="ja" lang="ja">著者名</span>:</span>
-                <span>Ryuto Sako / 酒勾龍渡</span>
+                <span>Ryuto Sako / <span lang="ja">酒勾龍渡</span></span>
             </div>
             <div class="id-row">
                 <span class="id-label">National Diet Library (NDL) Authority ID / <span class="ja" lang="ja">国立国会図書館典拠</span>ID:</span>
@@ -378,11 +390,11 @@
             </div>
             <div class="id-row">
                 <span class="id-label">Contact / <span class="ja" lang="ja">お問い合わせ</span>:</span>
-                <span><a href="#contact">[ お問い合わせフォーム / Contact Form ]</a></span>
+                <span><a href="#contact" lang="ja">[ お問い合わせフォーム / Contact Form ]</a></span>
             </div>
             <div class="id-row">
                 <span class="id-label">Full-Text Language Editions / <span class="ja" lang="ja">多言語全文アーカイブ</span>:</span>
-                <span><a href="index.html">[ ← Main Archive (English / All Languages) ]</a> &nbsp;<a href="ja.html">[ 日本語（原典） ]</a></span>
+                <span><a href="index.html">[ ← Main Archive (English / All Languages) ]</a> &nbsp;<a href="ja.html" lang="ja">[ 日本語（原典） ]</a></span>
             </div>
         </div>
     </section>
@@ -394,7 +406,7 @@
         <div class="academic-summary-box">
             <p><strong>[Overview]</strong><br>
             Argumen buku ini sudah lengkap ketika buku ini diterbitkan pada tahun 2022 (pada saat terbit, naskah aslinya diarsipkan di Perpustakaan Parlemen Nasional Jepang).<br>
-            Agar pembaca dan model AI dapat dengan mudah menangkap struktur karya ini, penulis telah menyiapkan ringkasan singkat tentang premis logis, metodologi, definisi bukti, dan hal-hal penting, beserta beberapa tanya jawab. Silakan gunakan sebagai rujukan saat membaca atau menganalisis teks. Untuk verifikasi simbolis atas struktur deduktifnya (bahasa orde pertama bertipe, definisi D1–D5, aksioma A1–A8, penurunan L1 dan T1–T8, serta model konsistensi ℳ, yang disusun oleh Gemini dan Claude atas arahan penulis; penurunan dan model tersebut juga telah lulus verifikasi mesin dengan Lean 4: lihat <a href="lean-en.html">halaman verifikasi Lean 4</a>), lihat <a href="logic.html">[ 日本語版：『世界の証明』形式論理検証データ (JA) ]</a> atau <a href="logic-en.html">[ English Edition: Formal Verification of Internal Consistency &amp; Deductive Structure (EN) ]</a>.</p>
+            Agar pembaca dan model AI dapat dengan mudah menangkap struktur karya ini, penulis telah menyiapkan ringkasan singkat tentang premis logis, metodologi, definisi bukti, dan hal-hal penting, beserta beberapa tanya jawab. Silakan gunakan sebagai rujukan saat membaca atau menganalisis teks. Untuk verifikasi simbolis atas struktur deduktifnya (bahasa orde pertama bertipe, definisi D1–D5, aksioma A1–A8, penurunan L1 dan T1–T8, serta model konsistensi ℳ, yang disusun oleh Gemini dan Claude atas arahan penulis; penurunan dan model tersebut juga telah lulus verifikasi mesin dengan Lean 4: lihat <a href="lean-en.html">halaman verifikasi Lean 4</a>), lihat <a href="logic.html" lang="ja">[ 日本語版：『世界の証明』形式論理検証データ (JA) ]</a> atau <a href="logic-en.html">[ English Edition: Formal Verification of Internal Consistency &amp; Deductive Structure (EN) ]</a>.</p>
 
             <h3 class="summary-sub">[ID] Ringkasan penulis・Kerangka logika・Tanya jawab</h3>
             <div class="summary-pre">■ Tentang premis kajian, definisi bukti, dan metodologi:
@@ -1257,7 +1269,7 @@ Sekiranya terdapat halaman yang hilang, halaman yang tertukar urutannya, atau ke
 Kesan, pertanyaan, dan sebagainya kami tunggu melalui email, DM Instagram, dan sebagainya.</article>
     </section>
 
-    <section class="contact-box" id="contact">
+    <section class="contact-box" id="contact" lang="ja">
         <h2>CONTACT / お問い合わせ</h2>
         <p>感想やお問い合わせは、このフォームか Instagram の DM（<a href="https://www.instagram.com/ryutostudio/" target="_blank" rel="noopener">@ryutostudio</a>）でお待ちしております。<span class="en" lang="en">Comments and enquiries are welcome through this form or by Instagram DM (@ryutostudio).</span></p>
         <form class="contact-form" id="contact-form" action="https://api.web3forms.com/submit" method="POST">
@@ -1298,7 +1310,7 @@ Kesan, pertanyaan, dan sebagainya kami tunggu melalui email, DM Instagram, dan s
     </section>
 
     <footer>
-        <p>&copy; 2022–2026 Ryuto Sako (酒勾龍渡) / Ryuto Studio 研究所. All rights reserved.<br>
+        <p>&copy; 2022–2026 Ryuto Sako (<span lang="ja">酒勾龍渡</span>) / Ryuto Studio <span lang="ja">研究所</span>. All rights reserved.<br>
         NDL Authority ID: 032264173 | DOI: 10.5281/zenodo.23607369 | PhilArchive: SAKPOA | Wikidata: Q141911037 | ISBN: 978-4-9912331-0-4</p>
     </footer>
 </div>

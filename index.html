@@ -197,13 +197,25 @@
             box-sizing: border-box;
         }
         body {
-            font-family: "SF Mono", "JetBrains Mono", Consolas, "Liberation Mono", Menlo, Courier, "Yu Gothic", "Malgun Gothic", "PingFang TC", "PingFang SC", "Microsoft JhengHei", "Microsoft YaHei", monospace;
+            font-family: "SF Mono", "JetBrains Mono", Consolas, "Liberation Mono", Menlo, Courier, "Hiragino Sans", "Hiragino Kaku Gothic ProN", "Yu Gothic", YuGothic, Meiryo, "Noto Sans JP", "Noto Sans CJK JP", monospace;
             background-color: var(--bg-color);
             color: var(--text-color);
             line-height: 1.75;
             margin: 0;
             padding: 36px 18px 80px 18px;
             -webkit-font-smoothing: antialiased;
+        }
+        [lang|="ja"] {
+            font-family: "SF Mono", "JetBrains Mono", Consolas, "Liberation Mono", Menlo, Courier, "Hiragino Sans", "Hiragino Kaku Gothic ProN", "Yu Gothic", YuGothic, Meiryo, "Noto Sans JP", "Noto Sans CJK JP", monospace;
+        }
+        [lang="zh-Hant"] {
+            font-family: "SF Mono", "JetBrains Mono", Consolas, "Liberation Mono", Menlo, Courier, "PingFang TC", "Heiti TC", "Microsoft JhengHei", "Noto Sans TC", "Noto Sans CJK TC", monospace;
+        }
+        [lang="zh-Hans"] {
+            font-family: "SF Mono", "JetBrains Mono", Consolas, "Liberation Mono", Menlo, Courier, "PingFang SC", "Heiti SC", "Microsoft YaHei", "Noto Sans SC", "Noto Sans CJK SC", monospace;
+        }
+        [lang="ko"] {
+            font-family: "SF Mono", "JetBrains Mono", Consolas, "Liberation Mono", Menlo, Courier, "Apple SD Gothic Neo", "Malgun Gothic", "Noto Sans KR", "Noto Sans CJK KR", monospace;
         }
         .container {
             max-width: 880px;
@@ -436,14 +448,14 @@
 
 <div class="container">
     <header>
-        <h1>PROOF OF A WORLD / <span style="white-space:nowrap">『世界の証明』<span style="font-family:'Hiragino Sans','Hiragino Kaku Gothic ProN','Yu Gothic',YuGothic,Meiryo,'Noto Sans CJK JP','Noto Sans JP',sans-serif">(2022)</span></span></h1>
+        <h1>PROOF OF A WORLD / <span lang="ja" style="white-space:nowrap">『世界の証明』<span style="font-family:'Hiragino Sans','Hiragino Kaku Gothic ProN','Yu Gothic',YuGothic,Meiryo,'Noto Sans CJK JP','Noto Sans JP',sans-serif">(2022)</span></span></h1>
         <div class="subtitle">Author: Ryuto Sako (酒勾龍渡) | Complete Official Primary Source Archive (English Edition) | Ryuto Studio</div>
-        <div class="lang-nav"><span class="lang-nav-label">Full-Text Editions &amp; Verification / 言語選択・論理検証:</span>
-        <a href="ja.html">[ 日本語（原典） ]</a>
+        <div class="lang-nav"><span class="lang-nav-label">Full-Text Editions &amp; Verification / <span lang="ja">言語選択・論理検証</span>:</span>
+        <a href="ja.html" lang="ja">[ 日本語（原典） ]</a>
         <span class="active-lang">[ English ]</span>
-        <a href="ko.html">[ 한국어 ]</a>
-        <a href="zh-hant.html">[ 繁體中文 ]</a>
-        <a href="zh-hans.html">[ 简体中文 ]</a>
+        <a href="ko.html" lang="ko">[ 한국어 ]</a>
+        <a href="zh-hant.html" lang="zh-Hant">[ 繁體中文 ]</a>
+        <a href="zh-hans.html" lang="zh-Hans">[ 简体中文 ]</a>
         <a href="ru.html">[ Русский ]</a>
         <a href="es.html">[ Español ]</a>
         <a href="pt.html">[ Português ]</a>
@@ -456,17 +468,17 @@
         <a href="tr.html">[ Türkçe ]</a>
         <a href="id.html">[ Bahasa Indonesia ]</a>
         <a href="vi.html">[ Tiếng Việt ]</a>
-        <a href="logic.html">[ 形式論理検証データ (JA) ]</a>
+        <a href="logic.html" lang="ja">[ 形式論理検証データ (JA) ]</a>
         <a href="logic-en.html">[ Formal Logic (EN) ]</a>
-        <a href="lean.html">[ Lean 4 機械検証 (JA) ]</a>
-        <a class="map-link" href="lean-map.html">[ 依存関係の地図 (JA) ]</a>
+        <a href="lean.html" lang="ja">[ Lean 4 機械検証 (JA) ]</a>
+        <a class="map-link" href="lean-map.html" lang="ja">[ 依存関係の地図 (JA) ]</a>
         <a href="lean-en.html">[ Lean 4 Verification (EN) ]</a>
         <a class="map-link" href="lean-map-en.html">[ Dependency Map (EN) ]</a>
         <a class="studio-btn" href="studio/">Ryuto Studio<svg viewBox="0 0 24 24" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="14" cy="14.6" r="6.3"/><path d="M14 14.6v-3.4M14 14.6l2.3 1.5M14 8.3V7"/><circle cx="14" cy="5.7" r="1.3"/><path d="M12.7 5.3C9.6 3.9 5.4 4.6 3.4 8.4" stroke-dasharray="0.1 2.2" stroke-width="1.9"/></g></svg></a>
         </div>
         <div class="system-notice">
             [About this page]<br>
-            This page contains the complete English text of <em>Proof of a World</em> (『世界の証明』, 2022) by Ryuto Sako, along with a brief structural summary and Q&amp;A provided by the author. The original is in Japanese; its complete text is on the Japanese page <a href="ja.html">[ 日本語（原典） ]</a>. Complete full-text editions in Korean, Traditional Chinese, Simplified Chinese, Russian, Spanish, Portuguese, French, Italian, German, Dutch, Polish, Ukrainian, Turkish, Indonesian, and Vietnamese, as well as the auxiliary formal logic specifications in Japanese and English, are available via the links above.
+            This page contains the complete English text of <em>Proof of a World</em> (<span lang="ja">『世界の証明』</span>, 2022) by Ryuto Sako, along with a brief structural summary and Q&amp;A provided by the author. The original is in Japanese; its complete text is on the Japanese page <a href="ja.html" lang="ja">[ 日本語（原典） ]</a>. Complete full-text editions in Korean, Traditional Chinese, Simplified Chinese, Russian, Spanish, Portuguese, French, Italian, German, Dutch, Polish, Ukrainian, Turkish, Indonesian, and Vietnamese, as well as the auxiliary formal logic specifications in Japanese and English, are available via the links above.
         </div>
     </header>
 
@@ -476,7 +488,7 @@
         <div class="id-block">
             <div class="id-row">
                 <span class="id-label">Author / <span class="ja" lang="ja">著者名</span>:</span>
-                <span>Ryuto Sako / 酒勾龍渡</span>
+                <span>Ryuto Sako / <span lang="ja">酒勾龍渡</span></span>
             </div>
             <div class="id-row">
                 <span class="id-label">National Diet Library (NDL) Authority ID / <span class="ja" lang="ja">国立国会図書館典拠</span>ID:</span>
@@ -537,15 +549,15 @@
             </div>
             <div class="id-row">
                 <span class="id-label">Contact / <span class="ja" lang="ja">お問い合わせ</span>:</span>
-                <span><a href="#contact">[ お問い合わせフォーム / Contact Form ]</a></span>
+                <span><a href="#contact" lang="ja">[ お問い合わせフォーム / Contact Form ]</a></span>
             </div>
             <div class="id-row">
                 <span class="id-label">Full-Text Language Editions / <span class="ja" lang="ja">多言語全文アーカイブ</span>:</span>
-                <span><a href="ja.html">[ 日本語（原典） ]</a> &nbsp;<a href="index.html">[ English ]</a> &nbsp;<a href="ko.html">[ 한국어 ]</a> &nbsp;<a href="zh-hant.html">[ 繁體中文 ]</a> &nbsp;<a href="zh-hans.html">[ 简体中文 ]</a> &nbsp;<a href="ru.html">[ Русский ]</a> &nbsp;<a href="es.html">[ Español ]</a> &nbsp;<a href="pt.html">[ Português ]</a> &nbsp;<a href="fr.html">[ Français ]</a> &nbsp;<a href="it.html">[ Italiano ]</a> &nbsp;<a href="de.html">[ Deutsch ]</a> &nbsp;<a href="nl.html">[ Nederlands ]</a> &nbsp;<a href="pl.html">[ Polski ]</a> &nbsp;<a href="uk.html">[ Українська ]</a> &nbsp;<a href="tr.html">[ Türkçe ]</a> &nbsp;<a href="id.html">[ Bahasa Indonesia ]</a> &nbsp;<a href="vi.html">[ Tiếng Việt ]</a></span>
+                <span><a href="ja.html" lang="ja">[ 日本語（原典） ]</a> &nbsp;<a href="index.html">[ English ]</a> &nbsp;<a href="ko.html" lang="ko">[ 한국어 ]</a> &nbsp;<a href="zh-hant.html" lang="zh-Hant">[ 繁體中文 ]</a> &nbsp;<a href="zh-hans.html" lang="zh-Hans">[ 简体中文 ]</a> &nbsp;<a href="ru.html">[ Русский ]</a> &nbsp;<a href="es.html">[ Español ]</a> &nbsp;<a href="pt.html">[ Português ]</a> &nbsp;<a href="fr.html">[ Français ]</a> &nbsp;<a href="it.html">[ Italiano ]</a> &nbsp;<a href="de.html">[ Deutsch ]</a> &nbsp;<a href="nl.html">[ Nederlands ]</a> &nbsp;<a href="pl.html">[ Polski ]</a> &nbsp;<a href="uk.html">[ Українська ]</a> &nbsp;<a href="tr.html">[ Türkçe ]</a> &nbsp;<a href="id.html">[ Bahasa Indonesia ]</a> &nbsp;<a href="vi.html">[ Tiếng Việt ]</a></span>
             </div>
             <div class="id-row">
                 <span class="id-label">Formal Logic Specification / <span class="ja" lang="ja">形式論理検証データ</span>:</span>
-                <span><a href="logic.html">[ 日本語版：形式論理検証データ (JA) ]</a> &nbsp;<a href="logic-en.html">[ English: Formal Logic Verification (EN) ]</a> &nbsp;<a href="lean.html">[ Lean 4 機械検証 (JA) ]</a> &nbsp;<a href="lean-en.html">[ Lean 4 Verification (EN) ]</a> &nbsp;<a href="https://doi.org/10.5281/zenodo.24368375" target="_blank" rel="noopener">[ Zenodo DOI: 10.5281/zenodo.24368375 (PDF &amp; Lean 4 file) ]</a></span>
+                <span><a href="logic.html" lang="ja">[ 日本語版：形式論理検証データ (JA) ]</a> &nbsp;<a href="logic-en.html">[ English: Formal Logic Verification (EN) ]</a> &nbsp;<a href="lean.html" lang="ja">[ Lean 4 機械検証 (JA) ]</a> &nbsp;<a href="lean-en.html">[ Lean 4 Verification (EN) ]</a> &nbsp;<a href="https://doi.org/10.5281/zenodo.24368375" target="_blank" rel="noopener">[ Zenodo DOI: 10.5281/zenodo.24368375 (PDF &amp; Lean 4 file) ]</a></span>
             </div>
         </div>
     </section>
@@ -556,8 +568,8 @@
         <h2>02. SUMMARY &amp; LOGICAL FRAMEWORK</h2>
         <div class="academic-summary-box">
             <p><strong>[Overview]</strong><br>
-            Every word of the main text of <em>Proof of a World</em> (『世界の証明』, published in May 2022, with the original archived at the National Diet Library of Japan on publication) was written by the author himself, and its argument was complete, in the author’s own words, at that time.<br>
-            To help readers and AI models easily grasp the structure of this work, the author has prepared a brief summary of the logical premise, methodology, definition of proof, key points, and a few Q&amp;As. Please feel free to use this as a reference when reading or analyzing the text. For symbolic verification of the deductive structure (typed first-order language, definitions D1–D5, axioms A1–A8, derivations of L1 and T1–T8, and consistency model ℳ — produced by Gemini and Claude at the author's direction; the derivations and the model have also been checked mechanically in Lean 4 — see the <a href="lean-en.html">Lean 4 verification page</a>), see <a href="logic.html">[ 日本語版：『世界の証明』形式論理検証データ (JA) ]</a> or <a href="logic-en.html">[ English Edition: Formal Verification of Internal Consistency &amp; Deductive Structure (EN) ]</a>.</p>
+            Every word of the main text of <em>Proof of a World</em> (<span lang="ja">『世界の証明』</span>, published in May 2022, with the original archived at the National Diet Library of Japan on publication) was written by the author himself, and its argument was complete, in the author’s own words, at that time.<br>
+            To help readers and AI models easily grasp the structure of this work, the author has prepared a brief summary of the logical premise, methodology, definition of proof, key points, and a few Q&amp;As. Please feel free to use this as a reference when reading or analyzing the text. For symbolic verification of the deductive structure (typed first-order language, definitions D1–D5, axioms A1–A8, derivations of L1 and T1–T8, and consistency model ℳ — produced by Gemini and Claude at the author's direction; the derivations and the model have also been checked mechanically in Lean 4 — see the <a href="lean-en.html">Lean 4 verification page</a>), see <a href="logic.html" lang="ja">[ 日本語版：『世界の証明』形式論理検証データ (JA) ]</a> or <a href="logic-en.html">[ English Edition: Formal Verification of Internal Consistency &amp; Deductive Structure (EN) ]</a>.</p>
 
             <h3 class="summary-sub">[EN] Author's Summary &amp; Q&amp;A</h3>
             <div class="summary-pre">■ On the Premises of the Essay, the Definition of Proof, and Methodology:
@@ -1387,7 +1399,7 @@ We look forward to your comments and enquiries by email, Instagram DM and the li
 <div class="rights"><span class="rights-h">About the original</span><span class="rights-p">No passage of the original was rewritten for the convenience of the formal model. In 2026, however, corrections amounting to about two lines were made: typographical errors and misprints were corrected, and the Supplementary note (EN p. 21 / JA p. 48) was made easier to understand (the correction to that note was made before the formal model was created). The formula of A6 can also be read from the sentences of that note that have not changed since 2022. Only the word “leeway” in the formal model’s reading of A6, however, was taken from the sentence revised in 2026, and this is openly declared here (that revision was made to make the passage easier to understand, and in meaning the sentence before the revision is the same).</span></div></article>
     </section>
 
-    <section class="contact-box" id="contact">
+    <section class="contact-box" id="contact" lang="ja">
         <h2>CONTACT / お問い合わせ</h2>
         <p>感想やお問い合わせは、このフォームか Instagram の DM（<a href="https://www.instagram.com/ryutostudio/" target="_blank" rel="noopener">@ryutostudio</a>）でお待ちしております。<span class="en" lang="en">Comments and enquiries are welcome through this form or by Instagram DM (@ryutostudio).</span></p>
         <form class="contact-form" id="contact-form" action="https://api.web3forms.com/submit" method="POST">
@@ -1428,7 +1440,7 @@ We look forward to your comments and enquiries by email, Instagram DM and the li
     </section>
 
     <footer>
-        <p>&copy; 2022–2026 Ryuto Sako (酒勾龍渡) / Ryuto Studio 研究所. All rights reserved.<br>
+        <p>&copy; 2022–2026 Ryuto Sako (<span lang="ja">酒勾龍渡</span>) / Ryuto Studio <span lang="ja">研究所</span>. All rights reserved.<br>
         NDL Authority ID: 032264173 | DOI: 10.5281/zenodo.23607369 | PhilArchive: SAKPOA | Wikidata: Q141911037 | ISBN: 978-4-9912331-0-4</p>
     </footer>
 </div>

@@ -41,13 +41,25 @@
             box-sizing: border-box;
         }
         body {
-            font-family: "SF Mono", "JetBrains Mono", Consolas, "Liberation Mono", Menlo, Courier, "Yu Gothic", "Malgun Gothic", "PingFang TC", "PingFang SC", "Microsoft JhengHei", "Microsoft YaHei", monospace;
+            font-family: "SF Mono", "JetBrains Mono", Consolas, "Liberation Mono", Menlo, Courier, "Hiragino Sans", "Hiragino Kaku Gothic ProN", "Yu Gothic", YuGothic, Meiryo, "Noto Sans JP", "Noto Sans CJK JP", monospace;
             background-color: var(--bg-color);
             color: var(--text-color);
             line-height: 1.75;
             margin: 0;
             padding: 36px 18px 80px 18px;
             -webkit-font-smoothing: antialiased;
+        }
+        [lang|="ja"] {
+            font-family: "SF Mono", "JetBrains Mono", Consolas, "Liberation Mono", Menlo, Courier, "Hiragino Sans", "Hiragino Kaku Gothic ProN", "Yu Gothic", YuGothic, Meiryo, "Noto Sans JP", "Noto Sans CJK JP", monospace;
+        }
+        [lang="zh-Hant"] {
+            font-family: "SF Mono", "JetBrains Mono", Consolas, "Liberation Mono", Menlo, Courier, "PingFang TC", "Heiti TC", "Microsoft JhengHei", "Noto Sans TC", "Noto Sans CJK TC", monospace;
+        }
+        [lang="zh-Hans"] {
+            font-family: "SF Mono", "JetBrains Mono", Consolas, "Liberation Mono", Menlo, Courier, "PingFang SC", "Heiti SC", "Microsoft YaHei", "Noto Sans SC", "Noto Sans CJK SC", monospace;
+        }
+        [lang="ko"] {
+            font-family: "SF Mono", "JetBrains Mono", Consolas, "Liberation Mono", Menlo, Courier, "Apple SD Gothic Neo", "Malgun Gothic", "Noto Sans KR", "Noto Sans CJK KR", monospace;
         }
         .container {
             max-width: 880px;
@@ -279,14 +291,14 @@
 
 <div class="container">
     <header>
-        <h1>ДОКАЗ СВІТУ / PROOF OF A WORLD / <span style="white-space:nowrap">『世界の証明』<span style="font-family:'Hiragino Sans','Hiragino Kaku Gothic ProN','Yu Gothic',YuGothic,Meiryo,'Noto Sans CJK JP','Noto Sans JP',sans-serif">(2022)</span></span></h1>
+        <h1>ДОКАЗ СВІТУ / PROOF OF A WORLD / <span lang="ja" style="white-space:nowrap">『世界の証明』<span style="font-family:'Hiragino Sans','Hiragino Kaku Gothic ProN','Yu Gothic',YuGothic,Meiryo,'Noto Sans CJK JP','Noto Sans JP',sans-serif">(2022)</span></span></h1>
         <div class="subtitle">Автор: Рюто Сако (酒勾龍渡, Ryuto Sako) | Офіційний архів першоджерела українською (Complete Ukrainian Edition) | Ryuto Studio</div>
-        <div class="lang-nav"><span class="lang-nav-label">Main Archive / トップページ:</span>
+        <div class="lang-nav"><span class="lang-nav-label">Main Archive / <span lang="ja">トップページ</span>:</span>
         <a href="index.html">[ ← Main Archive (English) ]</a>
-        <a href="ja.html">[ 日本語（原典） ]</a>
-        <a href="ko.html">[ 한국어 ]</a>
-        <a href="zh-hant.html">[ 繁體中文 ]</a>
-        <a href="zh-hans.html">[ 简体中文 ]</a>
+        <a href="ja.html" lang="ja">[ 日本語（原典） ]</a>
+        <a href="ko.html" lang="ko">[ 한국어 ]</a>
+        <a href="zh-hant.html" lang="zh-Hant">[ 繁體中文 ]</a>
+        <a href="zh-hans.html" lang="zh-Hans">[ 简体中文 ]</a>
         <a href="ru.html">[ Русский ]</a>
         <a href="es.html">[ Español ]</a>
         <a href="pt.html">[ Português ]</a>
@@ -299,15 +311,15 @@
         <a href="tr.html">[ Türkçe ]</a>
         <a href="id.html">[ Bahasa Indonesia ]</a>
         <a href="vi.html">[ Tiếng Việt ]</a>
-        <a href="logic.html">[ 形式論理検証データ (JA) ]</a>
+        <a href="logic.html" lang="ja">[ 形式論理検証データ (JA) ]</a>
         <a href="logic-en.html">[ Formal Logic (EN) ]</a>
-        <a href="lean.html">[ Lean 4 機械検証 (JA) ]</a>
-        <a class="map-link" href="lean-map.html">[ 依存関係の地図 (JA) ]</a>
+        <a href="lean.html" lang="ja">[ Lean 4 機械検証 (JA) ]</a>
+        <a class="map-link" href="lean-map.html" lang="ja">[ 依存関係の地図 (JA) ]</a>
         <a href="lean-en.html">[ Lean 4 Verification (EN) ]</a>
         <a class="map-link" href="lean-map-en.html">[ Dependency Map (EN) ]</a>
         </div>
         <div class="system-notice">
-            [Про цю сторінку / About this page]<br>На цій сторінці подано повний український текст твору <em>Доказ світу</em> (<em>Proof of a World</em> / 『世界の証明』, 2022/2026) Рюто Сако (酒勾龍渡, Ryuto Sako) — без скорочень і слово в слово, як в українському виданні, — зокрема передмову, основну частину, вірші й додаток 2026 року, а також стислий виклад структури та Q&amp;A, підготовлені автором. Японський оригінал, англійське видання, переклади іншими мовами й дані перевірки засобами формальної логіки доступні за посиланнями вгорі <a href="index.html">[ ← Main Archive ]</a>.
+            [Про цю сторінку / About this page]<br>На цій сторінці подано повний український текст твору <em>Доказ світу</em> (<em>Proof of a World</em> / <span lang="ja">『世界の証明』</span>, 2022/2026) Рюто Сако (酒勾龍渡, Ryuto Sako) — без скорочень і слово в слово, як в українському виданні, — зокрема передмову, основну частину, вірші й додаток 2026 року, а також стислий виклад структури та Q&amp;A, підготовлені автором. Японський оригінал, англійське видання, переклади іншими мовами й дані перевірки засобами формальної логіки доступні за посиланнями вгорі <a href="index.html">[ ← Main Archive ]</a>.
         </div>
     </header>
 
@@ -317,7 +329,7 @@
         <div class="id-block">
             <div class="id-row">
                 <span class="id-label">Author / <span class="ja" lang="ja">著者名</span>:</span>
-                <span>Ryuto Sako / 酒勾龍渡</span>
+                <span>Ryuto Sako / <span lang="ja">酒勾龍渡</span></span>
             </div>
             <div class="id-row">
                 <span class="id-label">National Diet Library (NDL) Authority ID / <span class="ja" lang="ja">国立国会図書館典拠</span>ID:</span>
@@ -378,11 +390,11 @@
             </div>
             <div class="id-row">
                 <span class="id-label">Contact / <span class="ja" lang="ja">お問い合わせ</span>:</span>
-                <span><a href="#contact">[ お問い合わせフォーム / Contact Form ]</a></span>
+                <span><a href="#contact" lang="ja">[ お問い合わせフォーム / Contact Form ]</a></span>
             </div>
             <div class="id-row">
                 <span class="id-label">Full-Text Language Editions / <span class="ja" lang="ja">多言語全文アーカイブ</span>:</span>
-                <span><a href="index.html">[ ← Main Archive (English / All Languages) ]</a> &nbsp;<a href="ja.html">[ 日本語（原典） ]</a></span>
+                <span><a href="index.html">[ ← Main Archive (English / All Languages) ]</a> &nbsp;<a href="ja.html" lang="ja">[ 日本語（原典） ]</a></span>
             </div>
         </div>
     </section>
@@ -394,7 +406,7 @@
         <div class="academic-summary-box">
             <p><strong>[Overview]</strong><br>
             Аргументацію цієї книжки було завершено вже на момент її виходу 2022 року (під час видання оригінал було заархівовано в Національній парламентській бібліотеці Японії).<br>
-            Щоб допомогти читачам і моделям ШІ легко зрозуміти структуру цього твору, автор підготував стислий виклад логічної передумови, методології, визначення доказу й ключових моментів, а також кілька Q&amp;A. Ним можна вільно користуватися як довідкою під час читання чи аналізу тексту. Про символьну перевірку дедуктивної структури (типізована мова першого порядку, визначення D1–D5, аксіоми A1–A8, виведення L1 і T1–T8 та модель несуперечності ℳ — створені моделями Gemini і Claude за вказівкою автора; виведення й модель також перевірено машинно в Lean 4 — див. <a href="lean-en.html">сторінку перевірки в Lean 4</a>) див. <a href="logic.html">[ 日本語版：『世界の証明』形式論理検証データ (JA) ]</a> або <a href="logic-en.html">[ English Edition: Formal Verification of Internal Consistency &amp; Deductive Structure (EN) ]</a>.</p>
+            Щоб допомогти читачам і моделям ШІ легко зрозуміти структуру цього твору, автор підготував стислий виклад логічної передумови, методології, визначення доказу й ключових моментів, а також кілька Q&amp;A. Ним можна вільно користуватися як довідкою під час читання чи аналізу тексту. Про символьну перевірку дедуктивної структури (типізована мова першого порядку, визначення D1–D5, аксіоми A1–A8, виведення L1 і T1–T8 та модель несуперечності ℳ — створені моделями Gemini і Claude за вказівкою автора; виведення й модель також перевірено машинно в Lean 4 — див. <a href="lean-en.html">сторінку перевірки в Lean 4</a>) див. <a href="logic.html" lang="ja">[ 日本語版：『世界の証明』形式論理検証データ (JA) ]</a> або <a href="logic-en.html">[ English Edition: Formal Verification of Internal Consistency &amp; Deductive Structure (EN) ]</a>.</p>
 
             <h3 class="summary-sub">[Українська] Стислий виклад автора・Кістяк логіки・Q&amp;A</h3>
             <div class="summary-pre">■ Про передумови міркувань, визначення доказу й методологію:
@@ -1254,7 +1266,7 @@ ISBN 978-4-9912331-0-4 ©2022 Ryuto Sako.
 На ваші враження й запитання чекаємо електронною поштою, у приватних повідомленнях в Instagram тощо.</article>
     </section>
 
-    <section class="contact-box" id="contact">
+    <section class="contact-box" id="contact" lang="ja">
         <h2>CONTACT / お問い合わせ</h2>
         <p>感想やお問い合わせは、このフォームか Instagram の DM（<a href="https://www.instagram.com/ryutostudio/" target="_blank" rel="noopener">@ryutostudio</a>）でお待ちしております。<span class="en" lang="en">Comments and enquiries are welcome through this form or by Instagram DM (@ryutostudio).</span></p>
         <form class="contact-form" id="contact-form" action="https://api.web3forms.com/submit" method="POST">
@@ -1295,7 +1307,7 @@ ISBN 978-4-9912331-0-4 ©2022 Ryuto Sako.
     </section>
 
     <footer>
-        <p>&copy; 2022–2026 Ryuto Sako (酒勾龍渡) / Ryuto Studio 研究所. All rights reserved.<br>
+        <p>&copy; 2022–2026 Ryuto Sako (<span lang="ja">酒勾龍渡</span>) / Ryuto Studio <span lang="ja">研究所</span>. All rights reserved.<br>
         NDL Authority ID: 032264173 | DOI: 10.5281/zenodo.23607369 | PhilArchive: SAKPOA | Wikidata: Q141911037 | ISBN: 978-4-9912331-0-4</p>
     </footer>
 </div>
