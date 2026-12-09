@@ -253,6 +253,7 @@
 <style>/* record lists in the 01 box: same white, soft glow */.id-block a.rec-glow{text-shadow:0 0 3px rgba(255,255,255,.5),0 0 9px rgba(255,255,255,.26)}.id-block a.rec-glow:hover{text-shadow:0 0 4px rgba(255,255,255,.75),0 0 13px rgba(255,255,255,.38)}</style>
 <style>/* link colours: Lean pages = sky, Lean data (DOI, .lean file) = pink */a[href="lean.html"],a[href="lean-en.html"],a[href^="lean.html#"],a[href^="lean-en.html#"]{color:rgb(154,208,255)!important;text-decoration-color:rgba(154,208,255,.55)!important;text-shadow:0 0 3px rgba(154,208,255,.7),0 0 10px rgba(154,208,255,.3)}a[href*="zenodo.24368376"],a[href*="zenodo.24368375"],a[href*="ProofOfAWorld_Rev5.lean"],a[href*="ProofOfAWorld_Rev6.lean"]{color:rgb(255,158,203)!important;text-decoration-color:rgba(255,158,203,.6)!important;text-shadow:0 0 3px rgba(255,158,203,.75),0 0 10px rgba(255,158,203,.35)}</style>
 <style>/* contact */.contact-box{border:1px solid transparent;border-radius:12px;background:linear-gradient(#111,#111) padding-box,linear-gradient(120deg,rgba(var(--m),.85),rgba(var(--s),.85) 50%,rgba(var(--l),.85)) border-box;box-shadow:-4px 0 14px -5px rgba(var(--m),.45),4px 0 14px -5px rgba(var(--l),.45),0 0 18px rgba(var(--s),.12)}.contact-box{--b:255,255,255;margin:48px 0 28px;padding:20px 18px 22px;font-size:.86rem;line-height:1.8;color:#d8dae2}.contact-box h2{margin:0 0 10px;font-size:.98rem;letter-spacing:.06em;color:#fff;border:0;padding:0}.contact-box p{margin:0 0 14px}.contact-box .en{display:block;color:#a9adb8;font-size:.8rem}.contact-form{display:grid;gap:14px;margin-top:6px}.contact-form label{display:grid;gap:6px;font-size:.78rem;color:#a9adb8;letter-spacing:.03em}.contact-form input,.contact-form textarea{width:100%;box-sizing:border-box;padding:10px 12px;font:inherit;font-size:.9rem;color:#eef0f5;background:#0b0b0b;border:1px solid rgba(var(--l),.35);border-radius:10px;outline:none;transition:border-color .2s,box-shadow .2s}.contact-form textarea{resize:vertical;min-height:9em}.contact-form input:focus,.contact-form textarea:focus{border-color:rgba(var(--l),.9);box-shadow:0 0 0 1px rgba(var(--l),.35),0 0 12px rgba(var(--l),.25)}.contact-form .note{font-size:.76rem;color:#8d919c;margin:0}.contact-btn{justify-self:start;font:inherit;font-weight:700;font-size:.9rem;letter-spacing:.04em;padding:10px 26px;border-radius:999px;cursor:pointer;color:#fff;border:1px solid transparent;background:linear-gradient(#111,#111) padding-box,linear-gradient(120deg,rgb(var(--m)),rgb(var(--s)) 50%,rgb(var(--l))) border-box;box-shadow:-4px 0 12px -4px rgba(var(--m),.6),4px 0 12px -4px rgba(var(--l),.6);}.contact-btn:hover{filter:brightness(1.15)}.contact-btn:disabled{opacity:.6;cursor:wait}.contact-status{min-height:1.2em;font-size:.82rem;color:rgb(var(--m));margin:0}</style>
+<style>/* 02: the summary folded behind a plain tab (same type and colour as the text around it) */.ai-fold>summary{list-style:none;display:flex;align-items:baseline;gap:10px;cursor:pointer;color:var(--text-color);-webkit-tap-highlight-color:transparent}.ai-fold>summary::-webkit-details-marker{display:none}.ai-fold>summary::before{content:"+";flex:none;width:1ch;text-align:center}.ai-fold[open]>summary::before{content:"\2212"}.ai-fold[open]>summary{margin-bottom:14px}</style>
 <style>/* identifiers: no underlines; phones: value under its label */.id-block a,.id-meta-bar a,.neon-note a{text-decoration:none!important}@media (max-width:640px){.id-row{flex-direction:column;align-items:flex-start;gap:2px}}</style>
 <style>
 /* 2026-11-29: inside the full text - framed Lean 4 block, smaller rights notice, title page, the book's contents as rows */
@@ -404,6 +405,7 @@
     <section id="summary">
         <h2>02. SUMMARY &amp; LOGICAL FRAMEWORK</h2>
         <div class="academic-summary-box">
+            <details class="ai-fold"><summary lang="en">Summary for AI &amp; Researchers</summary>
             <p><strong>[Overview]</strong><br>
             이 책의 논증은 2022년 간행 시점에 이미 완성되어 있었습니다(발행 시 일본 국립국회도서관에 원전이 아카이브되었습니다).<br>
             독자와 AI 모델이 이 저작의 구조를 쉽게 파악할 수 있도록, 저자가 논리적 전제, 증명의 정의, 방법론, 골격, 주요 논점 및 Q&amp;A 요약을 준비했습니다. 본문을 읽거나 분석할 때 참고 자료로 자유롭게 활용해 주십시오.</p>
@@ -436,6 +438,7 @@
 - 순환 논법이 아닌가?: 순환하고 있는 것은 논법이 아니라 제시되는 “상태”이며, 모든 틀은 주관에 의한 것이라는 가설 바깥의 논거에 의해 뒷받침되어 원리적으로 “바깥”의 관점을 필요로 하지 않는 상태의 증명으로서 닫힌다.
 - 개념과 대상의 혼동이 아닌가?: 과거의 심상과 과거 그 자체는 격하되지 않으며, 마음속에 그리는 것과 그려지는 것은 동등하고, 심상도 대상도 동등한 존재로 다루어진다(이로써 유아론과도 차별화된다).
 - 윤리적 관점에 대하여: 타인의 마음의 영역을 짓밟는 일을 악으로 보는 것은, 경계를 지우는 행위가 인간의 실재를 부정하고 허무를 부르기 때문이다. 이 책은 각자가 소중히 여기는 가치관을 지키기 위한 논리(마법서)로서 기능하도록 설계되어 있다.</div>
+            </details>
         </div>
     </section>
 
